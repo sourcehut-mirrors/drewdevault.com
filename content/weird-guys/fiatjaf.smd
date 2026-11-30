@@ -1,5 +1,5 @@
 ---
-.title = "Fiatjaf",
+.title = "Giovanni Torres Parra",
 .date = @date("2026-09-01"),
 .author = "Drew DeVault",
 .layout = "weirdo.shtml",
@@ -10,6 +10,8 @@
 ---
 
 **Known for**: nostr maintainer
+
+**Alias**: Fiatjaf
 
 Reclusive lead developer of the nostr protocol/social media thing,[[source]][0]
 and a devotee of the late Brazilian far-right conspiracy theorist Olavo de
