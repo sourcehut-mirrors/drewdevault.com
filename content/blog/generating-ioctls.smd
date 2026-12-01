@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-05-14"),
-.author = "Drew DeVault",
+.date = .date("2022-05-14"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A Hare code generator for finding ioctl numbers",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/05/14/generating-ioctls.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/05/14/generating-ioctls.html",
 }],
 ---
 
@@ -519,4 +519,5 @@ data to stdout during parsing.
 [regex]: https://docs.harelang.org/regex
 
 I hope you found it interesting!
+
 

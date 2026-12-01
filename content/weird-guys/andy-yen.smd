@@ -1,11 +1,11 @@
 ---
 .title = "Andy Yen",
-.date = @date("2026-09-04"),
-.author = "Drew DeVault",
+.date = .date("2026-09-04"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "yen",
-	"profile": "andy-yen.avif",
+    "id": "yen",
+    "profile": "andy-yen.avif",
 }
 ---
 
@@ -45,3 +45,4 @@ Proton financially supports [Andreas Kling]($link.page('weird-guys').unsafeRef('
 [4]: $link.url('https://www.reddit.com/r/ProtonMail/comments/1u2uore/comment/or8a1qw/').attrs('source')
 [5]: $link.url('https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/').attrs('source')
 [6]: $link.url('https://www.404media.co/proton-to-re-interview-staff-about-ai-to-see-who-gets-to-keep-their-job/').attrs('source')
+

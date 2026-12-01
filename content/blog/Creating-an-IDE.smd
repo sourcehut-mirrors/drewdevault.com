@@ -1,7 +1,7 @@
 ---
 .title = "Creating an Integrated Development Environment",
-.date = @date("2011-07-23 13:00:00"),
-.author = "Drew DeVault",
+.date = .date("2011-07-23 13:00:00"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -45,3 +45,4 @@ programs, that are completed and ready for use as of now:
 All of these features are ready to use right now, and free for anyone to
 implement in their own projects.  Download the source code at
 http://tidenv.codeplex.com 
+

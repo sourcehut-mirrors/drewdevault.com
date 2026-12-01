@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-09-04"),
-.author = "Drew DeVault",
+.date = .date("2018-09-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Conservative web development",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/09/04/Conservative-web-development.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/09/04/Conservative-web-development.html",
 }],
 ---
 
@@ -101,4 +101,5 @@ you want.
 
 And if anyone at Google is reading, you should try recommending these strategies
 for speeding up pages instead of pushing self-serving faux standards like AMP.
+
 

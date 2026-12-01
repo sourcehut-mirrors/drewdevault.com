@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-01-27"),
-.author = "Drew DeVault",
+.date = .date("2018-01-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Sway and client side decorations",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/01/27/Sway-and-client-side-decorations.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/01/27/Sway-and-client-side-decorations.html",
 }],
 ---
 
@@ -50,4 +50,5 @@ our compositors.
 
 See also: [Martin Flöser of KDE responds to GNOME's
 article](https://blog.martin-graesslin.com/blog/2018/01/server-side-decorations-and-wayland/)
+
 

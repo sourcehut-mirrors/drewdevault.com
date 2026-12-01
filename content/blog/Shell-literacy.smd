@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-12-12"),
-.author = "Drew DeVault",
+.date = .date("2020-12-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Become shell literate",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/12/12/Shell-literacy.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/12/12/Shell-literacy.html",
 }],
 ---
 
@@ -174,4 +174,5 @@ various shell-related parts of the POSIX specification. Don't be afraid of the
 spec &mdash; it's concise, comprehensive, comprehensible, and full of examples.
 I would also *definitely* recommend taking some time to learn awk in particular:
 [here's a brief tutorial](https://ferd.ca/awk-in-20-minutes.html).
+
 

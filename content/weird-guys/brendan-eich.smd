@@ -1,11 +1,11 @@
 ---
 .title = "Brendan Eich",
-.date = @date("2026-08-31"),
-.author = "Drew DeVault",
+.date = .date("2026-08-31"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "eich",
-	"profile": "eich.jpg",
+    "id": "eich",
+    "profile": "eich.jpg",
 }
 ---
 
@@ -28,3 +28,4 @@ attention and never corrected.[[source]][3]
 [1]: $link.url('https://web.archive.org/web/20200725110058/https://techcrunch.com/2017/06/01/brave-ico-35-million-30-seconds-brendan-eich/').attrs('source')
 [2]: $link.url('https://samambreen.wordpress.com/2019/08/16/an-open-letter-to-brendan-eich/').attrs('source')
 [3]: $link.url('https://www.change.org/p/brendan-eich-brave-software-stop-providing-a-revenue-stream-for-white-supremacist-paedophiles').attrs('source')
+

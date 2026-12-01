@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-10-15"),
-.author = "Drew DeVault",
+.date = .date("2019-10-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, October 2019",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/10/15/Status-update-October-2019.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/10/15/Status-update-October-2019.html",
 }],
 ---
 
@@ -112,3 +112,4 @@ note: I've been invited to the [Github sponsors
 program](https://github.com/users/ddevault/sponsorship), so if you want to
 donate through it Github will match your donation for a little while. Cheers!
 /
+

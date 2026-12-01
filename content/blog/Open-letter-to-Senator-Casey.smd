@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-03-07"),
-.author = "Drew DeVault",
+.date = .date("2020-03-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "An open letter to Senator Bob Casey on end-to-end encryption",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/03/07/Open-letter-to-Senator-Casey.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/03/07/Open-letter-to-Senator-Casey.html",
 }],
 ---
 
@@ -67,4 +67,5 @@ speak my mind. I am free to solve a simple mathematical equation which
 guarantees that my thoughts are shared only with those I choose. The right to
 private communications is essential to a functioning democracy, and if you claim
 to represent the American people, you must work to defend that right.
+
 

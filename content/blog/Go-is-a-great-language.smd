@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-04-02"),
-.author = "Drew DeVault",
+.date = .date("2021-04-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Go is a great programming language",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/04/02/Go-is-a-great-language.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/04/02/Go-is-a-great-language.html",
 }],
 ---
 
@@ -79,4 +79,5 @@ it continues to impress me going forward.
 
 [^1]: It took me a while to understand this. It was a mistake for Go to be marketed as a systems language. Any systems programmer would rightfully tell you that a language with a garbage collector and magic cooperative/pre-emptive threads is a non-starter for systems programming. But, what Go was really designed for, and is mainly used for, is not exactly systems programming. Internet-facing code has straddled the line between systems programming and high-level programming for a while: high-performance systems software would often be written in, say, C &mdash; which is definitely a systems programming language &mdash; but the vastness of the Internet's problem space also affords for a large number of programs for which a higher-level programming languages are a better fit, such as Java, C#, etc &mdash; and these are definitely not systems programming languages. Go is probably the first language to specifically target this space in-between with this degree of success, and it kind of makes a new domain for itself in so doing: it is the first widely successful "Internet programming language".
 [^2]: Sometimes, this has not been the case, and this was the cause of some of my harshest criticisms of Go. Many of Go's advantages stem from, and even *require*, this dispassionate, matter-of-fact engineering ethos that I appreciate from Go.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-11-17"),
-.author = "Drew DeVault",
+.date = .date("2020-11-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "We can do better than DuckDuckGo",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/11/17/Better-than-DuckDuckGo.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/11/17/Better-than-DuckDuckGo.html",
 }],
 ---
 
@@ -103,4 +103,5 @@ doesn't fundamentally undermine the mission. So, if no one else has figured it
 out by the time we have the resources to take it on, we'll do it.
 
 [financial report]: https://sourcehut.org/blog/2020-11-11-sourcehut-q3-2020-financial-report/
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-12-27"),
-.author = "Drew DeVault",
+.date = .date("2016-12-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "State of Sway December 2016 - secure your Wayland desktop, get paid to work on Sway",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/12/27/State-of-sway.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/12/27/State-of-sway.html",
 }],
 ---
 
@@ -127,4 +127,5 @@ These stats only cover the top ten in each, but there are more - check out the
 [full list](https://github.com/SirCmpwn/sway/graphs/contributors).
 
 Here's looking forward to sway 1.0 in 2017!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-11-16"),
-.author = "Drew DeVault",
+.date = .date("2016-11-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Getting on without Google",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/11/16/Getting-on-without-Google.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/11/16/Getting-on-without-Google.html",
 }],
 ---
 
@@ -129,4 +129,5 @@ more detail about how any of this works so you might set something up yourself,
 feel free to reach out to me by [email](mailto:drew@ddevault.org),
 [Mastodon](https://cmpwn.com/@sir), or IRC (SirCmpwn on any network). I'd
 be happy to help!
+
 

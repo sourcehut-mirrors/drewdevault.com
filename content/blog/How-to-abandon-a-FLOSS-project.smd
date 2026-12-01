@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-12-04"),
-.author = "Drew DeVault",
+.date = .date("2018-12-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How to abandon a FLOSS project",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/12/04/How-to-abandon-a-FLOSS-project.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/12/04/How-to-abandon-a-FLOSS-project.html",
 }],
 ---
 
@@ -74,4 +74,5 @@ outreach, management, and stepped away from development. There's no shame in
 any of these changes - you still deserve pride in your accomplishments, and
 seeking constructive solutions to burnout would do your community a great
 service.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-03-03"),
-.author = "Drew DeVault",
+.date = .date("2020-03-03"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The Abiopause",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/03/03/Abiopause.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/03/03/Abiopause.html",
 }],
 ---
 
@@ -90,3 +90,4 @@ $X, you're stuck writing very non-idiomatic $X code to interface with a foreign
 system. I don't know how to fix this, but it's interesting to me that the
 "abiopause" appears to be an interface full of a similar turbulence and
 complexity as we find in the heliopause.
+

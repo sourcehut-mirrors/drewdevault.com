@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-11-24"),
-.author = "Drew DeVault",
+.date = .date("2017-11-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "On taking good care of your phone",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/11/24/Phone-maintenance.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/11/24/Phone-maintenance.html",
 }],
 ---
 
@@ -67,4 +67,5 @@ shipping. The whole process was a lot easier than I thought it would be.
 Be a smart consumer when you're buying a phone. Insist on the replacable battery
 and maybe read the iFixit teardown. Take good care of it and it'll last a long
 time. Don't let consumerism get the better of you!
+
 

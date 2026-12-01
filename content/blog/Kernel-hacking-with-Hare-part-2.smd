@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-10-02"),
-.author = "Drew DeVault",
+.date = .date("2022-10-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Notes from kernel hacking in Hare, part 2: multi-threading",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/10/02/Kernel-hacking-with-Hare-part-2.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/10/02/Kernel-hacking-with-Hare-part-2.html",
 }],
 ---
 
@@ -497,4 +497,5 @@ to:
 - Putting it all together to test the kernel
 
 We'll see you next time!
+
 

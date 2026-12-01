@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-01-28"),
-.author = "Drew DeVault",
+.date = .date("2022-01-28"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Implementing a MIME database in XXXX",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/01/28/Implementing-mime-in-xxxx.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/01/28/Implementing-mime-in-xxxx.html",
 }],
 ---
 
@@ -494,4 +494,5 @@ For the sake of completeness, here are the tests:
 There you have it! I will later implement some code which parses /etc/mime.types
 in @init and fills up the heap_db slice, and this lookup code should work with
 it without any additional changes.
+
 

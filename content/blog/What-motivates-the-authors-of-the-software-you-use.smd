@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-09-09"),
-.author = "Drew DeVault",
+.date = .date("2016-09-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "What motivates the authors of the software you use?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/09/09/What-motivates-the-authors-of-the-software-you-use.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/09/09/What-motivates-the-authors-of-the-software-you-use.html",
 }],
 ---
 
@@ -57,4 +57,5 @@ Next time you decide what software *you* should use, ask yourself: does this
 software serve my interests or someone else's?
 
 [^1]: I'm certain some readers will take offense at my language choice in this article with respect to free/libre/open source software - I chose my words intentionally. I'll talk more about my opinions on the free software movement in a later post.
+
 

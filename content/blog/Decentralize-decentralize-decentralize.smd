@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-03-24"),
-.author = "Drew DeVault",
+.date = .date("2018-03-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Achtung! Decentralize, decentralize, decentralize!",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/03/24/Decentralize-decentralize-decentralize.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/03/24/Decentralize-decentralize-decentralize.html",
 }],
 ---
 
@@ -148,4 +148,5 @@ We can do this. We can be free.
 
 [^1]: There is some debate about the use of the term "open source" as opposed to another term, "free software". There is a time and a place for this discussion, but it's not here, and our message weakens if we expose the general public to our bickering.
 [^2]: There are actually several competing and compatible softwares that federate with the same social network Mastodon uses. This is very similar to how several different email providers are compatible with each other and compete to innovate together.
+
 

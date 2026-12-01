@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-03-24"),
-.author = "Drew DeVault",
+.date = .date("2022-03-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The Netherlands so far",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/03/24/Netherlands-update.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/03/24/Netherlands-update.html",
 }],
 ---
 
@@ -96,4 +96,5 @@ serendipitously meeting people I knew in America who also moved to Europe, and
 so on &mdash; but I think I'll stop here for this post. Every time I've paused
 to reflect on my relocation abroad, I've come away smiling. So far, so good.
 Hopefully that doesn't start to wear off!
+
 

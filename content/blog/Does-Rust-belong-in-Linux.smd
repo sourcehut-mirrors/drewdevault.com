@@ -1,12 +1,12 @@
 ---
 .title = "Does Rust belong in the Linux kernel?",
-.date = @date("2022-10-03"),
-.author = "Drew DeVault",
+.date = .date("2022-10-03"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/10/03/Does-Rust-belong-in-Linux.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/10/03/Does-Rust-belong-in-Linux.html",
 }],
 ---
 
@@ -182,3 +182,4 @@ But, on the whole, my opinion is that the benefits of Rust in Linux are
 negligible and the costs are not. That said, it's going to happen, and the
 impact to me is likely to be, at worst, a nuisance. Though I would have chosen
 differently, I wish them the best of luck and hope to see them succeed.
+

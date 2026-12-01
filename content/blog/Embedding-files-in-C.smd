@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-05-29"),
-.author = "Drew DeVault",
+.date = .date("2018-05-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Embedding files in C programs with koio",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/05/29/Embedding-files-in-C.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/05/29/Embedding-files-in-C.html",
 }],
 ---
 
@@ -92,4 +92,5 @@ lightweight:
   manual, which is similarly lightweight
 
 Enjoy!
+
 

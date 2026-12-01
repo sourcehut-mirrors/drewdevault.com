@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-06-05"),
-.author = "Drew DeVault",
+.date = .date("2017-06-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Limited \"generics\" in C without macros or UB",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/06/05/Limited-generics-in-C.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/06/05/Limited-generics-in-C.html",
 }],
 ---
 
@@ -113,4 +113,5 @@ struct wlr_output output = wlr_output_create(&output_impl, output);
 The limitations of this approach are apparent: you cannot work with multiple
 definitions of `wlr_output_state` in the same file. However, you get improved
 type safety, have to write less code, and improve readability.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-02-05"),
-.author = "Drew DeVault",
+.date = .date("2019-02-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "My experiences at FOSDEM 2019",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/02/05/FOSDEM-recap.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/02/05/FOSDEM-recap.html",
 }],
 ---
 
@@ -101,4 +101,5 @@ hours left in-flight. FOSDEM was great - a huge thanks to the organizers and
 volunteers! I'm looking forward to next year.
 
 [^2]: Paranoia about which led me to spend some time optimizing my development environment's power consumption a bit
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-08-05"),
-.author = "Drew DeVault",
+.date = .date("2018-08-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Setting up a local dev mail server",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/08/05/Local-mail-server.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/08/05/Local-mail-server.html",
 }],
 ---
 
@@ -152,4 +152,5 @@ Add the subdomain to `/etc/hosts`:
 Run `postmap /etc/postfix/transport` and `postfix reload` and you're good to go.
 If you have the lists.sr.ht daemon working, send some emails to
 `~someone/example-list@lists.$hostname` and you should see them get picked up.
+
 

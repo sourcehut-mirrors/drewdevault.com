@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-08-11"),
-.author = "Drew DeVault",
+.date = .date("2021-08-11"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Tips for debugging your new programming language",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/08/11/Debugging-your-new-PL.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/08/11/Debugging-your-new-PL.html",
 }],
 ---
 
@@ -102,4 +102,5 @@ problems solvable. Good motivation to develop better debugging tools for your
 new language, eh? A future blog post might go over some of this with DWARF and
 possibly how to teach gdb to understand a new language natively. In the
 meantime, good luck!
+
 

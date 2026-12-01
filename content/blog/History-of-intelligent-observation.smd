@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-12-02"),
-.author = "Drew DeVault",
+.date = .date("2017-12-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A history of emergent intelligence",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/12/02/History-of-intelligent-observation.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/12/02/History-of-intelligent-observation.html",
 }],
 ---
 
@@ -229,4 +229,5 @@ means familiar to them, like maybe publishing our research documents as "blog
 posts" within the simulation.
 
 Great work, everyone. Here's to the next step.
+
 

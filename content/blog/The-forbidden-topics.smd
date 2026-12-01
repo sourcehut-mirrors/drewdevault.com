@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-09-29"),
-.author = "Drew DeVault",
+.date = .date("2023-09-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The forbidden topics",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/09/29/The-forbidden-topics.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/09/29/The-forbidden-topics.html",
 }],
 ---
 
@@ -176,4 +176,5 @@ You need to be someone who will *do something about it*.
 
 **Edit**: Case in point: this post was quietly removed by Hacker News moderators
 within 40 minutes of its submission.
+
 

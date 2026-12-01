@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-12-25"),
-.author = "Drew DeVault",
+.date = .date("2021-12-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Please use me as a resource",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/12/25/Use-me-as-a-resource.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/12/25/Use-me-as-a-resource.html",
 }],
 ---
 
@@ -37,4 +37,5 @@ I want to be personally available to you. My email address is drew@ddevault.org.
 read every email I receive, and try to respond to most of them, though it can
 sometimes take a while. Please consider me a resource for your work in FOSS. I
 hope I can help!
+
 

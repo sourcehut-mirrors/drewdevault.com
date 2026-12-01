@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-12-05"),
-.author = "Drew DeVault",
+.date = .date("2021-12-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "What desktop Linux needs to succeed in the mainstream",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/12/05/What-desktop-Linux-needs.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/12/05/What-desktop-Linux-needs.html",
 }],
 ---
 
@@ -152,4 +152,5 @@ leave that as [an exercise for the reader][stripe]. Good luck!
 
 [sourcehut]: https://sourcehut.org
 [stripe]: https://stripe.com/atlas
+
 

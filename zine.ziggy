@@ -1,4 +1,5 @@
-Site {
+.zine_version = "0.14.1-dev",
+.site = .simple(.{
     .title = "Drew DeVault's blog",
     .host_url = "https://drewdevault.com",
     .content_dir_path = "content",
@@ -13,4 +14,5 @@ Site {
         "fonts/alegreya-sc-v28-latin_latin-ext-regular.woff2",
         "publickey.txt",
     ],
-}
+}),
+

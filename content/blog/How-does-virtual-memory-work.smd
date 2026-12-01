@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-10-29"),
-.author = "Drew DeVault",
+.date = .date("2018-10-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How does virtual memory work?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/10/29/How-does-virtual-memory-work.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/10/29/How-does-virtual-memory-work.html",
 }],
 ---
 
@@ -78,4 +78,5 @@ In summary, MMUs arrived almost immediately on the computing scene, and have
 become increasingly sophisticated ever since. Virtual memory is a powerful tool
 which grants userspace programmers elegant, convenient, and efficient access to
 the underlying hardware.
+
 

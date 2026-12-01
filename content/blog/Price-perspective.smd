@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-04-04"),
-.author = "Drew DeVault",
+.date = .date("2025-04-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A Firefox addon for putting prices into perspective",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/04/04/2025-04-04-Price-perspective.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/04/04/2025-04-04-Price-perspective.html",
 }],
 ---
 
@@ -58,4 +58,5 @@ well-functioning society.
 Curious to try it out for yourself? Get Price Perspective from
 [addons.mozilla.org][amo], tell it where you live and how much money you make in
 a year, and develop your own sense of perspective.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-04-11"),
-.author = "Drew DeVault",
+.date = .date("2016-04-11"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Please use text/plain for email",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/04/11/Please-use-text-plain-for-emails.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/04/11/Please-use-text-plain-for-emails.html",
 }],
 ---
 
@@ -140,4 +140,5 @@ version. If you do this, I will at least be willing to read your emails.
 Your mail client should have an option for composing emails with plaintext. Look
 through your settings for it and it'll change the default. Then you're free!
 Tell your friends to do the same, and your email life will be happier.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-09-17"),
-.author = "Drew DeVault",
+.date = .date("2023-09-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Hyprland is a toxic community",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/09/17/Hyprland-toxicity.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/09/17/Hyprland-toxicity.html",
 }],
 ---
 
@@ -189,4 +189,5 @@ professionalism.](https://redacted.moe/f/53c4bc32.png)
 
 [Here](https://paste.sr.ht/~sircmpwn/093af570609ec87e987af6cc69c59e9624c2b280)
 is a plain text log which includes some additional discussion.
+
 

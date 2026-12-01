@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-01-08"),
-.author = "Drew DeVault",
+.date = .date("2020-01-08"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Following up on \"Hello world\"",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/01/08/Re-Slow.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/01/08/Re-Slow.html",
 }],
 ---
 
@@ -164,4 +164,5 @@ not likely to replace C for me, but it might have a place somewhere in my stack.
 [^1]: For efficient display of unskippable 30 second video ads, of course.
 [^2]: This approach is the most "fair" for comparison's sake, but it also often obscures a lot of the practical value of the benchmark in the first place. For example, how often is the branch predictor and L1 cache going to be warmed up in favor of the measured code in practice?
 [^3]: All of them being handily beaten by `/bin/yes "hello world"`
+
 

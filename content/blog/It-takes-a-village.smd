@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-03-14"),
-.author = "Drew DeVault",
+.date = .date("2022-03-14"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "It takes a village",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/03/14/It-takes-a-village.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/03/14/It-takes-a-village.html",
 }],
 ---
 
@@ -1028,4 +1028,5 @@ Each of these is a distinct person, with their own lives and aspirations, who
 took time out of those lives to help build some cool software. I owe everything
 to these wonderful, talented, dedicated people. Thank you, everyone. Let's keep
 up the good work, together.
+
 

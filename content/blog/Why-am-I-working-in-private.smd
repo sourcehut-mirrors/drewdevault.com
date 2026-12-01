@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-03-13"),
-.author = "Drew DeVault",
+.date = .date("2022-03-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Why am I building a programming language in private?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/03/13/Why-am-I-working-in-private.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/03/13/Why-am-I-working-in-private.html",
 }],
 ---
 
@@ -133,4 +133,5 @@ You know, I have a lot on my plate. All of it adds up to a lot of stress. I had
 hoped that you would help relieve some of that stress by taking me seriously
 when I explained my motivations and asked nicely for you to leave us be. I was
 wrong.
+
 

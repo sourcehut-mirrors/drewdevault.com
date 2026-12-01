@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-05-25"),
-.author = "Drew DeVault",
+.date = .date("2022-05-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Google has been DDoSing SourceHut for over a year",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/05/25/Google-has-been-DDoSing-sourcehut.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/05/25/Google-has-been-DDoSing-sourcehut.html",
 }],
 ---
 
@@ -93,4 +93,5 @@ traffic to someone else, I would make it my first priority to fix it. But I
 suppose no one will get promoted for prioritizing that at Google.
 
 [^1]: In violation of Go's own Code of Conduct, by the way, which requires that participants are notified moderator actions against them and given the opportunity to appeal. I happen to be well versed in Go's CoC given that I was banned once before without notice &mdash; a ban which was later overturned on the grounds that the moderator was wrong in the first place. Great community, guys.
+
 

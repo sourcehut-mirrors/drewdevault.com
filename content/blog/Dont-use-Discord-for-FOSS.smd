@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-12-28"),
-.author = "Drew DeVault",
+.date = .date("2021-12-28"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Please don't use Discord for FOSS projects",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/12/28/Dont-use-Discord-for-FOSS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/12/28/Dont-use-Discord-for-FOSS.html",
 }],
 ---
 
@@ -127,4 +127,5 @@ Your choices matter. Choose wisely.
 [PeerTube]: https://joinpeertube.org
 
 [^3]: Disclaimer: I am the founder of SourceHut.
+
 

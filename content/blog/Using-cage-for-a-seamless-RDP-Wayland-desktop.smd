@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-04-23"),
-.author = "Drew DeVault",
+.date = .date("2019-04-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Using Cage for a seamless remote Wayland session",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/04/23/Using-cage-for-a-seamless-RDP-Wayland-desktop.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/04/23/Using-cage-for-a-seamless-RDP-Wayland-desktop.html",
 }],
 ---
 
@@ -68,4 +68,5 @@ network transparency like some people want, but I wasn't aiming for that. It's
 just a neat thing you can do now that we have an RDP backend for wlroots. And
 congrats again to Jente - be sure to give Cage a look and see if you can think
 of any other novel use-cases, too!
+
 

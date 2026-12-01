@@ -1,12 +1,12 @@
 ---
-.date = @date("2015-11-01"),
-.author = "Drew DeVault",
+.date = .date("2015-11-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Please don't use Slack for FOSS projects",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2015/11/01/Please-stop-using-slack.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2015/11/01/Please-stop-using-slack.html",
 }],
 ---
 
@@ -151,4 +151,5 @@ use it over IRC.
 [^1]: [Slack is quietly, unintentionally killing IRC - The Next Web](http://thenextweb.com/insider/2015/03/24/slack-is-quietly-unintentionally-killing-irc/)
 [^2]: [RFC 1459](https://www.rfc-editor.org/rfc/rfc1459.txt)
 [^3]: [Github search for IRC](https://github.com/search?o=desc&q=irc&s=stars&type=Repositories&utf8=%E2%9C%93)
+
 

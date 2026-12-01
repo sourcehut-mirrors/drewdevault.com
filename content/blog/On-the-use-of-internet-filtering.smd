@@ -1,7 +1,7 @@
 ---
 .title = "On the Use of Internet Filtering",
-.date = @date("2011-07-23 12:00:00"),
-.author = "Drew DeVault",
+.date = .date("2011-07-23 12:00:00"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -81,3 +81,4 @@ legitimate times when a student would want to play games after finishing their
 assigned work.
 
 Don't use them. 
+

@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-06-10"),
-.author = "Drew DeVault",
+.date = .date("2017-06-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "An introduction to Wayland",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/06/10/Introduction-to-Wayland.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/06/10/Introduction-to-Wayland.html",
 }],
 ---
 
@@ -247,4 +247,5 @@ such as desktop shells that are actually running in the compositor rather than
 external clients. Other servers are designed for mobile use and provide a user
 experience that more closely matches the mobile experience than the traditional
 desktop experience. Wayland is designed to be flexible!
+
 

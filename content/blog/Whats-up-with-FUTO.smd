@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-10-22"),
-.author = "Drew DeVault",
+.date = .date("2025-10-22"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "What's up with FUTO?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/10/22/2025-10-22-Whats-up-with-FUTO.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/10/22/2025-10-22-Whats-up-with-FUTO.html",
 }],
 ---
 
@@ -279,4 +279,5 @@ from the political sphere entirely. FUTO should reflect on their values,
 acknowledge the political nature of their work, and consider the ways in which
 their work intersects with politics writ large, then make decisions that align
 their political actions with their political beliefs.
+
 

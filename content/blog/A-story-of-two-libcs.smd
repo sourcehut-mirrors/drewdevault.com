@@ -1,12 +1,12 @@
 ---
 .title = "A tale of two libcs",
-.date = @date("2020-09-25"),
-.author = "Drew DeVault",
+.date = .date("2020-09-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/09/25/A-story-of-two-libcs.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/09/25/A-story-of-two-libcs.html",
 }],
 ---
 
@@ -248,3 +248,4 @@ int isdigit(int c)
 ```
 
 Bye!
+

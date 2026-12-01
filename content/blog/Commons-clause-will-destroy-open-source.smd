@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-08-22"),
-.author = "Drew DeVault",
+.date = .date("2018-08-22"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The Commons Clause will destroy open source",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/08/22/Commons-clause-will-destroy-open-source.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/08/22/Commons-clause-will-destroy-open-source.html",
 }],
 ---
 
@@ -126,4 +126,5 @@ particularly for free (or "libre") software, of which there is some intersection
 with open source software. For more information on the difference, refer to
 [Richard's article on the
 subject](https://www.gnu.org/philosophy/open-source-misses-the-point.html).
+
 

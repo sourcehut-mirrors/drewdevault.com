@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-12-18"),
-.author = "Drew DeVault",
+.date = .date("2019-12-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "PinePhone review",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/12/18/PinePhone-review.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/12/18/PinePhone-review.html",
 }],
 ---
 
@@ -145,4 +145,5 @@ phone, if only the hardware existed. This is actually happening &mdash; all of
 the free software people I would hope are working on the PinePhone, are working
 on the PinePhone. And it's only $150! I could buy four of them for the price of
 the typical smartphone! And I just might!
+
 

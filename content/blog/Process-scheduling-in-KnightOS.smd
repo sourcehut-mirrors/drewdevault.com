@@ -1,12 +1,12 @@
 ---
-.date = @date("2014-09-02"),
-.author = "Drew DeVault",
+.date = .date("2014-09-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Process scheduling and multitasking in KnightOS",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2014/09/02/Process-scheduling-in-KnightOS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2014/09/02/Process-scheduling-in-KnightOS.html",
 }],
 ---
 
@@ -127,4 +127,5 @@ assembly):
 
 We're hanging out on #knightos on Freenode if you want to chat about cool
 low-level stuff like scheduling and memory management.
+
 

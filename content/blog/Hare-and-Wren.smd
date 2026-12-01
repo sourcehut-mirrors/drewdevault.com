@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-08-20"),
-.author = "Drew DeVault",
+.date = .date("2025-08-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Embedding Wren in Hare",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/08/20/2025-08-20-Hare-and-Wren.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/08/20/2025-08-20-Hare-and-Wren.html",
 }],
 ---
 
@@ -133,4 +133,5 @@ take advantage of hare-wren, and it would be nice to expand the wren::api
 library a bit more as well. If you have a Hare project which would benefit from
 embedding Wren, please let me know -- and consider sending some patches to
 improve it!
+
 

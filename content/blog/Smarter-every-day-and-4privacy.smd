@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-10-22"),
-.author = "Drew DeVault",
+.date = .date("2021-10-22"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How SmarterEveryDay's 4privacy can, and cannot, meet its goals",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/10/22/Smarter-every-day-and-4privacy.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/10/22/Smarter-every-day-and-4privacy.html",
 }],
 ---
 
@@ -201,4 +201,5 @@ to grow in the coming weeks &mdash; it's reasonably certain that it will close
 with at least $1M raised. Having met their goal, the product will presumably
 ship, and we'll see the answers to these questions eventually. The team has a
 lot of work ahead of them: good luck.
+
 

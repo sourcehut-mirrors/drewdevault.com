@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-09-17"),
-.author = "Drew DeVault",
+.date = .date("2019-09-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Don't sacrifice the right ideas to win the right words",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/09/17/The-wrong-words-but-the-right-ideas.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/09/17/The-wrong-words-but-the-right-ideas.html",
 }],
 ---
 
@@ -86,4 +86,5 @@ licenses like the Commons Clause or the debacle with RedisLabs.
 
 *Note: this article is not about Richard Stallman. I have no comment on the
 recent controversies.*
+
 

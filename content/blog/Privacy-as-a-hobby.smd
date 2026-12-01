@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-06-29"),
-.author = "Drew DeVault",
+.date = .date("2016-06-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Life, liberty, and the pursuit of privacy",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/06/29/Privacy-as-a-hobby.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/06/29/Privacy-as-a-hobby.html",
 }],
 ---
 
@@ -137,4 +137,5 @@ the man!
 [^11]: [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
 [^12]: That's the right to remain silent. Come on, you should know this.
 [^13]: [libreboot](https://libreboot.org/) is an open source BIOS. I got my laptop from [minifree](https://minifree.org/), which directly supports the libreboot project with their profits.
+
 

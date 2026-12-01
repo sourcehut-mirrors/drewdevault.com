@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-11-15"),
-.author = "Drew DeVault",
+.date = .date("2019-11-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, November 2019",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/11/15/Status-update-November-2019.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/11/15/Status-update-November-2019.html",
 }],
 ---
 
@@ -69,4 +69,5 @@ tools and recommendations for Japanese language learners.
 That's all I've got for you today, I hope it's enough! Thank you for your
 continued love and support, I'm really proud to be able to work on these
 projects for you.
+
 

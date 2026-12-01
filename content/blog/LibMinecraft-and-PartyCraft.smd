@@ -1,7 +1,7 @@
 ---
 .title = "LibMinecraft and Partycraft",
-.date = @date("2012-01-10"),
-.author = "Drew DeVault",
+.date = .date("2012-01-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -13,3 +13,4 @@ stub remains for posterity.*
 You can see what remains of it [archived here](https://web.archive.org/web/20120223233615/https://libminecraft.codeplex.com/).
 PartyCraft was a Minecraft server based on LibMinecraft. It's archived
 [here](https://github.com/ddevault/partycraft).*
+

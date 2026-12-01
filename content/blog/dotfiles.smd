@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-12-30"),
-.author = "Drew DeVault",
+.date = .date("2019-12-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Managing my dotfiles as a git repository",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/12/30/dotfiles.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/12/30/dotfiles.html",
 }],
 ---
 
@@ -99,4 +99,5 @@ files is a desirable trait even with other systems, so why not ditch the
 middleman?
 
 [^1]: `uname -m` prints out the system architecture. Try it for yourself, I bet it'll read "x86_64" or maybe "aarch64".
+
 

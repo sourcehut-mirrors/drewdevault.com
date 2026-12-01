@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-06-27"),
-.author = "Drew DeVault",
+.date = .date("2018-06-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A quick review of my Let's Encrypt setup",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/06/27/My-lets-encrypt-setup.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/06/27/My-lets-encrypt-setup.html",
 }],
 ---
 
@@ -131,4 +131,5 @@ The final step is a simple cron entry that runs the script daily:
 It's that easy. It took me a while to get a Let's Encrypt setup that was simple
 and satisfactory, but I believe I've settled on this one. I hope you find it
 useful!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-10-20"),
-.author = "Drew DeVault",
+.date = .date("2018-10-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Sway 1.0-beta.1 release highlights",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/10/20/Sway-1.0-highlights.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/10/20/Sway-1.0-highlights.html",
 }],
 ---
 
@@ -154,4 +154,5 @@ There are a few other cool features I think are worth briefly mentioning:
 For the full run-down see the [release
 notes](https://github.com/swaywm/sway/releases/tag/1.0-beta.1). Give the beta a
 try, and we're all looking forward to sway 1.0!
+
 

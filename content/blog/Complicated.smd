@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-09-08"),
-.author = "Drew DeVault",
+.date = .date("2017-09-08"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Killing ants with nuclear weapons",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/09/08/Complicated.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/09/08/Complicated.html",
 }],
 ---
 
@@ -61,4 +61,5 @@ to dismantle.
 [^2]: "Those who don't understand UNIX are doomed to reinvent it, poorly."
 [^3]: Of course, [*"...full documentation for make is maintained as a GNU info page..."*](https://xkcd.com/912/)
 [^4]: Transistors are approaching a scale where quantum problems come into play, and we are limited by the speed of light without getting any smaller. The RAM bottleneck is another serious issue, for which innovation has been stagnant for some time now.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-08-15"),
-.author = "Drew DeVault",
+.date = .date("2019-08-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, August 2019",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/08/15/Status-update-August-2019.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/08/15/Status-update-August-2019.html",
 }],
 ---
 
@@ -76,3 +76,4 @@ I've picked up the pace considerably. If you're interested in helping review the
 drafts, please let me know!
 
 That's all for today. Thank you for your continued support!
+

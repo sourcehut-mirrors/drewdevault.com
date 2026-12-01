@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-04-26"),
-.author = "Drew DeVault",
+.date = .date("2021-04-26"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Cryptocurrency is an abject disaster",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/04/26/Cryptocurrency-is-a-disaster.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/04/26/Cryptocurrency-is-a-disaster.html",
 }],
 ---
 
@@ -156,3 +156,4 @@ injected perverse incentives into technology everywhere. Fuck cryptocurrency.
   </p>
 </details>
 ```
+

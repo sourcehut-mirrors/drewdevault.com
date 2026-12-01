@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-05-05"),
-.author = "Drew DeVault",
+.date = .date("2020-05-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "We are complicit in our employer's deeds",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/05/05/We-are-complicit-in-our-employers-deeds.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/05/05/We-are-complicit-in-our-employers-deeds.html",
 }],
 ---
 
@@ -70,4 +70,5 @@ upon us much, much faster than any changes to come before. Every software
 developer possesses alone the potential of 50 engineers living just 100 years
 ago. We can apply this power for good or for ill, but it's up to each of us to
 make a deliberate choice on the matter.
+
 

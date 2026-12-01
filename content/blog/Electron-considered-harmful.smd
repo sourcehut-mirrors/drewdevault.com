@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-11-24"),
-.author = "Drew DeVault",
+.date = .date("2016-11-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Electron considered harmful",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/11/24/Electron-considered-harmful.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/11/24/Electron-considered-harmful.html",
 }],
 ---
 
@@ -103,4 +103,5 @@ For some use-cases Electron is a reasonable choice.
     music service's app obeys your OS's UI conventions
 
 Uh, that's it. That's the entire list.
+
 

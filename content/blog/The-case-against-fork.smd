@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-01-02"),
-.author = "Drew DeVault",
+.date = .date("2018-01-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "fork is not my favorite syscall",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/01/02/The-case-against-fork.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/01/02/The-case-against-fork.html",
 }],
 ---
 
@@ -127,4 +127,5 @@ leaf from plan9's book and find a happy medium between `rfork` and spawn, so you
 could use spawn to start new threads in your process space as well. To the
 brave OS designers of the future, ready to shrug off the weight of legacy:
 please reconsider fork.
+
 

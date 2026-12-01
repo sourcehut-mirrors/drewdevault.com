@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-07-26"),
-.author = "Drew DeVault",
+.date = .date("2022-07-26"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Conciseness",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/07/26/Conciseness.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/07/26/Conciseness.html",
 }],
 ---
 
@@ -18,4 +18,5 @@ quite the opposite. So: keep your faffery to a minimum. A quick "thanks!" at the
 end of a discussion will generally suffice. And, when someone is being direct
 with you, don't interpret it as a slight: simply indulge in the blissful freedom
 of a discussion absent of faffery.
+
 

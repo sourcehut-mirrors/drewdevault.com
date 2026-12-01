@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-01-17"),
-.author = "Drew DeVault",
+.date = .date("2020-01-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A philosophy of project governance",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/01/17/Effective-project-governance.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/01/17/Effective-project-governance.html",
 }],
 ---
 
@@ -111,4 +111,5 @@ project isn't for you, and future conflicts aren't going to go your way. Be
 patient with your maintainers &mdash; remember that you have the easier job.
 
 <small><sup>†</sup> According to your subjective definition of dickhead.</small>
+
 

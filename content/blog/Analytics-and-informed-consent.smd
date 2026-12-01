@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-12-04"),
-.author = "Drew DeVault",
+.date = .date("2020-12-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Web analytics should at least meet the standards of informed consent",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/12/04/Analytics-and-informed-consent.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/12/04/Analytics-and-informed-consent.html",
 }],
 ---
 
@@ -55,4 +55,5 @@ You're going to stop spying on people.
 compromising on ethics, here's an idea: compensate users for their participation
 in your research. Woah, what a wild idea! That's not very growth hacker of you,
 Drew.*
+
 

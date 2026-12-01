@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-02-24"),
-.author = "Drew DeVault",
+.date = .date("2018-02-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The path to sustainably working on FOSS full-time",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/02/24/The-road-to-sustainable-FOSS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/02/24/The-road-to-sustainable-FOSS.html",
 }],
 ---
 
@@ -126,4 +126,5 @@ I'm incredibly thankful for your support. Thank you for everything, and I'm
 looking forward to making even more cool stuff for you in the future.
 
 [^1]: Correction: that's not how taxes work, but the simplified version gives us a more conservative number - which is a good thing when your livelihood is at stake.
+
 

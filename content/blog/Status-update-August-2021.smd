@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-08-15"),
-.author = "Drew DeVault",
+.date = .date("2021-08-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, August 2021",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/08/15/Status-update-August-2021.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/08/15/Status-update-August-2021.html",
 }],
 ---
 
@@ -44,4 +44,5 @@ support movement &mdash; either write support for lists.sr.ht, or the initial
 paste.sr.ht GQL API.
 
 That's all I have to share today! Thanks for tuning in.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-11-16"),
-.author = "Drew DeVault",
+.date = .date("2021-11-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "I will pay you cash to delete your npm module",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/11/16/Cash-for-leftpad.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/11/16/Cash-for-leftpad.html",
 }],
 ---
 
@@ -112,4 +112,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
 

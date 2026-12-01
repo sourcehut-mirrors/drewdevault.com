@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-09-24"),
-.author = "Drew DeVault",
+.date = .date("2025-09-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Cloudflare bankrolls fascists",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/09/24/2025-09-24-Cloudflare-and-fascists.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/09/24/2025-09-24-Cloudflare-and-fascists.html",
 }],
 ---
 
@@ -172,4 +172,5 @@ like a fascist and quacks like a fascist... then why is Cloudflare giving them
 hundreds of thousands of dollars?
 
 [lunduke]: https://www.youtube.com/watch?v=mhqeuO9RKKk
+
 

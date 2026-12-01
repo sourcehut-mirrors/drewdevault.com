@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-02-15"),
-.author = "Drew DeVault",
+.date = .date("2020-02-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, February 2020",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/02/15/Status-update-February-2020.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/02/15/Status-update-February-2020.html",
 }],
 ---
 
@@ -61,4 +61,5 @@ This project is going to take a lot of time to complete, so I hope you'll bear
 with me for a while and trust that the results will speak for themselves. As
 always, thank you for your support, and I'm looking forward to another month of
 awesome FOSS work.
+
 

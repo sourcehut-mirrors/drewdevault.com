@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-08-10"),
-.author = "Drew DeVault",
+.date = .date("2021-08-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Police to begin regular, warrant-free searches of homes for child abuse material",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/08/10/Apple-CSAM-scanning.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/08/10/Apple-CSAM-scanning.html",
 }],
 ---
 
@@ -74,4 +74,5 @@ warrant-free.
 Won't you think of the children?
 
 [source](https://www.apple.com/child-safety/pdf/CSAM_Detection_Technical_Summary.pdf)
+
 

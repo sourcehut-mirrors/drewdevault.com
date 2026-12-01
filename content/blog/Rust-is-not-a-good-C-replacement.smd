@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-03-25"),
-.author = "Drew DeVault",
+.date = .date("2019-03-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Rust is not a good C replacement",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/03/25/Rust-is-not-a-good-C-replacement.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/03/25/Rust-is-not-a-good-C-replacement.html",
 }],
 ---
 
@@ -134,4 +134,5 @@ designing entire systems, and Rust is probably not going to be invited. I
 understand that many people, particularly those already enamored with Rust,
 won't agree with much of this article. But now you know why we are still writing
 C, and hopefully you'll stop bloody bothering us about it.
+
 

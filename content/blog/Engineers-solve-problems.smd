@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-08-17"),
-.author = "Drew DeVault",
+.date = .date("2020-08-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Software engineers solve problems",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/08/17/Engineers-solve-problems.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/08/17/Engineers-solve-problems.html",
 }],
 ---
 
@@ -42,4 +42,5 @@ you will complete the solution. This process of recursively solving problems to
 get at the one you want to solve is called "[yak
 shaving](http://catb.org/jargon/html/Y/yak-shaving.html)", and it's a necessary
 part of your workflow.
+
 

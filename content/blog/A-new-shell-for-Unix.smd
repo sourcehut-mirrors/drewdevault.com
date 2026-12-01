@@ -1,12 +1,12 @@
 ---
 .title = "rc: a new shell for Unix",
-.date = @date("2023-04-18"),
-.author = "Drew DeVault",
+.date = .date("2023-04-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/04/18/2023-04-18-A-new-shell-for-Unix.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/04/18/2023-04-18-A-new-shell-for-Unix.html",
 }],
 ---
 
@@ -217,3 +217,4 @@ It needs a small amount of polish, cleanup, and bugs fixed as well.
 
 I hope you find it interesting! I will let you know when it's done. Feel free
 to [play with it][rc] in the meanwhile, and maybe send some patches?
+

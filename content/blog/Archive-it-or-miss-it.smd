@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-06-19"),
-.author = "Drew DeVault",
+.date = .date("2017-06-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Archive it or you will miss it",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/06/19/Archive-it-or-miss-it.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/06/19/Archive-it-or-miss-it.html",
 }],
 ---
 
@@ -48,4 +48,5 @@ And archive anything you want to see again.
 ```
 0 0 * * 0 cd ~/archives && wget -m https://drewdevault.com
 ```
+
 

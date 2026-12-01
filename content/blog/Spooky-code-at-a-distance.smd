@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-01-19"),
-.author = "Drew DeVault",
+.date = .date("2021-01-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Spooky action at a distance",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/01/19/Spooky-code-at-a-distance.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/01/19/Spooky-code-at-a-distance.html",
 }],
 ---
 
@@ -89,4 +89,5 @@ Language features like this are, like all others, a trade-off. But I'm of the
 opinion that this trade is unwise: you're wagering readability, predictability,
 debuggability, and more. These features are toxic to anyone seeking stable,
 robust code. They certainly have no place in systems programming.
+
 

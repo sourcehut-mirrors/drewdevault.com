@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-10-01"),
-.author = "Drew DeVault",
+.date = .date("2020-10-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Spamtoberfest",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/10/01/Spamtoberfest.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/10/01/Spamtoberfest.html",
 }],
 ---
 
@@ -101,4 +101,5 @@ Hacktoberfest garbage.
 **Update 2020-10-03**: Digital Ocean
 [has updated their rules](https://hacktoberfest.digitalocean.com/hacktoberfest-update),
 among other things asking maintainers to opt-in, to reduce spam.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-07-01"),
-.author = "Drew DeVault",
+.date = .date("2022-07-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Porting Doom to Helios",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/07/01/Porting-DOOM-to-Helios.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/07/01/Porting-DOOM-to-Helios.html",
 }],
 ---
 
@@ -487,4 +487,5 @@ guaranteed to work on most stuff, and the PS/2 keyboard driver will only work
 with a USB keyboard if you have legacy USB emulation configured in your BIOS,
 and even then it might not work well. YMMV. It works on my ThinkPad X230. Have
 fun!
+
 

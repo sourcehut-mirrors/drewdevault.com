@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-01-30"),
-.author = "Drew DeVault",
+.date = .date("2019-01-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Why I chose Flask to build sr.ht's mini-services",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/01/30/Why-I-built-sr.ht-with-Flask.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/01/30/Why-I-built-sr.ht-with-Flask.html",
 }],
 ---
 
@@ -82,4 +82,5 @@ monolithic web app and can live within the on-rails Django experience, you might
 want to use it. But if you are making smaller apps or need to rig things up in a
 unique way - something I find myself doing almost every time - Flask is probably
 for you.
+
 

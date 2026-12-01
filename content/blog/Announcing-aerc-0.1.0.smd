@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-06-03"),
-.author = "Drew DeVault",
+.date = .date("2019-06-03"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Initial pre-release of aerc: an email client for your terminal",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/06/03/Announcing-aerc-0.1.0.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/06/03/Announcing-aerc-0.1.0.html",
 }],
 ---
 
@@ -51,4 +51,5 @@ notmuch and JMAP. Please consider
 a little Go, or [donating monthly](https://drewdevault.com/donate) to ensure I
 always have time to work on this and other free software projects. Give aerc a
 try and let me know what you think!
+
 

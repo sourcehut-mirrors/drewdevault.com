@@ -1,11 +1,11 @@
 ---
 .title = "Curtis Yarvin",
-.date = @date("2026-09-02"),
-.author = "Drew DeVault",
+.date = .date("2026-09-02"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "yarvin",
-	"profile": "yarvin.jpg",
+    "id": "yarvin",
+    "profile": "yarvin.jpg",
 }
 ---
 
@@ -31,3 +31,4 @@ Wolf]($link.page('weird-guys').unsafeRef('ewolf')).[[source]][2]
 [0]: $link.url('https://www.theguardian.com/us-news/2024/dec/21/curtis-yarvin-trump').attrs('source')
 [1]: $link.url('https://www.vanityfair.com/news/2022/04/inside-the-new-right-where-peter-thiel-is-placing-his-biggest-bets').attrs('source')
 [2]: $link.url('https://peertube.futo.org/w/eSzKtjupL928QzxPXC5k2R').attrs('source')
+

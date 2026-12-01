@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-11-01"),
-.author = "Drew DeVault",
+.date = .date("2020-11-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "What is this Gemini thing anyway, and why am I excited about it?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/11/01/What-is-Gemini-anyway.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/11/01/What-is-Gemini-anyway.html",
 }],
 ---
 
@@ -139,4 +139,5 @@ So dive in and explore! Install gmnisrv on your server and set up a Gemini space
 for yourself. Read the feeds from
 [CAPCOM](gemini://gemini.circumlunar.space/capcom/). Write some software of your
 own!
+
 

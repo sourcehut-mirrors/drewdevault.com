@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-10-08"),
-.author = "Drew DeVault",
+.date = .date("2018-10-08"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Go 1.11 got me to stop ignoring Go",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/10/08/Go-1.11.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/10/08/Go-1.11.html",
 }],
 ---
 
@@ -82,4 +82,5 @@ I still use C, Python, and more all the time and have no intention of stopping.
 A programming language which tries to fill all niches is a failed programming
 language. But, to those who were once like me: Go is good now! In fact, it's
 great! Try it!
+
 

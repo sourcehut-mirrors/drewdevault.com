@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-05-14"),
-.author = "Drew DeVault",
+.date = .date("2021-05-14"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Pinebook Pro review",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/05/14/Pinebook-Pro-review.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/05/14/Pinebook-Pro-review.html",
 }],
 ---
 
@@ -80,4 +80,5 @@ have ever used which makes a substantial improvement on the circa-2010 state of
 the art. Because ARM is a nightmare, I'm still likely to use the old ThinkPads
 for some use-cases, namely for hobby OS development and running niche operating
 systems. But my Pinebook Pro is here to stay.
+
 

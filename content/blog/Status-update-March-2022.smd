@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-03-15"),
-.author = "Drew DeVault",
+.date = .date("2022-03-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, March 2022",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/03/15/Status-update-March-2022.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/03/15/Status-update-March-2022.html",
 }],
 ---
 
@@ -158,4 +158,5 @@ transitioning back from focusing on the language to focusing on SourceHut for
 the coming month, and I expect to see some good progress here.
 
 That's all I have to share for today. Until next time!
+
 

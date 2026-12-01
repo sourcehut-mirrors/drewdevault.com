@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-12-18"),
-.author = "Drew DeVault",
+.date = .date("2021-12-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "On commercial forks of FOSS projects",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/12/18/Commercial-forks-of-FOSS-projects.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/12/18/Commercial-forks-of-FOSS-projects.html",
 }],
 ---
 
@@ -86,4 +86,5 @@ Free software is designed to be used commercially, but you have to do it
 correctly. This is a resource which is made available to companies who want to
 exploit it, but they must do so according to the terms of the licenses. It's not
 a free lunch.
+
 

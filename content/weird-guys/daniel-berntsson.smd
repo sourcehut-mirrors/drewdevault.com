@@ -1,11 +1,11 @@
 ---
 .title = "Daniel Berntsson",
-.date = @date("2026-09-01"),
-.author = "Drew DeVault",
+.date = .date("2026-09-01"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "berntsson",
-	"profile": "berntsson.webp",
+    "id": "berntsson",
+    "profile": "berntsson.webp",
 }
 ---
 
@@ -23,3 +23,4 @@ service.[[source]][1]
 
 [0]: $link.url('https://www.flamman.se/techprofil-ger-miljoner-till-orebropartiet/').attrs('source')
 [1]: $link.url('https://mullvad.net/en/help/partnerships-and-resellers').attrs('source')
+

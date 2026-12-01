@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-04-20"),
-.author = "Drew DeVault",
+.date = .date("2020-04-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Configuring aerc for git via email",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/04/20/Configuring-aerc-for-git.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/04/20/Configuring-aerc-for-git.html",
 }],
 ---
 
@@ -73,4 +73,5 @@ To git@git.sr.ht:~sircmpwn/builds.sr.ht
 
 I occasionally append a few lines asking questions about follow-up work or
 clarifying the deployment schedule for the change.
+
 

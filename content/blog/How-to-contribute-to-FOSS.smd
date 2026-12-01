@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-08-10"),
-.author = "Drew DeVault",
+.date = .date("2020-08-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "I want to contribute to your project, how do I start?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/08/10/How-to-contribute-to-FOSS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/08/10/How-to-contribute-to-FOSS.html",
 }],
 ---
 
@@ -54,4 +54,5 @@ my tips:
 If you want to work on a specific project, and you have a specific goal in mind:
 perfect! If you don't have a specific goal in mind, try to come up with some.
 And if you're still drawing a blank, consider another project.
+
 

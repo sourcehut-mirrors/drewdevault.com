@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-10-15"),
-.author = "Drew DeVault",
+.date = .date("2021-10-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, October 2021",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/10/15/Status-update-October-2021.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/10/15/Status-update-October-2021.html",
 }],
 ---
 
@@ -78,4 +78,5 @@ And a collection of minor updates:
 
 That's all for today! Take care, and thank you as always for your continued
 support. I'll see you next month!
+
 

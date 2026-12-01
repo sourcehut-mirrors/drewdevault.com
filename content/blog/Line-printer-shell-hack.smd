@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-10-30"),
-.author = "Drew DeVault",
+.date = .date("2019-10-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "An old-school shell hack on a line printer",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/10/30/Line-printer-shell-hack.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/10/30/Line-printer-shell-hack.html",
 }],
 ---
 
@@ -197,4 +197,5 @@ editor](https://www.gnu.org/fun/jokes/ed-msg.html).
 
 [^1]: Don't worry, I recycled it all.
 [^2]: In the future I want to make this use libinput or something, or eventually make a kernel module which lets you pair a USB keyboard with a line printer to make a TTY directly. Or maybe a little microcontroller which translates a USB keyboard into serial TX and forwards RX to the printer. Possibilities!
+
 

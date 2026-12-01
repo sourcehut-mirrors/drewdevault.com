@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-04-07"),
-.author = "Drew DeVault",
+.date = .date("2021-04-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "What should the next chat app look like?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/04/07/The-next-chat-app.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/04/07/The-next-chat-app.html",
 }],
 ---
 
@@ -125,4 +125,5 @@ And don't put a fucking cryptocurrency in it.
   </p>
 </details>
 ```
+
 

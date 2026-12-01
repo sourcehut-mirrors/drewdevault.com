@@ -1,15 +1,15 @@
 ---
 .title = "Alice in Wonderland and the theft of the public domain",
-.date = @date("2020-08-24"),
-.author = "Drew DeVault",
+.date = .date("2020-08-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .custom = {
-  .noindex = true,
+    "noindex": true,
 },
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/08/24/Alice-in-Wonderland.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/08/24/Alice-in-Wonderland.html",
 }],
 ---
 
@@ -83,3 +83,4 @@ window.HELP_IMPROVE_VIDEOJS = false;
   going to watch this video.</p>
 </video>
 ```
+

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-02-21"),
-.author = "Drew DeVault",
+.date = .date("2020-02-21"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Thoughts on performance & optimization",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/02/21/Thoughts-on-performance.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/02/21/Thoughts-on-performance.html",
 }],
 ---
 
@@ -90,4 +90,5 @@ to route the bottleneck out. Strive to understand how your dependencies, up to
 and including the stdlib, compiler, runtime, kernel, and so on, will perform in
 your scenario. And again to the standard library programmer: help them out by
 making your abstractions thin, and your implementations simple and debuggable.
+
 

@@ -1,11 +1,11 @@
 ---
 .title = "Eli Zaretskii",
-.date = @date("2026-11-13"),
-.author = "Drew DeVault",
+.date = .date("2026-11-13"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "zaretskii",
-	"profile": "emacs.png",
+    "id": "zaretskii",
+    "profile": "emacs.png",
 }
 ---
 
@@ -34,3 +34,4 @@ built on slave labor, because taking a position against slavery would be too
 political and therefore undermines the free software mission.
 
 [0]: $link.url('https://lists.gnu.org/archive/html/emacs-devel/2026-11/msg00128.html').attrs('source')
+

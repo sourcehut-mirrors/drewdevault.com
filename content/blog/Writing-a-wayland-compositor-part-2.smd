@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-02-22"),
-.author = "Drew DeVault",
+.date = .date("2018-02-22"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Writing a Wayland Compositor, Part 2: Rigging up the server",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/02/22/Writing-a-wayland-compositor-part-2.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/02/22/Writing-a-wayland-compositor-part-2.html",
 }],
 ---
 
@@ -159,3 +159,4 @@ introduce the concept of **surfaces**, and we will use them to render our first
 window. If you had any trouble with this article, please reach out to me at
 [drew@ddevault.org](mailto:drew@ddevault.org) or to the wlroots team at
 [#sway-devel](http://webchat.freenode.net/?channels=sway-devel&uio=d4).
+

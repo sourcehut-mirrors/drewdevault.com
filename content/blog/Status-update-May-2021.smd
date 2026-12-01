@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-05-16"),
-.author = "Drew DeVault",
+.date = .date("2021-05-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, May 2021",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/05/16/Status-update-May-2021.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/05/16/Status-update-May-2021.html",
 }],
 ---
 
@@ -70,4 +70,5 @@ The API here is a bit of a WIP, and it won't be available to users, anyway
 interface (tentatively named "iobus") in the standard library. I'm planning on
 using this to write a [finger](https://datatracker.ietf.org/doc/html/rfc1288)
 server.
+
 

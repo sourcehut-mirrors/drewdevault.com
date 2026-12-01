@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-03-09"),
-.author = "Drew DeVault",
+.date = .date("2023-03-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "When to comment that code",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/03/09/2023-03-09-Comment-or-no-comment.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/03/09/2023-03-09-Comment-or-no-comment.html",
 }],
 ---
 
@@ -239,4 +239,5 @@ deliberately and to be more aware of your ability to communicate information in
 other ways. Even if you chose to write your comments more densely than I do, I
 hope you will take care to communicate well through other mediums in your code
 as well.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-01-30"),
-.author = "Drew DeVault",
+.date = .date("2023-01-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Should private platforms engage in censorship?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/01/30/2023-01-30-Should-private-platforms-engage-in-censorship.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/01/30/2023-01-30-Should-private-platforms-engage-in-censorship.html",
 }],
 ---
 
@@ -192,4 +192,5 @@ Nevertheless, the system as it exists today produces outcomes which approximate
 both rationality and justice, and I do not stand in opposition to the increased
 application of private censorship under the current system, flawed though it may
 be.
+
 

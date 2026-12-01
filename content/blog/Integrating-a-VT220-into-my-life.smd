@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-03-22"),
-.author = "Drew DeVault",
+.date = .date("2016-03-22"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Integrating a VT220 into my life",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/03/22/Integrating-a-VT220-into-my-life.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/03/22/Integrating-a-VT220-into-my-life.html",
 }],
 ---
 
@@ -208,4 +208,5 @@ if only I could convince people to stop sending me HTML emails! I just bought a
 second VT220 for use at home, too. Life's good~
 
 [Discussion on Hacker News](https://news.ycombinator.com/item?id=11339909)
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-01-28"),
-.author = "Drew DeVault",
+.date = .date("2021-01-28"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Use open platforms — or else",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/01/28/Use-open-platforms-or-else.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/01/28/Use-open-platforms-or-else.html",
 }],
 ---
 
@@ -67,4 +67,5 @@ their users, and closed platforms exploit their users. Once you recognize this,
 you should jump ship *before* you're deplatformed, or else you're risking your
 ability to organize yourselves to move to another platform. Use open platforms —
 or else. Do it today.
+
 

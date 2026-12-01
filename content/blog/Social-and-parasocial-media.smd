@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-06-30"),
-.author = "Drew DeVault",
+.date = .date("2023-06-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Social media and \"parasocial media\"",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/06/30/Social-and-parasocial-media.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/06/30/Social-and-parasocial-media.html",
 }],
 ---
 
@@ -61,4 +61,5 @@ content itself, and not its reach, and on the people you connect with at a
 smaller scale. Whether or not this is right for you depends on your goals.
 
 I hope you enjoyed this content! Remember to like and subscribe.
+
 

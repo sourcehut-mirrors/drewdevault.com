@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-01-01"),
-.author = "Drew DeVault",
+.date = .date("2019-01-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Patches welcome",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/01/01/Patches-welcome.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/01/01/Patches-welcome.html",
 }],
 ---
 
@@ -64,4 +64,5 @@ moving. The Dawn spacecraft accelerated at 0.003 cm/s<sup>2</sup> and made it to
 
 [^1]: Especially if you have a reason to learn it, like this bug you need to fix
 [^2]: Actually, it visited 3.
+
 

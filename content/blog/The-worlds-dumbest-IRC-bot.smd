@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-03-29"),
-.author = "Drew DeVault",
+.date = .date("2021-03-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The world's stupidest IRC bot",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/03/29/The-worlds-dumbest-IRC-bot.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/03/29/The-worlds-dumbest-IRC-bot.html",
 }],
 ---
 
@@ -148,4 +148,5 @@ Anyway, there's no moral to this story. We just have a silly IRC bot and I
 thought I'd share that with you. If you want a stupid IRC bot for your own
 channel, [jsbot](https://git.sr.ht/~sircmpwn/jsbot) is available on sourcehut. I
 highly disrecommend it and disavow any responsibility for the consequences.
+
 

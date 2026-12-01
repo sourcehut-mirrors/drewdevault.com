@@ -1,12 +1,12 @@
 ---
-.date = @date("2026-03-25"),
-.author = "Drew DeVault",
+.date = .date("2026-03-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A eulogy for Vim",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2026/03/25/2026-03-25-Forking-vim.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2026/03/25/2026-03-25-Forking-vim.html",
 }],
 ---
 
@@ -119,4 +119,5 @@ with extra scrutiny.
 In short, I invite you to use Vim Classic, if you feel the same way as me, and
 to maintain it with me, contributing the patches you need to support your own
 use cases.
+
 

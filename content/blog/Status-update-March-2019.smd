@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-03-15"),
-.author = "Drew DeVault",
+.date = .date("2019-03-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, March 2019",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/03/15/Status-update-March-2019.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/03/15/Status-update-March-2019.html",
 }],
 ---
 
@@ -137,3 +137,4 @@ There's a bunch more going on with Sourcehut - paste.sr.ht, APIs, a command line
 interface for those APIs, webhooks, and more still - check out the email on
 sr.ht-announce later. That's all I have for you today. Thank you for your
 support, and until next time!
+

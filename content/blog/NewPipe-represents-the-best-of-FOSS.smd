@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-04-02"),
-.author = "Drew DeVault",
+.date = .date("2019-04-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "NewPipe represents the best of FOSS",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/04/02/NewPipe-represents-the-best-of-FOSS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/04/02/NewPipe-represents-the-best-of-FOSS.html",
 }],
 ---
 
@@ -53,4 +53,5 @@ has been contributed to by over [300 people][contributors]. You can donate
 [maintainers]: https://github.com/orgs/TeamNewPipe/people
 [contributors]: https://github.com/TeamNewPipe/NewPipe/graphs/contributors
 [donate]: https://newpipe.schabi.org/donate/
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-03-15"),
-.author = "Drew DeVault",
+.date = .date("2021-03-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, March 2021",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/03/15/Status-update-March-2021.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/03/15/Status-update-March-2021.html",
 }],
 ---
 
@@ -44,3 +44,4 @@ The call for help last month was swiftly answered, and we have 7 or 8 new
 people working on the project now. We've completed enough work to unblock many
 workstreams, which will allow these new contributors to work in parallel on
 different areas of interest, which should substantially speed up progress.
+

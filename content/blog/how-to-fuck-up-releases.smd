@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-10-12"),
-.author = "Drew DeVault",
+.date = .date("2019-10-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How to fuck up software releases",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/10/12/how-to-fuck-up-releases.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/10/12/how-to-fuck-up-releases.html",
 }],
 ---
 
@@ -76,4 +76,5 @@ here](https://paste.sr.ht/~sircmpwn/34bd575b4c37ae6102d6ede2a4ba17b2e1bb9cf8).
 
 [^1]: Each of these `_incr_version` scripts proved to have many bugs of their own, of course.
 [^2]: Eli Schwartz of Arch Linux also sent a patch to Busybox which made their gzip implementation consistent with GNU's.
+
 

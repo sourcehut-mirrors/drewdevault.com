@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-09-07"),
-.author = "Drew DeVault",
+.date = .date("2022-09-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Notes from kernel hacking in Hare, part 1",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/09/07/Kernel-hacking-with-Hare-part-1.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/09/07/Kernel-hacking-with-Hare-part-1.html",
 }],
 ---
 
@@ -298,4 +298,5 @@ bootvec slice. This code is pretty weird but to an experienced Hare programmer
 I hope you found this interesting! I'm going back to kernel hacking. Next up is
 loading the userspace ELF image into its address space. I had this working
 before but decided to rewrite it. Wish me good luck!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-07-25"),
-.author = "Drew DeVault",
+.date = .date("2022-07-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Code review at the speed of email",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/07/25/Code-review-with-aerc.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/07/25/Code-review-with-aerc.html",
 }],
 ---
 
@@ -151,4 +151,5 @@ better than this for serious FOSS maintainers.
 Feel free to reach out on IRC in #sr.ht.watercooler on Libera Chat, or [via
 email](mailto:drew@ddevault.org), if you have any questions about this workflow and
 how you can apply it to your own projects. Happy hacking!
+
 

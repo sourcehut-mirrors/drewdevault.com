@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-12-20"),
-.author = "Drew DeVault",
+.date = .date("2018-12-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Porting Alpine Linux to RISC-V",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/12/20/Porting-Alpine-Linux-to-RISC-V.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/12/20/Porting-Alpine-Linux-to-RISC-V.html",
 }],
 ---
 
@@ -121,4 +121,5 @@ Closing note: big thanks to the help from the community in #riscv on Freenode,
 and to the hard work of the Debian and Fedora teams paving a lot of the way and
 getting patches out there for lots of software! I still got to have all the fun
 working on musl so I wasn't entirely on the beaten path :)
+
 

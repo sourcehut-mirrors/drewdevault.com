@@ -1,11 +1,11 @@
 ---
 .title = "Justin M. Keyes",
-.date = @date("2026-09-07"),
-.author = "Drew DeVault",
+.date = .date("2026-09-07"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "justinmk",
-	"profile": "justinmk.jpg",
+    "id": "justinmk",
+    "profile": "justinmk.jpg",
 }
 ---
 
@@ -34,3 +34,4 @@ first place.
 [2]: $link.url('https://www.omacon.org/#speakers').attrs('source')
 [3]: $link.url('https://redacted.moe/f/c2f6714c.png').attrs('source')
 [4]: $link.url('https://redacted.moe/f/70cfd6b8.png').attrs('source')
+

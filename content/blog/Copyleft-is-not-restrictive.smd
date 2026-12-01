@@ -1,12 +1,12 @@
 ---
-.date = @date("2024-04-19"),
-.author = "Drew DeVault",
+.date = .date("2024-04-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Copyleft licenses are not “restrictive”",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2024/04/19/2024-04-19-Copyleft-is-not-restrictive.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2024/04/19/2024-04-19-Copyleft-is-not-restrictive.html",
 }],
 ---
 
@@ -133,4 +133,5 @@ different *if*s. Neither form of license says "you cannot use this software *if*
 Permissive licenses and copyleft licenses are both free software, but only the
 latter provides a guarantee of rights, and while both might be free only the
 latter provides *freedom*.
+
 

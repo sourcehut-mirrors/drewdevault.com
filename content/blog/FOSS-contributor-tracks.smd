@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-07-29"),
-.author = "Drew DeVault",
+.date = .date("2019-07-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "FOSS contributor tracks",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/07/29/FOSS-contributor-tracks.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/07/29/FOSS-contributor-tracks.html",
 }],
 ---
 
@@ -83,4 +83,5 @@ with contributors bringing a variety of skills to support each other at every
 level and enjoy the work they're doing. The bus factor is low and everyone
 maintains a healthy and productive relationship with the project - yourself
 included.
+
 

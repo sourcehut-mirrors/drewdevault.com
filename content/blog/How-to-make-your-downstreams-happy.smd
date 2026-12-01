@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-02-09"),
-.author = "Drew DeVault",
+.date = .date("2021-02-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How to make your downstream users happy",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/02/09/How-to-make-your-downstreams-happy.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/02/09/How-to-make-your-downstreams-happy.html",
 }],
 ---
 
@@ -70,4 +70,5 @@ In short, to make your downstreams happy:
 Overall, this is pretty easy stuff, and good practices which pay off in other
 respects as well. Here's a big "thanks" in advance from your future downstreams
 for your efforts in this regard!
+
 

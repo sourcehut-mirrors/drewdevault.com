@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-02-05"),
-.author = "Drew DeVault",
+.date = .date("2018-02-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Introduction to POSIX shell",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/02/05/Introduction-to-POSIX-shell.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/02/05/Introduction-to-POSIX-shell.html",
 }],
 ---
 
@@ -105,4 +105,5 @@ to the maintainer of man-pages about this.
 
 [^1]: A reader points out that macOS ships an ancient version of bash.
 [^2]: *2018-05-15 correction*: `#!/bin/sh` is unfortunately not standardized by POSIX. However, I still recommend its use, as most operating systems will place it there. The portable way to invoke shell scripts is `sh path/to/script`.
+
 

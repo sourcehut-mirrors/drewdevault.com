@@ -1,11 +1,12 @@
 ---
 .title = "Dynamic linking bad",
-.date = @date("2026-04-02"),
-.author = "Drew DeVault",
+.date = .date("2026-04-02"),
+.authors = ["Drew DeVault"],
 .layout = "singletons/dynlib.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/dynlib.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/dynlib.html",
 }],
 --- 
+

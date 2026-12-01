@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-09-21"),
-.author = "Drew DeVault",
+.date = .date("2020-09-21"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "TOFU recommendations for Gemini",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/09/21/Gemini-TOFU.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/09/21/Gemini-TOFU.html",
 }],
 ---
 
@@ -87,4 +87,5 @@ Bonus recommendation for servers: you **should** use a self-signed certificate,
 and you **should not** use a certificate signed by one of the mainstream
 certificate authorities. We don't need to carry along the legacy CA cabal into
 our brave new Gemini future.
+
 

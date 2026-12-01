@@ -1,12 +1,12 @@
 ---
-.date = @date("2026-01-12"),
-.author = "Drew DeVault",
+.date = .date("2026-01-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Redesigning my microkernel from the ground up",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2026/01/12/2026-01-12-Hermes-from-the-ground-up.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2026/01/12/2026-01-12-Hermes-from-the-ground-up.html",
 }],
 ---
 
@@ -113,4 +113,5 @@ meantime, feel free to poke around the code and play around with it. There is
 also some [early documentation](https://hermes.ares-os.org/) available for you
 to read if you wish. I'm hanging out in #ares on Libera Chat if you have any
 questions.
+
 

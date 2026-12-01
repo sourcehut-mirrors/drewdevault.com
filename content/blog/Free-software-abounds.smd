@@ -1,7 +1,7 @@
 ---
 .title = "Free Software Abounds",
-.date = @date("2011-08-31"),
-.author = "Drew DeVault",
+.date = .date("2011-08-31"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -32,3 +32,4 @@ there are a few more projects that are hidden from view at the moment.
 In other news, I'll be picking Windows Phone 7 development back up again, and
 you can expect lots of information about Mango and all the cool, open-source
 apps you could ever want. 
+

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-06-26"),
-.author = "Drew DeVault",
+.date = .date("2020-06-26"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "General-purpose OS, special-purpose OS, and now: vendor-purpose OS",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/06/26/Vendor-purpose-OS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/06/26/Vendor-purpose-OS.html",
 }],
 ---
 
@@ -50,4 +50,5 @@ reasons. These changes *are* making improvements for one purpose: the vendor's
 purpose. Therefore, I am going to start refering to these operating systems as
 "vendor purpose", generally alongside a curse and a raising of the middle
 finger.
+
 

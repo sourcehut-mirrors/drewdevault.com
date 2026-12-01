@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-03-15"),
-.author = "Drew DeVault",
+.date = .date("2017-03-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Principles for C programming",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/03/15/How-I-learned-to-stop-worrying-and-love-C.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/03/15/How-I-learned-to-stop-worrying-and-love-C.html",
 }],
 ---
 
@@ -123,4 +123,5 @@ C is the shit. I love it, and I hope more people can learn to see it the way I
 do. Good luck!
 
 [^1]: Defining constants with them is fine, though
+
 

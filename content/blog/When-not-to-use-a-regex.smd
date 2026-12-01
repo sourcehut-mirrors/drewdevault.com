@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-08-13"),
-.author = "Drew DeVault",
+.date = .date("2017-08-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "When not to use a regex",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/08/13/When-not-to-use-a-regex.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/08/13/When-not-to-use-a-regex.html",
 }],
 ---
 
@@ -84,4 +84,5 @@ the number to be assigned to someone until you ask the Social Security
 Administration about it!
 
 Get the picture?
+
 

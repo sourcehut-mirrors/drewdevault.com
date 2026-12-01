@@ -1,12 +1,12 @@
 ---
 .title = "Setting a new focus for my blog",
-.date = @date("2023-01-22"),
-.author = "Drew DeVault",
+.date = .date("2023-01-22"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/01/22/2023-01-22-A-new-focus.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/01/22/2023-01-22-A-new-focus.html",
 }],
 ---
 
@@ -82,3 +82,4 @@ care about the most. Hopefully I find it more rewarding to write in this manner,
 and you find the results more compelling to read! Stay tuned.
 
 $ rm ~/sources/drewdevault.com/todo.txt
+

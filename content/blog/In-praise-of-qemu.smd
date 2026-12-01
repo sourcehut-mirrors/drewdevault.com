@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-09-02"),
-.author = "Drew DeVault",
+.date = .date("2022-09-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "In praise of qemu",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/09/02/2022-09-02-In-praise-of-qemu.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/09/02/2022-09-02-In-praise-of-qemu.html",
 }],
 ---
 
@@ -90,4 +90,5 @@ SourceHut][5] to make the process easier for novices.
 
 So, to Fabrice, and the thousands of other contributors to qemu, I offer my
 thanks. qemu is one of my favorite pieces of software.
+
 

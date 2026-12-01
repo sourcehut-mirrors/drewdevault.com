@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-06-15"),
-.author = "Drew DeVault",
+.date = .date("2019-06-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, June 2019",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/06/15/Status-update-June-2019.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/06/15/Status-update-June-2019.html",
 }],
 ---
 
@@ -101,3 +101,4 @@ going to try and find time to invest more in Alpine Linux on RISC-V this month.
 From the bottom of my heart, thank you again for lending your support. I've
 never been busier, happier, and more productive than I have been since working
 on FOSS full-time. Let's keep building awesome software together.
+

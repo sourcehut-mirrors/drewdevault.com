@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-09-20"),
-.author = "Drew DeVault",
+.date = .date("2020-09-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The unrealized potential of federation",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/09/20/The-potential-of-federation.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/09/20/The-potential-of-federation.html",
 }],
 ---
 
@@ -86,4 +86,5 @@ would much rather build walled gardens and centralize, centralize, centralize
 &mdash; it's more profitable!  Democratic software which puts control into the
 hands of the users is something we're going to have to take for ourselves. Viva
 la federación!
+
 

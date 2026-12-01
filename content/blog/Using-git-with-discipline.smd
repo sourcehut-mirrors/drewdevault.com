@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-02-25"),
-.author = "Drew DeVault",
+.date = .date("2019-02-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Tips for a disciplined git workflow",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/02/25/Using-git-with-discipline.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/02/25/Using-git-with-discipline.html",
 }],
 ---
 
@@ -117,4 +117,5 @@ to squash it into an earlier commit.
   `git send-email -1 HEAD~2`, and `git push origin HEAD~2:master`.
 
 [rev-select]: https://git-scm.com/book/en/v2/Git-Tools-Revision-Selection
+
 

@@ -1,11 +1,11 @@
 ---
 .title = "Daniel J. Bernstein",
-.date = @date("2026-08-31"),
-.author = "Drew DeVault",
+.date = .date("2026-08-31"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "djb",
-	"profile": "bernstein.jpg",
+    "id": "djb",
+    "profile": "bernstein.jpg",
 }
 ---
 
@@ -30,3 +30,4 @@ Jacob, Daniel, and Tanja.[[source]][3]
 [1]: $link.url('https://research.tue.nl/en/persons/jacob-r-appelbaum/supervised-student-theses/').attrs('source')
 [2]: $link.url('https://www.hyperelliptic.org/tanja/students.html').attrs('source')
 [3]: $link.url('https://medium.com/@hdevalence/when-hell-kept-on-payroll-somewhere-is-where-you-are-f419d3022d0').attrs('source')
+

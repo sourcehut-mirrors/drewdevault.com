@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-09-10"),
-.author = "Drew DeVault",
+.date = .date("2018-09-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Getting started with qemu",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/09/10/Getting-started-with-qemu.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/09/10/Getting-started-with-qemu.html",
 }],
 ---
 
@@ -106,4 +106,5 @@ There's really no excuse to be using any other hypervisor[^1]. They're all
 dogshit compared to qemu.
 
 [^1]: Especially VirtualBox. If you use VirtualBox after reading this article you make poor life choices and are an embarrassment to us all.
+
 

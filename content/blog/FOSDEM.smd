@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-01-24"),
-.author = "Drew DeVault",
+.date = .date("2023-01-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "My plans at FOSDEM: SourceHut, Hare, and Helios",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/01/24/2023-01-24-FOSDEM.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/01/24/2023-01-24-FOSDEM.html",
 }],
 ---
 
@@ -67,4 +67,5 @@ Sunday 13:00 at H.1308 (Rolin)
 > introduce the design and rationale for Helios, address some details of its
 > implementation, compare it with seL4, and elaborate on the broader plans for
 > the system.
+
 

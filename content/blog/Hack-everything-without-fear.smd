@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-03-17"),
-.author = "Drew DeVault",
+.date = .date("2018-03-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Hack everything without fear",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/03/17/Hack-everything-without-fear.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/03/17/Hack-everything-without-fear.html",
 }],
 ---
 
@@ -62,4 +62,5 @@ your system works, and in the places your knowledge is lacking you should make
 it your business to study up. The more you do this, the less scary foreign code
 will become, and the more productive you will be. No longer will you be stuck in
 your tracks because your problem leads you away from the beaten path!
+
 

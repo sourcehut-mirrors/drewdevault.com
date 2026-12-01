@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-01-18"),
-.author = "Drew DeVault",
+.date = .date("2022-01-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Pine64 should re-evaluate their community priorities",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/01/18/Pine64s-weird-priorities.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/01/18/Pine64s-weird-priorities.html",
 }],
 ---
 
@@ -87,4 +87,5 @@ around their devices, and as the ones actually selling the devices, they're the
 only entity in this equation with the budget to actually do so. Pine64 is doing
 some really amazing work! However, a better financial strategy is called for
 here. Give it some thought, guys.
+
 

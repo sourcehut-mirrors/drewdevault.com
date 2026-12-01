@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-11-16"),
-.author = "Drew DeVault",
+.date = .date("2021-11-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Python: Please stop screwing over Linux distros",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/11/16/Python-stop-screwing-distros-over.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/11/16/Python-stop-screwing-distros-over.html",
 }],
 ---
 
@@ -88,4 +88,5 @@ left out:
 - https://xkcd.com/927/
 
 Further reading: [Developers: Let distros do their job](https://drewdevault.com/2021/09/27/Let-distros-do-their-job.html)
+
 

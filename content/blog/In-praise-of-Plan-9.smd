@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-11-12"),
-.author = "Drew DeVault",
+.date = .date("2022-11-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "In praise of Plan 9",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/11/12/In-praise-of-Plan-9.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/11/12/In-praise-of-Plan-9.html",
 }],
 ---
 
@@ -109,4 +109,5 @@ distribution. Everything you're comfortable and familiar with in your normal
 Unix setup will not translate to Plan 9. Come to Plan 9 empty handed, and let it
 fill those hands with its ideas. You will come away from the experience as a
 better programmer.
+
 

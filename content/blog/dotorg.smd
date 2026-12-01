@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-11-29"),
-.author = "Drew DeVault",
+.date = .date("2019-11-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Take action to save .org and prosecute those who sold out the internet",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/11/29/dotorg.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/11/29/dotorg.html",
 }],
 ---
 
@@ -126,4 +126,5 @@ digitally, then email it to the address shown on the page.[^1]
 
 Happy Thanksgiving! Funny how this all happened right when the American public
 would be distracted...
+
 

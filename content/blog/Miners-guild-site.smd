@@ -1,7 +1,7 @@
 ---
 .title = "Miners' Guild Site",
-.date = @date("2011-12-01"),
-.author = "Drew DeVault",
+.date = .date("2011-12-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -24,3 +24,4 @@ myself that add some of the things we needed, such as better banning, item
 restrictions, chest protection, and - of course - exploding arrows (this can be
 toggled).  It was great contributing to help make my friend's server as awesome
 as possible.  Come visit sometime if you play Minecraft! 
+

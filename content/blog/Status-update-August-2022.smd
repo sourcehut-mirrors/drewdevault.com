@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-08-16"),
-.author = "Drew DeVault",
+.date = .date("2022-08-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, August 2022",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/08/16/Status-update-August-2022.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/08/16/Status-update-August-2022.html",
 }],
 ---
 
@@ -39,4 +39,5 @@ these, we can expect a bunch of updates in short order.
 
 SourceHut news will be covered in the "what's cooking" post later today. That's
 all for now! Thanks for tuning in.
+
 

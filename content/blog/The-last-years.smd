@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-02-13"),
-.author = "Drew DeVault",
+.date = .date("2018-02-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The last years",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/02/13/The-last-years.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/02/13/The-last-years.html",
 }],
 ---
 
@@ -168,4 +168,5 @@ announced that all travel...
 
 Inspired by this excellent (and scary) talk at DEFCON 25:
 [John Sotos - Genetic Diseases to Guide Digital Hacks of the Human Genome](https://www.youtube.com/watch?v=HKQDSgBHPfY)
+
 

@@ -1,11 +1,11 @@
 ---
 .title = "Louis Rossmann",
-.date = @date("2026-09-02"),
-.author = "Drew DeVault",
+.date = .date("2026-09-02"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "rossmann",
-	"profile": "rossmann.png",
+    "id": "rossmann",
+    "profile": "rossmann.png",
 }
 ---
 
@@ -31,3 +31,4 @@ posting there from 2023 to the present under the username "larossmann".
 [0]: $link.url('https://www.youtube.com/watch?v=tca6xsBEuGw').attrs('source')
 [1]: $link.url('https://www.youtube.com/watch?v=iFn5t4etqNg&lc=Ugx7ba2sI30CGEylY_R4AaABAg').attrs('source')
 [2]: $link.url('https://www.youtube.com/watch?v=OI2ZogP8KzA&lc=UgyAz6SdngjMNAYNcTx4AaABAg.A_2rRJEyWvWA_33KfFWL6c').attrs('source')
+

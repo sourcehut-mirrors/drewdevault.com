@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-03-06"),
-.author = "Drew DeVault",
+.date = .date("2021-03-06"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The corporate surveillance machine is killing people",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/03/06/Corporate-surveillance-murder.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/03/06/Corporate-surveillance-murder.html",
 }],
 ---
 
@@ -53,4 +53,5 @@ you've never met was orphaned, and doesn't have a family anymore. Who's going to
 feed them? Is there really no other way for you to support your family?
 
 Don't fucking kill your users.
+
 

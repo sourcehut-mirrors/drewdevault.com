@@ -1,12 +1,9 @@
 ---
 .title = "Mitchell Hashimoto",
-.date = @date("2026-09-14"),
-.author = "Drew DeVault",
+.date = .date("2026-09-14"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
-.custom = {
-	"id": "hashimoto",
-	"profile": "hashimoto.webp"
-}
+.custom = { "id": "hashimoto", "profile": "hashimoto.webp" }
 ---
 
 **Known for**: Hashicorp (co-founder), Terraform, Vagrant, etc; Ghostty; Superlogical
@@ -37,3 +34,4 @@ Omarchy.[[source]][4]
 [dhh]: $link.page('weird-guys').unsafeRef('dhh')
 [rauch]: $link.page('weird-guys').unsafeRef('rauch')
 [kling]: $link.page('weird-guys').unsafeRef('kling')
+

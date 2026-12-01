@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-06-09"),
-.author = "Drew DeVault",
+.date = .date("2025-06-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Unionize or die",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/06/09/2025-06-09-Unionize-or-die.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/06/09/2025-06-09-Unionize-or-die.html",
 }],
 ---
 
@@ -459,4 +459,5 @@ General:
 * [Organize Now!](https://www.organisenow.org.uk/) (UK)
 
 [Send me more](mailto:drew@ddevault.org) resources to add here!
+
 

@@ -1,7 +1,7 @@
 ---
 .title = "Rewrote my blog with Zine",
-.date = @date("2026-04-19"),
-.author = "Drew DeVault",
+.date = .date("2026-04-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -90,3 +90,4 @@ restore some of that given enough time.
 I've also gone ahead and imported the *really old* stuff from Blogspot. The
 whole lot is garbage, but if you're curious to see where I started out, these
 old posts are more accessible now.
+

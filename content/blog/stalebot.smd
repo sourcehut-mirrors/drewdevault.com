@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-10-26"),
-.author = "Drew DeVault",
+.date = .date("2021-10-26"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "GitHub stale bot considered harmful",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/10/26/stalebot.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/10/26/stalebot.html",
 }],
 ---
 
@@ -62,4 +62,5 @@ discussed before: somewhere to collect more details, workarounds, and additional
 information for users who experience a bug or want a feature, and to plan for
 its eventual implementation at an undefined point in the future, either from a
 SourceHut maintainer or from the community.
+
 

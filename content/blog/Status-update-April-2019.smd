@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-04-15"),
-.author = "Drew DeVault",
+.date = .date("2019-04-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, April 2019",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/04/15/Status-update-April-2019.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/04/15/Status-update-April-2019.html",
 }],
 ---
 
@@ -95,3 +95,4 @@ I'll leave you with a fun weekend project I did shortly after the last update:
 with bandwidth and the site doesn't work great on mobile - so your milage may
 vary - but it is a cool artsy restoration project nonetheless. Until next time,
 and thank you for your support!
+

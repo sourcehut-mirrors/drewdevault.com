@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-05-05"),
-.author = "Drew DeVault",
+.date = .date("2017-05-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Building a \"real\" Linux distro",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/05/05/Building-a-real-Linux-distro.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/05/05/Building-a-real-Linux-distro.html",
 }],
 ---
 
@@ -113,4 +113,5 @@ impossible to package everything yourself. Speaking of which, check out
 much marketing for this distro yet, but I do have a little bit of help. If
 you're interested in contributing in a new distro, we have lots of work for you
 to do!
+
 

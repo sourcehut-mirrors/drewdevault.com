@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-01-13"),
-.author = "Drew DeVault",
+.date = .date("2017-01-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The only problem with Python 3's str is that you don't grok it",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/01/13/The-problem-with-Python-3.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/01/13/The-problem-with-Python-3.html",
 }],
 ---
 
@@ -161,4 +161,5 @@ Python 3 is better. Much, much better. For every legitimate criticism of Python
 of sane string handling, type decorations, async/await, and more awesome
 features. Every library supports it now. Let go of your biases and evaluate the
 language honestly.
+
 

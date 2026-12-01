@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-03-29"),
-.author = "Drew DeVault",
+.date = .date("2022-03-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "It is important for free software to use free software infrastructure",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/03/29/free-software-free-infrastructure.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/03/29/free-software-free-infrastructure.html",
 }],
 ---
 
@@ -147,4 +147,5 @@ P.S. If your project is already established on non-free platforms, the easiest
 time to revisit this choice is right now. It will only ever get more difficult
 to move as your project grows and gets further established on proprietary
 platforms. Please consider moving sooner rather than later.
+
 

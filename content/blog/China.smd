@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-11-20"),
-.author = "Drew DeVault",
+.date = .date("2019-11-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "China",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/11/20/China.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/11/20/China.html",
 }],
 ---
 
@@ -217,4 +217,5 @@ of the Communist Party of China's behavior and premise for governance. And I
 call for an ultimatum to protect our allies from slaughter.
 
 [^china-gdp]: [List of countries by GDP (nominal) - Wikipedia](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal))
+
 

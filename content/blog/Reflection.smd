@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-10-05"),
-.author = "Drew DeVault",
+.date = .date("2021-10-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How reflection works in Hare",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/10/05/Reflection.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/10/05/Reflection.html",
 }],
 ---
 
@@ -412,4 +412,5 @@ should know about, then feel free to reach out. Experts are perferred, motivated
 enthusiasts are acceptable. [Send me an email][mail] if you want to help!*
 
 [mail]: mailto:drew@ddevault.org
+
 

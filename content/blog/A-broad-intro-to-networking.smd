@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-12-06"),
-.author = "Drew DeVault",
+.date = .date("2016-12-06"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A broad intro to networking",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/12/06/A-broad-intro-to-networking.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/12/06/A-broad-intro-to-networking.html",
 }],
 ---
 
@@ -250,3 +250,4 @@ understanding of level 4 as well.
 Please leave some feedback if you appreciated this article - I may do more
 similar articles in the future, giving a broad introduction to other topics. The
 next topics I have in mind are security and encryption (as separate posts).
+

@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-01-07"),
-.author = "Drew DeVault",
+.date = .date("2021-01-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "History will not remember us fondly",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/01/07/History-will-not-remember-us-fondly.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/01/07/History-will-not-remember-us-fondly.html",
 }],
 ---
 
@@ -93,4 +93,5 @@ Perhaps future generations won't remember us after all, considering that in that
 same relentless pursuit of profits we are vigorously rendering the Earth
 uninhabitable. But, if they do live to remember us, they will remember us as a
 wicked, cruel, and unempathetic lot. We will be remembered in disgrace.
+
 

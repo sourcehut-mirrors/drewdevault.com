@@ -1,7 +1,7 @@
 ---
 .title = "New sysadmin lecture",
-.date = @date("2026-04-02"),
-.author = "Drew DeVault",
+.date = .date("2026-04-02"),
+.authors = ["Drew DeVault"],
 .layout = "page.shtml",
 --- 
 
@@ -40,3 +40,4 @@ PGP challenge.
 This also applies to normal requests from users - don't let someone impersonate
 another user in an attempt to gain access to or manipulate their account. Be
 especially careful with requests from users with 2FA enabled.
+

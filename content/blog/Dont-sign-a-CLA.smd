@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-10-05"),
-.author = "Drew DeVault",
+.date = .date("2018-10-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Don't sign a CLA",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/10/05/Dont-sign-a-CLA.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/10/05/Dont-sign-a-CLA.html",
 }],
 ---
 
@@ -81,4 +81,5 @@ Update April 2021: I wrote a follow-up article about the Developer Certificate
 of Origin in particular: [The Developer Certificate of Origin is a great alternative to a CLA][dco]
 
 [dco]: DCO
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-09-17"),
-.author = "Drew DeVault",
+.date = .date("2016-09-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Using the right tool for the job",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/09/17/Use-the-right-tool.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/09/17/Use-the-right-tool.html",
 }],
 ---
 
@@ -55,4 +55,5 @@ languages, frameworks, libraries, and platforms I don't know how to use. I'm
 sort of waiting for projects that would be well suited to things like Rust or
 Django or Lisp or even Plan 9. Remember, the skills you already know make for a
 great hammer, but you shouldn't nail screws to the wall.
+
 

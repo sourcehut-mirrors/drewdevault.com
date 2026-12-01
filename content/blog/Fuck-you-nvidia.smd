@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-10-26"),
-.author = "Drew DeVault",
+.date = .date("2017-10-26"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Nvidia sucks and I'm sick of it",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/10/26/Fuck-you-nvidia.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/10/26/Fuck-you-nvidia.html",
 }],
 ---
 
@@ -67,4 +67,5 @@ it - particularly nouveau. It's more throwing code/blobs over the wall and
 expecting everyone to change for them.
 
 [^1]: Mainlined means that they are included in the upstream Linux kernel source code.
+
 

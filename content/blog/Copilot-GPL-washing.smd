@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-06-23"),
-.author = "Drew DeVault",
+.date = .date("2022-06-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "GitHub Copilot and open source laundering",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/06/23/Copilot-GPL-washing.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/06/23/Copilot-GPL-washing.html",
 }],
 ---
 
@@ -236,4 +236,5 @@ represents a flagrant disregard of FOSS licensing in of itself, and it enables
 similar disregard &mdash; deliberate or otherwise &mdash; among its users. I
 hope they will heed my suggestions, and I hope that my words to the free
 software community offer some concrete ways to move forward with this problem.
+
 

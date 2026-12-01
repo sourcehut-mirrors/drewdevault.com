@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-10-22"),
-.author = "Drew DeVault",
+.date = .date("2020-10-22"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Firefox: The Jewel^WEmbarassment of Open Source",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/10/22/Firefox-the-embarassment-of-FOSS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/10/22/Firefox-the-embarassment-of-FOSS.html",
 }],
 ---
 
@@ -66,4 +66,5 @@ weekend.
 [Gemini]: https://gemini.circumlunar.space/
 
 Forget about the web, it's a lost cause. Let's move on.
+
 

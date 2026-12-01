@@ -1,11 +1,11 @@
 ---
 .title = "Jeff Geerling",
-.date = @date("2026-09-07"),
-.author = "Drew DeVault",
+.date = .date("2026-09-07"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "geerling",
-	"profile": "geerling.jpg",
+    "id": "geerling",
+    "profile": "geerling.jpg",
 }
 ---
 
@@ -31,3 +31,4 @@ another where he argued that a "genetic disposition to homosexuality" was not
 [1]: $link.url('https://www.reddit.com/r/Nebula/comments/1nvzjpx/grady_from_practical_engineering_shouts_out/').attrs('source')
 [2]: $link.url('https://web.archive.org/web/20250726182322/https://www.jeffgeerling.com/articles/religion/abortion-cases-of-rape').attrs('source')
 [3]: $link.url('https://web.archive.org/web/20241015121343/https://www.jeffgeerling.com/blog/2011/exodus-app-%E2%80%93-pulled-app-store').attrs('source')
+

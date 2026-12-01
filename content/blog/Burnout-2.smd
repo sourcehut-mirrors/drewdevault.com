@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-06-29"),
-.author = "Drew DeVault",
+.date = .date("2023-06-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Burnout and the quiet failures of the hacker community",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/06/29/Burnout-2.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/06/29/Burnout-2.html",
 }],
 ---
 
@@ -92,4 +92,5 @@ writing, insofar as I find satisfaction in it. Life goes on.
 
 Be there for the people you love, and love more people, and be there for them,
 too.
+
 

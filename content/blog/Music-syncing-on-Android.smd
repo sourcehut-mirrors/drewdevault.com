@@ -1,12 +1,12 @@
 ---
-.date = @date("2013-08-24"),
-.author = "Drew DeVault",
+.date = .date("2013-08-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Custom Music Syncing on Android",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2013/08/24/Music-syncing-on-Android.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2013/08/24/Music-syncing-on-Android.html",
 }],
 ---
 
@@ -116,4 +116,5 @@ possible points for improvement:
 After all of this, I now have a nice setup that syncs music to my phone so I can listen to it with Apollo. I might switch
 away from Apollo, though, it's pretty buggy. [Let me know](mailto:drew@ddevault.org) if you can suggest an alternative music
 player, or if you get stuck working through this procedure yourself.
+
 

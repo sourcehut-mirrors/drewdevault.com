@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-03-23"),
-.author = "Drew DeVault",
+.date = .date("2021-03-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The complete guide for open sourcing video games",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/03/23/Open-sourcing-video-games.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/03/23/Open-sourcing-video-games.html",
 }],
 ---
 
@@ -267,4 +267,5 @@ List of FOSS games inspired by this guide:
 - [Castaway](https://www.usebox.net/jjm/blog/castaway-source-code/)
 - [The Return of Traxtor](https://www.usebox.net/jjm/blog/the-return-of-traxtor-cpc-source-code/)
 - Yours?
+
 

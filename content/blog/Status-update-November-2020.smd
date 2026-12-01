@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-11-15"),
-.author = "Drew DeVault",
+.date = .date("2020-11-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, November 2020",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/11/15/Status-update-November-2020.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/11/15/Status-update-November-2020.html",
 }],
 ---
 
@@ -124,4 +124,5 @@ msghdr m={0};m.msg_iov=&n;m.msg_iovlen=1;m.msg_control=q;m.msg_controllen=sizeof
 ```
 
 You're welcome!
+
 

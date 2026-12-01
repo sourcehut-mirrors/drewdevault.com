@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-10-12"),
-.author = "Drew DeVault",
+.date = .date("2022-10-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "In praise of ffmpeg",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/10/12/In-praise-of-ffmpeg.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/10/12/In-praise-of-ffmpeg.html",
 }],
 ---
 
@@ -92,4 +92,5 @@ touched the lives of every reader, whether they know it or not. If you've ever
 watched TV, or gone to a movie, or watched videos online, or listened to a
 podcast, odds are that ffmpeg was involved in making it possible. It is one of
 the most well-executed and important software projects of all time.
+
 

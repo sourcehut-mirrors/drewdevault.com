@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-05-01"),
-.author = "Drew DeVault",
+.date = .date("2023-05-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Burnout",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/05/01/2023-05-01-Burnout.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/05/01/2023-05-01-Burnout.html",
 }],
 ---
 
@@ -61,4 +61,5 @@ colleagues at SourceHut, who have been happy to pick up some of the slack. I
 have established a formal group of maintainers for Hare and given them my
 blessing to work without seeking my approval. My projects will remain healthy as
 I take a leave. See you soon.
+
 

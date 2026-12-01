@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-12-30"),
-.author = "Drew DeVault",
+.date = .date("2021-12-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Breaking down a small language design proposal",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/12/30/Language-design-considerations.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/12/30/Language-design-considerations.html",
 }],
 ---
 
@@ -209,4 +209,5 @@ hope you found that interesting and insightful!
 improvements planned which will affect these features &mdash; particularly with
 respect to handling allocation failures. Additionally, some of the code samples
 were simplified for illustrative purposes.*
+
 

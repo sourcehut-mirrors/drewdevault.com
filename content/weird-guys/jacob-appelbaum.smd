@@ -1,11 +1,11 @@
 ---
 .title = "Jacob Appelbaum",
-.date = @date("2026-08-31"),
-.author = "Drew DeVault",
+.date = .date("2026-08-31"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "appelbaum",
-	"profile": "appelbaum.jpg",
+    "id": "appelbaum",
+    "profile": "appelbaum.jpg",
 }
 ---
 
@@ -33,3 +33,4 @@ scheme,[[source]][5] which was funded by NLnet.[[source]][6]
 [4]: $link.url('https://cc.win.tue.nl/staff.html').attrs('source')
 [5]: $link.url('https://codeberg.org/vula/highctidh/commits/branch/main').attrs('source')
 [6]: $link.url('https://nlnet.nl/project/Vula/').attrs('source')
+

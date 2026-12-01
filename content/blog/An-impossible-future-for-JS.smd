@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-09-17"),
-.author = "Drew DeVault",
+.date = .date("2025-09-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A better future for JavaScript that won't happen",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/09/17/2025-09-17-An-impossible-future-for-JS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/09/17/2025-09-17-An-impossible-future-for-JS.html",
 }],
 ---
 
@@ -71,4 +71,5 @@ budgets.
 No one will learn their lesson. This has been happening for decades and no one
 has learned anything from it yet. This is the defining hubris of this generation
 of software development.
+
 

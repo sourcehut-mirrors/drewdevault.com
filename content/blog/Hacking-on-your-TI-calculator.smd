@@ -1,12 +1,12 @@
 ---
-.date = @date("2014-02-25"),
-.author = "Drew DeVault",
+.date = .date("2014-02-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Hacking on your TI calculator",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2014/02/25/Hacking-on-your-TI-calculator.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2014/02/25/Hacking-on-your-TI-calculator.html",
 }],
 ---
 
@@ -198,4 +198,5 @@ We'd also love some contributors, if you want to help make the kernel even bette
 I hope to see a few cool OSes come into being in the TI world. It's unfortunately sparse in that
 regard. If you run into any problems, feel free to drop by #knightos on irc.freenode.net, where
 I'm sure myself or someone else can help answer your questions. Good luck!
+
 

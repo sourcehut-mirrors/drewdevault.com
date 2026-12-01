@@ -1,7 +1,7 @@
 ---
 .title = "You should make a blog!",
-.date = @date("2026-04-02"),
-.author = "Drew DeVault",
+.date = .date("2026-04-02"),
+.authors = ["Drew DeVault"],
 .layout = "page.shtml",
 ---
 
@@ -85,3 +85,4 @@ most to least active:
 - [Axel Svensson](https://axelsvensson.com)
 - [Cole on fediverse.blog](https://fediverse.blog/~/Cole)
 - [Ohryan on fediverse.blog](https://fediverse.blog/~/Ohyran)
+

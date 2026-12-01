@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-09-08"),
-.author = "Drew DeVault",
+.date = .date("2019-09-08"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How I decide between many programming languages",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/09/08/Enough-to-decide.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/09/08/Enough-to-decide.html",
 }],
 ---
 
@@ -182,4 +182,5 @@ Cons: Java derivative, type system requires a PhD to comprehend, too siloed from
 Java, meaning it gets all of the disadvantages of being a Java ecosystem member
 but few of the advantages. The type system is so needlessly complicated that it
 basically cripples the language on its own merits alone.
+
 

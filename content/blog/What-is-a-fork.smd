@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-05-24"),
-.author = "Drew DeVault",
+.date = .date("2019-05-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "What is a fork, really, and how GitHub changed its meaning",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/05/24/What-is-a-fork.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/05/24/What-is-a-fork.html",
 }],
 ---
 
@@ -131,4 +131,5 @@ is used when a patch is insufficient - for example, when Linux subsystem
 maintainers want to ship a large group of changes to Torvalds for the next
 kernel release. Again, the original version is distributed and bazaar-like,
 whereas GitHub's is centralized and makes you stay on their platform.
+
 

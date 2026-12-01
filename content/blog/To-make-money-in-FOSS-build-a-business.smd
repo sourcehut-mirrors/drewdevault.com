@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-03-03"),
-.author = "Drew DeVault",
+.date = .date("2021-03-03"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "To make money in FOSS, build a business first",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/03/03/To-make-money-in-FOSS-build-a-business.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/03/03/To-make-money-in-FOSS-build-a-business.html",
 }],
 ---
 
@@ -52,4 +52,5 @@ incorporate your business, hire an accountant, and do a lot of boring stuff
 which has nothing to do with the software you want to write. And if you skip
 this step, someone else is entitled to do all of this boring work, then stick
 your software on top of it and make a killing without you.
+
 

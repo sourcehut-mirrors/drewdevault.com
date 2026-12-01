@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-03-13"),
-.author = "Drew DeVault",
+.date = .date("2020-03-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "GitHub's new notifications: a case of regressive design",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/03/13/GitHub-notifications.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/03/13/GitHub-notifications.html",
 }],
 ---
 
@@ -91,4 +91,5 @@ non-stop release train. Negative feedback almost never leads to cancelling the
 roll-out of a change, because the team's pride is on the line.
 
 I haven't spoken to anyone who likes the new UI. Do you?
+
 

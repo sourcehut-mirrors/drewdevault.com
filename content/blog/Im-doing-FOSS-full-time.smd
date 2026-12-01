@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-01-15"),
-.author = "Drew DeVault",
+.date = .date("2019-01-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "I'm going to work full-time on free software",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/01/15/Im-doing-FOSS-full-time.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/01/15/Im-doing-FOSS-full-time.html",
 }],
 ---
 
@@ -72,4 +72,5 @@ accomplish now!
 From the bottom of my heart, thank you for your support!
 
 P.S: I'll see you at [FOSDEM](https://fosdem.org/2019/)! Ask me for a sticker.
+
 

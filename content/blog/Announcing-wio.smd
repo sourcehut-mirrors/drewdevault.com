@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-05-01"),
-.author = "Drew DeVault",
+.date = .date("2019-05-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Announcing Wio: A clone of Plan 9's Rio for Wayland",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/05/01/Announcing-wio.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/05/01/Announcing-wio.html",
 }],
 ---
 
@@ -59,4 +59,5 @@ If you're interested in helping, please join the IRC channel and say hello:
 information, visit the website at [wio-project.org](https://wio-project.org).
 
 [webchat]: http://webchat.freenode.net/?channels=%23wio&uio=MTA9dHJ1ZSYxMT0xNzQmMTM9ZmFsc2U4c
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-08-09"),
-.author = "Drew DeVault",
+.date = .date("2017-08-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "State of Sway August 2017",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/08/09/State-of-Sway-August-2017.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/08/09/State-of-Sway-August-2017.html",
 }],
 ---
 
@@ -60,3 +60,4 @@ generously supporting my work as maintainer of Sway and other projects. Many
 thanks to everyone who has contributed financially to Sway's success!
 
 That wraps up today's post. Thanks for using Sway!
+

@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-04-01"),
-.author = "Drew DeVault",
+.date = .date("2022-04-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Announcing git snail-mail",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/04/01/git-snail-mail.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/04/01/git-snail-mail.html",
 }],
 ---
 
@@ -119,7 +119,7 @@ fn get_commits(
 		let commit = commitdata {
 			sha = strings::next_token(&tok) as str,
 			subject = strings::next_token(&tok) as str,
-			author = strings::next_token(&tok) as str,
+		.authors = [strings::next_token(&tok) as str],
 			email = strings::next_token(&tok) as str,
 			date = strings::next_token(&tok) as str,
 			...
@@ -165,4 +165,5 @@ want to see some joke projects I've made that actually work, check these out:
 - [tw](https://git.sr.ht/~sircmpwn/tw): a Wayland compositor for your terminal in 80 lines of "code"
 
 Take care!
+
 

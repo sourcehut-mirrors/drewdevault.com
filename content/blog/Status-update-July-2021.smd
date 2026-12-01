@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-07-15"),
-.author = "Drew DeVault",
+.date = .date("2021-07-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, July 2021",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/07/15/Status-update-July-2021.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/07/15/Status-update-July-2021.html",
 }],
 ---
 
@@ -74,4 +74,5 @@ lists.sr.ht. I have made substantial progress, and I had hoped to ship the first
 version before publishing today's status updates, but I was delayed due to
 concerns with the move abroad. I hope to also have sr.ht available for Alpine
 3.14 in the near future.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-05-11"),
-.author = "Drew DeVault",
+.date = .date("2016-05-11"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "In Memoriam - Mozilla",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/05/11/In-Memoriam-Mozilla.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/05/11/In-Memoriam-Mozilla.html",
 }],
 ---
 
@@ -66,4 +66,5 @@ company, Yahoo, to make their search engine the default for this "neo-Firefox".
 
 To the new company that calls itself Mozilla: you do an injustice to the memory
 of Mozilla. I hope that one day we'll see the Mozilla of the past return.
+
 

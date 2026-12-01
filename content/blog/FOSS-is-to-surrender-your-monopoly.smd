@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-01-20"),
-.author = "Drew DeVault",
+.date = .date("2021-01-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Open source means surrendering your monopoly over commercial exploitation",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/01/20/FOSS-is-to-surrender-your-monopoly.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/01/20/FOSS-is-to-surrender-your-monopoly.html",
 }],
 ---
 
@@ -95,4 +95,5 @@ FOSS is eating the world, and it's a very attractive choice for businesses for a
 good reason. This is the reason. It increases wealth for everyone. Capitalism
 concerns itself with making monopolies &mdash; FOSS instead concerns itself with
 the socialized creation of software wealth.
+
 

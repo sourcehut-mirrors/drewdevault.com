@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-04-20"),
-.author = "Drew DeVault",
+.date = .date("2025-04-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Resistance from the tech sector",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/04/20/2025-04-20-Tech-sector-restistance.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/04/20/2025-04-20-Tech-sector-restistance.html",
 }],
 ---
 
@@ -103,4 +103,5 @@ act. Don't let them shift your private goalposts until the frog is well and
 truly boiled to death.
 
 Hang in there.
+
 

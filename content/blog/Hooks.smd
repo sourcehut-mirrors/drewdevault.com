@@ -1,12 +1,12 @@
 ---
-.date = @date("2015-04-19"),
-.author = "Drew DeVault",
+.date = .date("2015-04-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Hooks - running stuff on Github hooks",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2015/04/19/Hooks.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2015/04/19/Hooks.html",
 }],
 ---
 
@@ -29,4 +29,5 @@ itself, it will execute your command when you push a commit to your repository.
 
 This allows you to do continuous deployment on the cheap and easy. I hope you
 find it useful. [Hooks](https://github.com/SirCmpwn/hooks).
+
 

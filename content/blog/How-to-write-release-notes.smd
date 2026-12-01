@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-05-19"),
-.author = "Drew DeVault",
+.date = .date("2021-05-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How to write release notes",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/05/19/How-to-write-release-notes.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/05/19/How-to-write-release-notes.html",
 }],
 ---
 
@@ -127,4 +127,5 @@ Scott Moreau (2):
 *Note: I borrowed the real wlroots 0.12.0 release notes and trimmed them down
 for illustrative purposes. The actual release included a lot more changes and
 does not actually follow all of my recommendations.*
+
 

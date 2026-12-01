@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-12-28"),
-.author = "Drew DeVault",
+.date = .date("2018-12-28"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Anatomy of a shell",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/12/28/Anatomy-of-a-shell.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/12/28/Anatomy-of-a-shell.html",
 }],
 ---
 
@@ -134,4 +134,5 @@ I might write more articles in the future diving into specific concepts, feel
 free to shoot me an email if you have suggestions. Shoutout to Simon for
 building such a cool project! I'm looking forward to contributing more until we
 have a really nice strictly POSIX shell.
+
 

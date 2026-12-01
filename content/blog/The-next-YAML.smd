@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-07-28"),
-.author = "Drew DeVault",
+.date = .date("2021-07-28"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "My wish-list for the next YAML",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/07/28/The-next-YAML.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/07/28/The-next-YAML.html",
 }],
 ---
 
@@ -93,4 +93,5 @@ What needs to be improved upon?
 
 Someday I may design something like this myself, but I'm really hoping that
 someone else does it instead. Good luck!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2014-06-28"),
-.author = "Drew DeVault",
+.date = .date("2014-06-28"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Python's datetime sucks",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2014/06/28/Python-datetime-sucks.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2014/06/28/Python-datetime-sucks.html",
 }],
 ---
 
@@ -104,4 +104,5 @@ And a few other cases that are easy in .NET and not in Python:
 
 In short, Python's datetime module could really use a lot of fleshing out. This
 is common stuff and easy for a naive programmer to do wrong.
+
 

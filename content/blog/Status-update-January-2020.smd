@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-01-15"),
-.author = "Drew DeVault",
+.date = .date("2020-01-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, January 2020",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/01/15/Status-update-January-2020.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/01/15/Status-update-January-2020.html",
 }],
 ---
 
@@ -74,4 +74,5 @@ shouldn't be too hard to add a pretty interface on top. We'll see how it goes.
 That's all for today. In the coming month I hope to expand on each of these, and
 I'm also working on a new Secret Project which may start bearing fruits soon
 (but likely not). Thank you for your continued support! I'll see you at FOSDEM.
+
 

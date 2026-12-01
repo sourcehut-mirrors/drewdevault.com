@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-07-17"),
-.author = "Drew DeVault",
+.date = .date("2018-07-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Input handling in wlroots",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/07/17/Input-handling-in-wlroots.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/07/17/Input-handling-in-wlroots.html",
 }],
 ---
 
@@ -252,4 +252,5 @@ hanging out in [#sway-devel on irc.freenode.net][#sway-devel]. We know this is
 confusing, and we're happy to help.
 
 [#sway-devel]: http://webchat.freenode.net/?channels=sway-devel&uio=d4
+
 

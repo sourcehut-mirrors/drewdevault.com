@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-09-23"),
-.author = "Drew DeVault",
+.date = .date("2019-09-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "RaptorCS POWER9 Blackbird PC review",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/09/23/RaptorCS-Blackbird-a-horror-story.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/09/23/RaptorCS-Blackbird-a-horror-story.html",
 }],
 ---
 
@@ -176,4 +176,5 @@ will publish a follow-up review when the time comes.
 remove their quote, after a change of heart. They feel that the attention this
 article has received has made their statement reach beyond the level of
 dissatisfaction they had with Raptor at the time.
+
 

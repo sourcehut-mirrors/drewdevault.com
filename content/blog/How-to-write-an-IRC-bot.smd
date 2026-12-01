@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-03-10"),
-.author = "Drew DeVault",
+.date = .date("2018-03-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How to write an IRC bot",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/03/10/How-to-write-an-IRC-bot.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/03/10/How-to-write-an-IRC-bot.html",
 }],
 ---
 
@@ -98,4 +98,5 @@ IRC+XMPP gateways that were just shut down). IRC is over 20 years old and
 software written for it then still works now. It's implemented by hundreds of
 clients, servers, and bots. Your CI supports it and GitHub can send commit
 notifications to it. It's ubiquitous and free. Use it!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-05-17"),
-.author = "Drew DeVault",
+.date = .date("2021-05-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "aerc, mbsync, and postfix for maximum comfy offline email",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/05/17/aerc-with-mbsync-postfix.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/05/17/aerc-with-mbsync-postfix.html",
 }],
 ---
 
@@ -122,4 +122,5 @@ smtp_sasl_security_options =
 Good luck!
 
 **Updated 2021-05-25**: isync is not a fork of mbsync.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2015-07-20"),
-.author = "Drew DeVault",
+.date = .date("2015-07-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A practical understanding of Flux",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2015/07/20/A-practical-understanding-of-Flux.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2015/07/20/A-practical-understanding-of-Flux.html",
 }],
 ---
 
@@ -250,3 +250,4 @@ frontend. Hopefully I saved you from all the headache I went through trying to
 "get" this stuff, and I hope it serves you well in the future. I'm going to be
 pushing pretty hard for this model at my new gig, so I may be writing more blog
 posts as I explore it in a large-scale application - stay tuned.
+

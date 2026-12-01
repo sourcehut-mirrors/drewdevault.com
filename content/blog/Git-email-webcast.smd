@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-05-13"),
-.author = "Drew DeVault",
+.date = .date("2019-05-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Webcast: Reviewing git & mercurial patches with email",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/05/13/Git-email-webcast.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/05/13/Git-email-webcast.html",
 }],
 ---
 
@@ -30,4 +30,5 @@ Links:
 Also check out [aerc](https://git.sr.ht/~sircmpwn/aerc2), a replacement for mutt
 that I've been working on over the past year or two. I will be writing more
 about that project soon.
+
 

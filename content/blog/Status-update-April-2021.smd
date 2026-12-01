@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-04-15"),
-.author = "Drew DeVault",
+.date = .date("2021-04-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, April 2021",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/04/15/Status-update-April-2021.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/04/15/Status-update-April-2021.html",
 }],
 ---
 
@@ -64,4 +64,5 @@ export fn getgroup(name: str) (grent | void);
 
 That's all for now. These updates might be light on details for a while as we
 work on this project. See you next time!
+
 

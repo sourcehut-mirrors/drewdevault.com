@@ -1,7 +1,7 @@
 ---
 .title = "Colorado Springs Give Camp",
-.date = @date("2011-01-27"),
-.author = "Drew DeVault",
+.date = .date("2011-01-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -34,3 +34,4 @@ If you want to join us at the next Give Camp, you can volunteer at the Colorado
 Springs Give Camp website: http://www.springsgivecamp.org/.  And finally, a big
 thanks to News First 5, who covered the event:
 http://www.newsfirst5.com/videoplayer/?video_id=5579&categories= 
+

@@ -1,7 +1,7 @@
 ---
 .title = "The FOSS contributor's mindset",
-.date = @date("2019-11-06"),
-.author = "Drew DeVault",
+.date = .date("2019-11-06"),
+.authors = ["Drew DeVault"],
 .layout = "page.shtml",
 --- 
 
@@ -38,4 +38,5 @@ Griffith Hall (Room "C" or "A", look for the signs)
 600 South 43rd Street
 
 Philadelphia, PA 19104-4495
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2024-07-16"),
-.author = "Drew DeVault",
+.date = .date("2024-07-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "So you want to compete with or replace open source",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2024/07/16/2024-07-16-So-you-want-to-compete-with-FOSS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2024/07/16/2024-07-16-So-you-want-to-compete-with-FOSS.html",
 }],
 ---
 
@@ -172,4 +172,5 @@ will share the commercial market for the software with other entities. If you're
 up to that challenge, then let's keep beating the open source drum together. If
 not, these new movements may be a home for you -- but know that a lot of hard
 work still lies ahead of you in that path.
+
 

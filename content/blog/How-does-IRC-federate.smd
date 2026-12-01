@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-07-03"),
-.author = "Drew DeVault",
+.date = .date("2021-07-03"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How does IRC's federation model compare to ActivityPub?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/07/03/How-does-IRC-federate.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/07/03/How-does-IRC-federate.html",
 }],
 ---
 
@@ -76,4 +76,5 @@ Other federations, like Matrix, email, and Usenet, have their own set of
 tradeoffs. What unifies them is the ability to scale to a large size without
 expensive infrastructure, under the social models which best suit their users'
 needs, without a centralizing capital motive.
+
 

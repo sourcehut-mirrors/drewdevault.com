@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-05-30"),
-.author = "Drew DeVault",
+.date = .date("2021-05-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Build your project in our new language",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/05/30/Come-build-your-project.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/05/30/Come-build-your-project.html",
 }],
 ---
 
@@ -39,4 +39,5 @@ with it][0].
 Sounds interesting? [Please tell me about your project idea][1]!
 
 [1]: mailto:drew@ddevault.org
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-05-27"),
-.author = "Drew DeVault",
+.date = .date("2018-05-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Why did we replace wlc?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/05/27/Why-rewrite-wlc.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/05/27/Why-rewrite-wlc.html",
 }],
 ---
 
@@ -96,4 +96,5 @@ X11, but innovating in ways it never could have.
 Our new approach is the way that Wayland compositors should be made. wlroots is
 the realization of Wayland's potential. I am hopeful that our design decisions
 will have a lasting positive impact on the Wayland ecosystem.
+
 

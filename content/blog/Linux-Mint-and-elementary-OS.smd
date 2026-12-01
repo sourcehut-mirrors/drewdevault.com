@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-12-14"),
-.author = "Drew DeVault",
+.date = .date("2021-12-14"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Impressions of Linux Mint & elementary OS",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/12/14/Linux-Mint-and-elementary-OS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/12/14/Linux-Mint-and-elementary-OS.html",
 }],
 ---
 
@@ -101,4 +101,5 @@ upstream to. The system is tight, complete, and robust. Nice work.
 In conclusion, Linux Mint will be my recommendation for "normal" users going
 forward, and I think there is space for elementary OS for some users if they
 continue to improve.
+
 

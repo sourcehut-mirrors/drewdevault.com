@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-05-03"),
-.author = "Drew DeVault",
+.date = .date("2018-05-03"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Google embraces, extends, and extinguishes",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/05/03/Google-embraces-extends-extinguishes.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/05/03/Google-embraces-extends-extinguishes.html",
 }],
 ---
 
@@ -79,4 +79,5 @@ the projects explicitly mentioned I maintain that my criticism is valid.
 confusion. I am *only* retracting the insinuation that Google isn't a good actor
 in open source, namely the first sentence of paragraph 6. The rest of the
 article has not been retracted.
+
 

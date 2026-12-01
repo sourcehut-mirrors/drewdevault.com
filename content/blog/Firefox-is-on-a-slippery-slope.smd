@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-12-16"),
-.author = "Drew DeVault",
+.date = .date("2017-12-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Firefox is on a slippery slope",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/12/16/Firefox-is-on-a-slippery-slope.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/12/16/Firefox-is-on-a-slippery-slope.html",
 }],
 ---
 
@@ -89,4 +89,5 @@ https://blog.mozilla.org/firefox/update-looking-glass-add/
 
 [Mozilla, Firefox, Looking Glass, and you](https://blog.jeaye.com/2017/12/16/firefox/)
 via jeaye.com
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-02-06"),
-.author = "Drew DeVault",
+.date = .date("2020-02-06"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Dependencies and maintainers",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/02/06/Dependencies-and-maintainers.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/02/06/Dependencies-and-maintainers.html",
 }],
 ---
 
@@ -77,4 +77,5 @@ your problem. Engage with the human beings who work on it, participate in the
 community, and *make* it healthy and sustainable. You shouldn't be surprised
 when the 3 AM alarm goes off if the most you see of a project is a line in your
 `package.json`.
+
 

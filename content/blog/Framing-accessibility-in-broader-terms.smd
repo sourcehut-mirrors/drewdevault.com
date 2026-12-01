@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-02-13"),
-.author = "Drew DeVault",
+.date = .date("2022-02-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Framing accessibility in broader terms",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/02/13/Framing-accessibility-in-broader-terms.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/02/13/Framing-accessibility-in-broader-terms.html",
 }],
 ---
 
@@ -122,4 +122,5 @@ making better software for everyone. Let's do better.
 [^4]: Though I am saddened to admit that many free software developers, after
   years of exposure to these dark patterns, will often unwittingly re-implement
   them in free software themselves without understanding their sinister nature.
+
 

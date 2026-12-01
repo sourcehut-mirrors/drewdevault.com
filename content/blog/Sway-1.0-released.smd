@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-03-11"),
-.author = "Drew DeVault",
+.date = .date("2019-03-11"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Announcing the release of sway 1.0",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/03/11/Sway-1.0-released.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/03/11/Sway-1.0-released.html",
 }],
 ---
 
@@ -96,4 +96,5 @@ some of what we have planned for future releases:
 As with all sway features, we intend to have the best-in-class implementations
 of these features and set the bar as high as we can for everyone else. We're
 looking forward to your continued support!
+
 

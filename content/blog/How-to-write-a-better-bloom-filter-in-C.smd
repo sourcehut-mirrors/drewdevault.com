@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-04-12"),
-.author = "Drew DeVault",
+.date = .date("2016-04-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How to write a better bloom filter in C",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/04/12/How-to-write-a-better-bloom-filter-in-C.md.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/04/12/How-to-write-a-better-bloom-filter-in-C.md.html",
 }],
 ---
 
@@ -219,4 +219,5 @@ int main() {
 ```
 
 The full code is available [here](https://git.sr.ht/~sircmpwn/bloom/).
+
 

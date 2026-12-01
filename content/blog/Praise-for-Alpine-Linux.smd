@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-05-06"),
-.author = "Drew DeVault",
+.date = .date("2021-05-06"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "In praise of Alpine Linux",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/05/06/Praise-for-Alpine-Linux.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/05/06/Praise-for-Alpine-Linux.html",
 }],
 ---
 
@@ -96,4 +96,5 @@ and on my PinePhone (via postmarketOS). It is the best Linux distribution I have
 used to date. I maintain just under a hundred Alpine packages upstream, three
 third-party package repositories, and several dozens of Alpine systems in
 production. I highly recommend it.
+
 

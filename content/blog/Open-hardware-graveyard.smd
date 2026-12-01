@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-07-25"),
-.author = "Drew DeVault",
+.date = .date("2022-07-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The past and future of open hardware",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/07/25/Open-hardware-graveyard.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/07/25/Open-hardware-graveyard.html",
 }],
 ---
 
@@ -55,4 +55,5 @@ you plan on making it succeed and, if I'm convinced that your idea has promise,
 I'll add a link here.
 
 [0]: mailto:drew@ddevault.org
+
 

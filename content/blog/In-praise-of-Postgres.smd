@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-08-05"),
-.author = "Drew DeVault",
+.date = .date("2021-08-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "In praise of PostgreSQL",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/08/05/In-praise-of-Postgres.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/08/05/In-praise-of-Postgres.html",
 }],
 ---
 
@@ -105,4 +105,5 @@ positive. It's an incredibly well-made product and its enormous and
 still-growing successes are very well-earned. When I think of projects which
 have made the most significant impacts on the free software ecosystem, and on
 the world at large, PostgreSQL has a place on that list.
+
 

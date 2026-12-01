@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-10-31"),
-.author = "Drew DeVault",
+.date = .date("2023-10-31"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "On \"real name\" policies",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/10/31/On-real-names.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/10/31/On-real-names.html",
 }],
 ---
 
@@ -99,4 +99,5 @@ environment and a connection to the broader community, to establish
 accountability, and to ensure that participants are reachable for further
 discussion on their work. If a contributor's identity changes, we make every
 effort to support this change in contemporary, future, and historical use.
+
 

@@ -1,7 +1,7 @@
 ---
 .title = "The Cheap Way To Fix a GameBoy Game",
-.date = @date("2011-08-07"),
-.author = "Drew DeVault",
+.date = .date("2011-08-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -75,3 +75,4 @@ The final game, completed and ready to play!
 ![](/gameboy-4.jpg)
 
 ![](/gameboy-5.jpg)
+

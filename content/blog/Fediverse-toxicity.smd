@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-07-09"),
-.author = "Drew DeVault",
+.date = .date("2022-07-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The Fediverse can be pretty toxic",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/07/09/Fediverse-toxicity.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/07/09/Fediverse-toxicity.html",
 }],
 ---
 
@@ -48,4 +48,5 @@ plainly defined as harassment, a behavior which is not unique to any ideological
 condition. People get hurt on the Fediverse. Keep that in mind. Consider taking
 a look in the mirror and asking yourself if your relationship with the platform
 is healthy for you and for the people around you.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-07-19"),
-.author = "Drew DeVault",
+.date = .date("2016-07-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Using -Wl,--wrap for mocking in C",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/07/19/Using-Wl-wrap-for-mocking-in-C.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/07/19/Using-Wl-wrap-for-mocking-in-C.html",
 }],
 ---
 
@@ -125,4 +125,5 @@ void test_read_to_end() {
     assert(strcmp(buffer, "Hello world!") == 0);
 }
 ```
+
 

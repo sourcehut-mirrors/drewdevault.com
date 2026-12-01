@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-11-05"),
-.author = "Drew DeVault",
+.date = .date("2021-11-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Breaking down Apollo Federation's anti-FOSS corporate gaslighting",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/11/05/Apollo-federation-2-gaslighting.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/11/05/Apollo-federation-2-gaslighting.html",
 }],
 ---
 
@@ -182,4 +182,5 @@ up [a mailing list][ML] to organize a community-maintained fork. Please send an
 email to this list if you are interested in participating in such a fork.
 
 [ML]: https://lists.sr.ht/~sircmpwn/apollo-fork
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-09-02"),
-.author = "Drew DeVault",
+.date = .date("2020-09-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Linux development is distributed - profoundly so",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/09/02/Linux-development-is-profoundly-distribute.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/09/02/Linux-development-is-profoundly-distribute.html",
 }],
 ---
 
@@ -94,4 +94,5 @@ to the entire kernel would be a great challenge indeed.
 
 By the way &mdash; that MAINTAINERS file? Scroll to the bottom. My copy is
 *19,000 lines long*.
+
 

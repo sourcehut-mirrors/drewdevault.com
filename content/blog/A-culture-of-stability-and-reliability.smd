@@ -1,12 +1,12 @@
 ---
 .title = "Fostering a culture that values stability and reliability",
-.date = @date("2021-01-04"),
-.author = "Drew DeVault",
+.date = .date("2021-01-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/01/04/A-culture-of-stability-and-reliability.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/01/04/A-culture-of-stability-and-reliability.html",
 }],
 ---
 
@@ -65,3 +65,4 @@ ultimate fate of software which aims to be stable and reliable. And, as a
 maintainer of your own projects, remember that turning a critical eye to new
 feature requests, and evaluating their cost in terms of complexity and
 stability, is another responsibility that your users are depending on you for.
+

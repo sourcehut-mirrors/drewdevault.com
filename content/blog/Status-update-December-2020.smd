@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-12-15"),
-.author = "Drew DeVault",
+.date = .date("2020-12-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, December 2020",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/12/15/Status-update-December-2020.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/12/15/Status-update-December-2020.html",
 }],
 ---
 
@@ -51,3 +51,4 @@ from the ground up. Progress on this is good, but won't introduce anything
 groundbreaking for a while. Stay tuned.
 
 That's all for now! I'll see you in a month.
+

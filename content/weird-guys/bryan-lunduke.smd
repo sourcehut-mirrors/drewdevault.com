@@ -1,11 +1,11 @@
 ---
 .title = "Bryan Lunduke",
-.date = @date("2026-08-31"),
-.author = "Drew DeVault",
+.date = .date("2026-08-31"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "lunduke",
-	"profile": "lunduke.jpg",
+    "id": "lunduke",
+    "profile": "lunduke.jpg",
 }
 ---
 
@@ -21,3 +21,4 @@ Has a huge problem with transgender people and goes out of his way to harass
 them, misgender them, deadname them, the works.
 
 [0]: $link.url('https://www.youtube.com/watch?v=mhqeuO9RKKk').attrs('source')
+

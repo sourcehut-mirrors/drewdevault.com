@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-08-28"),
-.author = "Drew DeVault",
+.date = .date("2022-08-28"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "powerctl: A small case study in Hare for systems programming",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/08/28/powerctl-a-hare-case-study.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/08/28/powerctl-a-hare-case-study.html",
 }],
 ---
 
@@ -256,4 +256,5 @@ was pleasantly surprised to find out how well this little program plays to
 Hare's strengths. I hope you found it interesting! And if you happen to need a
 simple tool for suspending your Linux machines,
 [powerctl](https://sr.ht/~sircmpwn/powerctl) might be the program for you.
+
 

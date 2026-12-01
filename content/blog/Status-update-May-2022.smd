@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-05-16"),
-.author = "Drew DeVault",
+.date = .date("2022-05-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, May 2022",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/05/16/Status-update-May-2022.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/05/16/Status-update-May-2022.html",
 }],
 ---
 
@@ -138,4 +138,5 @@ are syscalls and scheduling.
 That's all the news for today. Hare! Woo! Thanks for reading, and be sure to
 check out &mdash; and maybe contribute to? &mdash; some of these projects. Take
 care!
+
 

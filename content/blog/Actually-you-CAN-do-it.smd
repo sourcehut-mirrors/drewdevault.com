@@ -1,12 +1,12 @@
 ---
 .title = "Actually, you CAN do it",
-.date = @date("2017-01-06"),
-.author = "Drew DeVault",
+.date = .date("2017-01-06"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/01/06/Actually-you-CAN-do-it.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/01/06/Actually-you-CAN-do-it.html",
 }],
 ---
 
@@ -67,3 +67,4 @@ to learn with?
 
 The cards are stacked in your favor. The only problem is your defeatist
 attitude. Just do it!
+

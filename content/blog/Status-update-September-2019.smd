@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-09-15"),
-.author = "Drew DeVault",
+.date = .date("2019-09-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, September 2019",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/09/15/Status-update-September-2019.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/09/15/Status-update-September-2019.html",
 }],
 ---
 
@@ -106,4 +106,5 @@ see you next month!
   <small>Had the best seats at a concert in Tokyo!</small>
 </p>
 ```
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2014-02-02"),
-.author = "Drew DeVault",
+.date = .date("2014-02-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The bug that hides from breakpoints",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2014/02/02/The-worst-bugs.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2014/02/02/The-worst-bugs.html",
 }],
 ---
 
@@ -186,4 +186,5 @@ being pressed.
 The debugging described by this blog post took approximately three weeks.
 
 [Discussion on Hacker News](https://news.ycombinator.com/item?id=7688700)
+
 

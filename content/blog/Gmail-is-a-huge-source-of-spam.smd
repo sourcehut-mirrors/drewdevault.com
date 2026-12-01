@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-02-25"),
-.author = "Drew DeVault",
+.date = .date("2021-02-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Gmail is a huge source of spam",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/02/25/Gmail-is-a-huge-source-of-spam.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/02/25/Gmail-is-a-huge-source-of-spam.html",
 }],
 ---
 
@@ -69,4 +69,5 @@ They don't register on sourcehut (it's outgoing only, so that makes sense), but
 I see them often in my personal inbox. However, SES only appears at a rate of
 about a tenth of the gmail spam, and they appear to actually listen to my abuse
 reports, so I can more or less forgive them for it.
+
 

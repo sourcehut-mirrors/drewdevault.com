@@ -1,11 +1,11 @@
 ---
 .title = "Vincent Canfield",
-.date = @date("2026-09-04"),
-.author = "Drew DeVault",
+.date = .date("2026-09-04"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "cockli",
-	"profile": "cockli-guy.jpg",
+    "id": "cockli",
+    "profile": "cockli-guy.jpg",
 }
 ---
 
@@ -17,3 +17,4 @@ extremists who would be marginalized elsewhere with its free speech absolutist
 principles. The domain names available include options such as "@n\*gge.rs" and
 "@rape.lol", as well as a number of more covert domain names such as
 "@airmail.cc" which are more likely to fly under the radar.
+

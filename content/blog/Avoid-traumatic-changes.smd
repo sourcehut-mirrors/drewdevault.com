@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-11-26"),
-.author = "Drew DeVault",
+.date = .date("2019-11-26"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Software developers should avoid traumatic changes",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/11/26/Avoid-traumatic-changes.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/11/26/Avoid-traumatic-changes.html",
 }],
 ---
 
@@ -80,4 +80,5 @@ it's for this reason that I urge caution with ideas like adding generics to
 Go. In a post-generics world, a large amount of the Go ecosystem will suddenly
 become unidiomatic, and breaking changes will required to bring it up to spec.
 Let's think carefully about it, eh?
+
 

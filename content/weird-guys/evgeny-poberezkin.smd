@@ -1,11 +1,11 @@
 ---
 .title = "Evgeny Poberezkin",
-.date = @date("2026-09-04"),
-.author = "Drew DeVault",
+.date = .date("2026-09-04"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "poberezkin",
-	"profile": "poberezkin.jpg",
+    "id": "poberezkin",
+    "profile": "poberezkin.jpg",
 }
 ---
 
@@ -31,3 +31,4 @@ on the app.
 [2]: $link.url('https://x.com/epoberezkin').attrs('source')
 [3]: $link.url('https://x.com/epoberezkin/status/1870950830654030109').attrs('source')
 [4]: $link.url('https://www.theguardian.com/technology/2024/oct/04/telegram-simplex-far-right').attrs('source')
+

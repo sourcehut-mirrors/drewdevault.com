@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-06-30"),
-.author = "Drew DeVault",
+.date = .date("2025-06-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Just speak the truth",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/06/30/Speak-the-truth.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/06/30/Speak-the-truth.html",
 }],
 ---
 
@@ -120,4 +120,5 @@ to waste everyone's time.*
 *The project itself is of little consequence; they serve our purposes today by
 providing us with case-studies in dealing with reactionary idiots starting shit
 in your community.*
+
 

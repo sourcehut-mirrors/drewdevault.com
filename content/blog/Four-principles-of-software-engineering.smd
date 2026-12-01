@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-10-09"),
-.author = "Drew DeVault",
+.date = .date("2020-10-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Four principles of software engineering",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/10/09/Four-principles-of-software-engineering.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/10/09/Four-principles-of-software-engineering.html",
 }],
 ---
 
@@ -33,4 +33,5 @@ designing a complex solution.
 *This (short) article is based on [a Mastodon post][original] I wrote a few weeks ago.*
 
 [original]: https://cmpwn.com/@sir/104931806273081351
+
 

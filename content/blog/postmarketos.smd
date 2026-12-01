@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-11-26"),
-.author = "Drew DeVault",
+.date = .date("2021-11-26"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "postmarketOS revolutionizes smartphone hacking",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/11/26/postmarketos.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/11/26/postmarketos.html",
 }],
 ---
 
@@ -79,4 +79,5 @@ If they succeed in spite of these challenges, the results will be well worth it.
 postmarketOS and pine64 represent the foundations of a project which could
 finally deliver Linux on smartphones and build a robust mobile platform that
 offers freedom to its users for years to come.
+
 

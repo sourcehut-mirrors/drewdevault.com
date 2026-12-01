@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-07-14"),
-.author = "Drew DeVault",
+.date = .date("2020-07-14"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "March 2nd, 1943",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/07/14/March-2nd-1943.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/07/14/March-2nd-1943.html",
 }],
 ---
 
@@ -60,4 +60,5 @@ is great, by the way, you should read it.
 periodically[^2] material delivered to your inbox!
 
 [^2]: But with what period? 😉
+
 

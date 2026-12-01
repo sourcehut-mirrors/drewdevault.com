@@ -1,12 +1,12 @@
 ---
-.date = @date("2014-10-10"),
-.author = "Drew DeVault",
+.date = .date("2014-10-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "On the profitability of image hosting websites",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2014/10/10/The-profitability-of-online-services.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2014/10/10/The-profitability-of-online-services.html",
 }],
 ---
 
@@ -106,4 +106,5 @@ want to [use it](https://github.com/SirCmpwn/sr.ht).
 [^2]: [Imgur on Alexa](http://www.alexa.com/siteinfo/imgur.com)
 [^3]: [Imgur redirects "direct" links based on referrals](https://dillpickle.github.io/imgur-please-dont-be-the-next-tinypic-or-imageshack.html)
 [^4]: [Project Wonderful, an advertising service that doesn't suck](https://www.projectwonderful.com/)
+
 

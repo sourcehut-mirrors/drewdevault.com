@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-03-04"),
-.author = "Drew DeVault",
+.date = .date("2019-03-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Sourcehut's spartan approach to web design",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/03/04/sourcehut-design.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/03/04/sourcehut-design.html",
 }],
 ---
 
@@ -75,4 +75,5 @@ like me. Adding new pages is generally easy and requires little thought by
 applying these basic principles throughout, and the simple design doesn't take
 long to execute on. It's not perfect, but I like it and I've received positive
 feedback from my users.
+
 

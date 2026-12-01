@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-08-02"),
-.author = "Drew DeVault",
+.date = .date("2016-08-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Sway 0.9 & One year of Sway",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/08/02/Sway-0.9-in-retro.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/08/02/Sway-0.9-in-retro.html",
 }],
 ---
 
@@ -117,4 +117,5 @@ updated [the roadmap](http://swaywm.org/roadmap) with our plans for Sway 1.0.
 You might notice a few features have been reprioritized here, which increases
 the scope of Sway 1.0. It'll be worth it, though, to make sure we have a solid
 1.0 release. Hopefully we'll see that and more within the year ahead!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-03-17"),
-.author = "Drew DeVault",
+.date = .date("2025-03-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Please stop externalizing your costs directly into my face",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/03/17/2025-03-17-Stop-externalizing-your-costs-on-me.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/03/17/2025-03-17-Stop-externalizing-your-costs-on-me.html",
 }],
 ---
 
@@ -88,4 +88,5 @@ what is?
 If you personally work on developing LLMs et al, know this: I will never work
 with you again, and I will remember which side you picked when the bubble
 bursts.
+
 

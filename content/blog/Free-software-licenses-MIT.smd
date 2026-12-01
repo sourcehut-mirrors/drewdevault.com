@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-02-07"),
-.author = "Drew DeVault",
+.date = .date("2022-02-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Free software licenses explained: MIT",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/02/07/Free-software-licenses-MIT.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/02/07/Free-software-licenses-MIT.html",
 }],
 ---
 
@@ -86,4 +86,5 @@ of the free software and open source definitions, but other licenses can level
 the playing field a bit with strategies like copyleft and virality, on the other
 end of the permissibility spectrum. I'll cover some relevant licenses in the
 future.
+
 

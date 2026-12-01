@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-07-04"),
-.author = "Drew DeVault",
+.date = .date("2023-07-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Seriously, don't sign a CLA",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/07/04/Dont-sign-a-CLA-2.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/07/04/Dont-sign-a-CLA-2.html",
 }],
 ---
 
@@ -142,4 +142,5 @@ Previously:
 * [The Developer Certificate of Origin is a great alternative to a CLA](https://drewdevault.com/2021/04/12/DCO.html)
 * [Open source means surrendering your monopoly over commercial exploitation](https://drewdevault.com/2021/01/20/FOSS-is-to-surrender-your-monopoly.html)
 * [Elasticsearch does not belong to Elastic](https://drewdevault.com/2021/01/19/Elasticsearch-does-not-belong-to-Elastic.html)
+
 

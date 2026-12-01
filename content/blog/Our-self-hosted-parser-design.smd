@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-04-22"),
-.author = "Drew DeVault",
+.date = .date("2021-04-22"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Parsers all the way down: writing a self-hosting parser",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/04/22/Our-self-hosted-parser-design.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/04/22/Our-self-hosted-parser-design.html",
 }],
 ---
 
@@ -694,4 +694,5 @@ Go-aware tools.
 
 So, there you have it: the next stage in the development of our language. I hope
 you're looking forward to it!
+
 

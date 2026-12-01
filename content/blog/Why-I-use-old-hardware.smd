@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-01-23"),
-.author = "Drew DeVault",
+.date = .date("2019-01-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Why I use old hardware",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/01/23/Why-I-use-old-hardware.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/01/23/Why-I-use-old-hardware.html",
 }],
 ---
 
@@ -61,4 +61,5 @@ there, many of them with similarly impressive levels of compatibility with my
 ideals. But why bother?
 
 [^2]: I have a variety of displays and display configurations for the purpose of continuously testing sway/wlroots in those situations
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-03-25"),
-.author = "Drew DeVault",
+.date = .date("2020-03-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Designing and 3D printing a new part for my truck",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/03/25/Designing-a-replacement-part-for-my-truck.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/03/25/Designing-a-replacement-part-for-my-truck.html",
 }],
 ---
 
@@ -86,4 +86,5 @@ You can get the CAD files and an STL from my [repository
 here](https://git.sr.ht/~sircmpwn/open-dodge-d250), which I intend to keep
 updating as I learn more about this truck and encounter more fun problems to
 solve.
+
 

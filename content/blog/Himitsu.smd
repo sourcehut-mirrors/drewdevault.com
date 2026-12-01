@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-06-20"),
-.author = "Drew DeVault",
+.date = .date("2022-06-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Introducing the Himitsu keyring & password manager for Unix",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/06/20/Himitsu.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/06/20/Himitsu.html",
 }],
 ---
 
@@ -203,4 +203,5 @@ Please join us! We hang out on IRC in #himitsu on Libera Chat. Give Himitsu a
 shot and let us know what you think.
 
 Alright, back to kernel hacking. I got multi-tasking working yesterday!
+
 

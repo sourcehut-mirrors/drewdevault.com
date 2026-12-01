@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-09-23"),
-.author = "Drew DeVault",
+.date = .date("2021-09-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Nitter and other Internet reclamation projects",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/09/23/Nitter-and-other-internet-reclamation-projects.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/09/23/Nitter-and-other-internet-reclamation-projects.html",
 }],
 ---
 
@@ -73,4 +73,5 @@ replaced with user-first, high performance, FOSS frontends:
 I would be happy to redirect myself away from any of these services for a
 faster, lighter weight, more inclusive, user-first experience. Any others you'd
 like to see?
+
 

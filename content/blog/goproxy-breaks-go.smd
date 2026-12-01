@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-08-06"),
-.author = "Drew DeVault",
+.date = .date("2021-08-06"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "proxy.golang.org allows many Go packages to be silently broken",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/08/06/goproxy-breaks-go.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/08/06/goproxy-breaks-go.html",
 }],
 ---
 
@@ -81,3 +81,4 @@ But, to be honest, the Go module mirror might not need to exist at all.
   </p>
 </details>
 ```
+

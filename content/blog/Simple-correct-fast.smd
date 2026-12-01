@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-07-09"),
-.author = "Drew DeVault",
+.date = .date("2018-07-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Simple, correct, fast: in that order",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/07/09/Simple-correct-fast.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/07/09/Simple-correct-fast.html",
 }],
 ---
 
@@ -51,4 +51,5 @@ take problems apart, identify smaller problems within them and ruthlessly remove
 scope until you find the basic problem you can apply a basic solution to. The
 complex problem comes later, and it'll be better served by the composition of
 simple solutions than with the application of a complex solution.
+
 

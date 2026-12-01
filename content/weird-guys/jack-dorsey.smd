@@ -1,11 +1,11 @@
 ---
 .title = "Jack Dorsey",
-.date = @date("2026-09-01"),
-.author = "Drew DeVault",
+.date = .date("2026-09-01"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "dorsey",
-	"profile": "dorsey.jpg",
+    "id": "dorsey",
+    "profile": "dorsey.jpg",
 }
 ---
 
@@ -35,3 +35,4 @@ protest action against his presence there.[[source]][2]
 [0]: $link.url('https://www.businessinsider.com/jack-dorsey-fiatjaf-nostr-donation-2024-6').attrs('source')
 [1]: $link.url('https://www.piratewires.com/p/interview-with-jack-dorsey-mike-solana').attrs('source')
 [2]: $link.url('https://drewdevault.com/blog/No-Billionares-at-FOSDEM-please/').attrs('source')
+

@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-04-29"),
-.author = "Drew DeVault",
+.date = .date("2017-04-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "State of Sway April 2017",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/04/29/State-of-sway-April-2017.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/04/29/State-of-sway-April-2017.html",
 }],
 ---
 
@@ -84,4 +84,5 @@ git ls-tree -r -z --name-only HEAD -- */*.c \
 # Commits per author:
 git shortlog
 ```
+
 

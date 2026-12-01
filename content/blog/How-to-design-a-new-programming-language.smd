@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-12-25"),
-.author = "Drew DeVault",
+.date = .date("2020-12-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How to design a new programming language from scratch",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/12/25/How-to-design-a-new-programming-language.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/12/25/How-to-design-a-new-programming-language.html",
 }],
 ---
 
@@ -88,4 +88,5 @@ developed carefully and with the benefit of hindsight. Your future community
 will thank you for the care and time you put into this work, as your language
 design and implementation sets the ceiling on the quality of programs written in
 it.
+
 

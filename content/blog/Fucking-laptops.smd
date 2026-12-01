@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-02-18"),
-.author = "Drew DeVault",
+.date = .date("2020-02-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Fucking laptops",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/02/18/Fucking-laptops.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/02/18/Fucking-laptops.html",
 }],
 ---
 
@@ -65,4 +65,5 @@ The laptop market is in an atrocious state, folks. If you work at any of these
 companies and you're proud of the garbage you're shipping, then I'm disappointed
 in you. Come on, let's get our shit together and try to make a laptop which is
 *at least* as good as the 12 year-old one I'm stuck with now.
+
 

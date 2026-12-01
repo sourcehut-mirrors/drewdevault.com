@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-10-17"),
-.author = "Drew DeVault",
+.date = .date("2021-10-17"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Software developers have stopped caring about reliability",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/10/17/Reliability.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/10/17/Reliability.html",
 }],
 ---
 
@@ -106,4 +106,5 @@ Do an exercise with me. Grab a notepad and make a note every time you encounter
 some software bug in production (be it yours or someone else's), or need to rely
 on your knowledge as a computer expert to get a non-expert system to work.
 [Email me](mailto:drew@ddevault.org) your list in a week.
+
 

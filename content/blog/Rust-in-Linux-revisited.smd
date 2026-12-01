@@ -1,12 +1,12 @@
 ---
-.date = @date("2024-08-30"),
-.author = "Drew DeVault",
+.date = .date("2024-08-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Rust for Linux revisited",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2024/08/30/2024-08-30-Rust-in-Linux-revisited.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2024/08/30/2024-08-30-Rust-in-Linux-revisited.html",
 }],
 ---
 
@@ -145,4 +145,5 @@ ahead leads.
 >
 > That said, a decent spread of drivers should be pretty easy to implement with
 > the talent base you have at your disposal, so I wouldn't worry about it.
+
 

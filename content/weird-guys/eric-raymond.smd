@@ -1,11 +1,11 @@
 ---
 .title = "Eric S. Raymond",
-.date = @date("2026-08-31"),
-.author = "Drew DeVault",
+.date = .date("2026-08-31"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "esr",
-	"profile": "esr.jpg",
+    "id": "esr",
+    "profile": "esr.jpg",
 }
 ---
 
@@ -35,3 +35,4 @@ Eric got kicked out of the OSI mailing lists for being a huge asshole back in
 [4]: $link.url('https://web.archive.org/web/20170804102904/http://esr.ibiblio.org/?p=6907').attrs('source')
 [5]: $link.url('http://esr.ibiblio.org/?p=5001').attrs('source')
 [6]: $link.url('https://lists.opensource.org/pipermail/license-discuss_lists.opensource.org/2020-February/021328.html').attrs('source')
+

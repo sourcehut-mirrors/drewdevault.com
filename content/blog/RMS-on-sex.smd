@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-11-25"),
-.author = "Drew DeVault",
+.date = .date("2023-11-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Richard Stallman's political discourse on sex",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/11/25/2023-11-26-RMS-on-sex.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/11/25/2023-11-26-RMS-on-sex.html",
 }],
 ---
 
@@ -496,4 +496,5 @@ so we must. When we analyze the dangerous patterns in this discourse, we have to
 conclude that he is not fit for purpose in his leadership role, and we must
 acknowledge the shadow that our legitimization of his discourse casts on our
 community.
+
 

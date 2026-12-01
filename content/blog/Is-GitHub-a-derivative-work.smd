@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-07-04"),
-.author = "Drew DeVault",
+.date = .date("2021-07-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Is GitHub a derivative work of GPL'd software?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/07/04/Is-GitHub-a-derivative-work.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/07/04/Is-GitHub-a-derivative-work.html",
 }],
 ---
 
@@ -87,4 +87,5 @@ to rub some of the glamour off of machine learning technology and gets us
 thinking about the ethical questions it presents.[^3]
 
 [^3]: I also predict that capitalism will do that thing it normally does and sweep all of the ethics under the rug in any scenario in which addressing the problem would call their line of business into doubt, ultimately leaving the dilemma uncomfortably unresolved as most of us realize it's a dodgy ethical situation while simultaneously being paid to not think about it too hard.
+
 

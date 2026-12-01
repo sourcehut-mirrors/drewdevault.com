@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-06-14"),
-.author = "Drew DeVault",
+.date = .date("2021-06-14"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Provided \"as is\", without warranty of any kind",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/06/14/Provided-as-is-without-warranty.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/06/14/Provided-as-is-without-warranty.html",
 }],
 ---
 
@@ -69,4 +69,5 @@ FOSS projects are made out of people, and maintaining that social graph is as
 important as maintaining the code. Make sure everyone understands the rules and
 talk about your frustrations with each other. Having an active dialogue can
 prevent problems before they happen in the first place.
+
 

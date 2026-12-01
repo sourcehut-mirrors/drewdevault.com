@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-01-21"),
-.author = "Drew DeVault",
+.date = .date("2020-01-21"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The happinesses and stresses of full-time FOSS work",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/01/21/Stress-and-happiness.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/01/21/Stress-and-happiness.html",
 }],
 ---
 
@@ -147,4 +147,5 @@ been nothing like what I expected it to be - it's both terrible and wonderful
 and very busy, very goddamn busy. In any case, I'm extremely grateful to be here
 doing it, and it's thanks to many, many supportive people - users, contributors,
 co-maintainers, and friends. Thank you, thank you, thank you, thank you.
+
 

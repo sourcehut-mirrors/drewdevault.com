@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-07-29"),
-.author = "Drew DeVault",
+.date = .date("2018-07-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Writing a Wayland compositor with wlroots: shells",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/07/29/Wayland-shells.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/07/29/Wayland-shells.html",
 }],
 ---
 
@@ -245,4 +245,5 @@ The other is the fullscreen-shell, which is used for optimizing the rendering of
 fullscreen appliations. I don't know much about how it works, and it's not
 supported by wlroots yet; it's not required of a functional Wayland compositor.
 Maybe someday!
+
 

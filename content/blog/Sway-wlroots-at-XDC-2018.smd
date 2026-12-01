@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-09-30"),
-.author = "Drew DeVault",
+.date = .date("2018-09-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Sway & wlroots at XDC 2018",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/09/30/Sway-wlroots-at-XDC-2018.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/09/30/Sway-wlroots-at-XDC-2018.html",
 }],
 ---
 
@@ -80,4 +80,5 @@ university - which consequently led to meeting some students there that used
 Sway and wanted to contribute! Thanks as well to the generous sponsors, both for
 sponsoring the event and for sending representatives to give talks and meet the
 community.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-09-27"),
-.author = "Drew DeVault",
+.date = .date("2021-09-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Developers: Let distros do their job",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/09/27/Let-distros-do-their-job.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/09/27/Let-distros-do-their-job.html",
 }],
 ---
 
@@ -114,4 +114,5 @@ in a really good position to champion it for inclusion in your own distro :)
 
 P.S. Systems which invert this model, e.g. Flatpak, are completely missing the
 point.
+
 

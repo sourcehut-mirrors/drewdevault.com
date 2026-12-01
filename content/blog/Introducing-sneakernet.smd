@@ -1,6 +1,6 @@
 ---
-.date = @date("2026-11-23"),
-.author = "Drew DeVault",
+.date = .date("2026-11-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "sneakernet: a slow, decentralized messaging network",
 ---
@@ -90,3 +90,4 @@ Read up on the [FAQ](https://sneakernet.eu/faq/) to learn more, and [send me a
 sneakermail][sneakermail] if you manage to get it working!
 
 [sneakermail]: mailto:drew@ytck2bv0ecrdsacknvky4w0aw3sh75erb8zcr4xd67wz4rrnc2gg.alt
+

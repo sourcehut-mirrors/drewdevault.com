@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-08-27"),
-.author = "Drew DeVault",
+.date = .date("2020-08-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Embrace, extend, and finally extinguish - Microsoft plays their hand",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/08/27/Microsoft-plays-their-hand.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/08/27/Microsoft-plays-their-hand.html",
 }],
 ---
 
@@ -71,4 +71,5 @@ the established open ecosystem.
 
 *This* is how you improve the ecosystem, Microsoft. Take notes. Stick with the
 embrace, move your extending *upstream*, and forget about extinguish.
+
 

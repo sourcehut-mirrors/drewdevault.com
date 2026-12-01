@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-01-04"),
-.author = "Drew DeVault",
+.date = .date("2020-01-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Hello world",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/01/04/Slow.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/01/04/Slow.html",
 }],
 ---
 
@@ -552,4 +552,5 @@ puts "hello world\n"
 ```
 ruby test.rb
 ```
+
 

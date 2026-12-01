@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-06-13"),
-.author = "Drew DeVault",
+.date = .date("2022-06-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The Helios microkernel",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/06/13/helios.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/06/13/helios.html",
 }],
 ---
 
@@ -98,4 +98,5 @@ wouldn't be too difficult to get a framebuffer online and draw some pixels
 want to try it.
 
 [latest ISO]: https://builds.sr.ht/~sircmpwn/helios/commits/master
+
 

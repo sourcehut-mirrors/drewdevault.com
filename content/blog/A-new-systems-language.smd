@@ -1,12 +1,12 @@
 ---
 .title = "We are building a new systems programming language",
-.date = @date("2021-03-19"),
-.author = "Drew DeVault",
+.date = .date("2021-03-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/03/19/A-new-systems-language.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/03/19/A-new-systems-language.html",
 }],
 ---
 
@@ -128,3 +128,4 @@ email](mailto:drew@ddevault.org) describing your interest areas and previous sys
 programming experience.
 
 **Update 2021-03-20**: We're targeting the first release in early 2022, not 2021.
+

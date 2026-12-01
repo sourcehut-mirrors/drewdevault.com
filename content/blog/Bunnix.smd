@@ -1,12 +1,12 @@
 ---
-.date = @date("2024-05-24"),
-.author = "Drew DeVault",
+.date = .date("2024-05-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Writing a Unix clone in about a month",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2024/05/24/2024-05-24-Bunnix.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2024/05/24/2024-05-24-Bunnix.html",
 }],
 ---
 
@@ -232,4 +232,5 @@ Whether or not it's me or one of you readers who will work on these first
 remains to be seen.
 
 In any case, have fun playing with Bunnix!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-06-12"),
-.author = "Drew DeVault",
+.date = .date("2020-06-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Can we talk about client-side certificates?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/06/12/Can-we-talk-about-client-side-certs.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/06/12/Can-we-talk-about-client-side-certs.html",
 }],
 ---
 
@@ -102,4 +102,5 @@ client-side certificates totally sucks, but that is a solvable problem.
 For the record, I have no intention of using this approach for the SourceHut
 API. This thought simply occurred to me, and I want to hear what you think. Why
 aren't we using client-side certificates?
+
 

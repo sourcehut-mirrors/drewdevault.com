@@ -1,12 +1,12 @@
 ---
-.date = @date("2014-06-07"),
-.author = "Drew DeVault",
+.date = .date("2014-06-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Go's error handling doesn't sit right with me",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2014/06/07/Why-Go-error-handling-doesnt-sit-right-with-me.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2014/06/07/Why-Go-error-handling-doesnt-sit-right-with-me.html",
 }],
 ---
 
@@ -115,4 +115,5 @@ call somethingThatMightFailD \ jp nz, errorHandler
 The point is, I think Go's error handling stuff make your code harder to read and
 more tedious to write. The basic idea - return errors instead of throwing them -
 has good intentions. It's just that how they've done it isn't so great.
+
 

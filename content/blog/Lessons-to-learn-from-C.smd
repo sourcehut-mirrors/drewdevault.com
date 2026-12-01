@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-01-30"),
-.author = "Drew DeVault",
+.date = .date("2017-01-30"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Lessons to learn from C",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/01/30/Lessons-to-learn-from-C.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/01/30/Lessons-to-learn-from-C.html",
 }],
 ---
 
@@ -85,4 +85,5 @@ keeps me there. I would love to see a language that fixes these problems without
 trying to be the kitchen sink, too.
 
 In short, I like C because **C is simple**.
+
 

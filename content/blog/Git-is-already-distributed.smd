@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-07-23"),
-.author = "Drew DeVault",
+.date = .date("2018-07-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Git is already federated & decentralized",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/07/23/Git-is-already-distributed.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/07/23/Git-is-already-distributed.html",
 }],
 ---
 
@@ -123,4 +123,5 @@ to get our patches to them (something I'm working on with sr.ht). But we should
 take these problems one step at a time. Let's focus on improving the patch
 workflow git endorses, and as our solutions shake out the best solutions to our
 other problems will become more and more apparent.
+
 

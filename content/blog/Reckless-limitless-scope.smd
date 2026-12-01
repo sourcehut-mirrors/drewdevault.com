@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-03-18"),
-.author = "Drew DeVault",
+.date = .date("2020-03-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The reckless, infinite scope of web browsers",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/03/18/Reckless-limitless-scope.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/03/18/Reckless-limitless-scope.html",
 }],
 ---
 
@@ -82,4 +82,5 @@ adding new web "features". This is absolutely ridiculous, and it has to stop.
 *Note: I have prepared a write-up on [how I arrived at these word counts][writeup].*
 
 [writeup]: https://paste.sr.ht/~sircmpwn/13c1951014a256e9f551296a129bf6d10e9303dc
+
 

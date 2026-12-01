@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-10-27"),
-.author = "Drew DeVault",
+.date = .date("2022-10-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Notes from kernel hacking in Hare, part 3: serial driver",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/10/27/Kernel-hacking-with-Hare-part-3.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/10/27/Kernel-hacking-with-Hare-part-3.html",
 }],
 ---
 
@@ -777,4 +777,5 @@ The next step is to develop a more robust solution for describing capability
 interfaces and device APIs, then build a PS/2 keyboard driver and a BIOS VGA
 mode 3 driver for driving the BIOS console, and combine these plus the serial
 driver into a tty on which we can run a simple shell.
+
 

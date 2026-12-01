@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-06-16"),
-.author = "Drew DeVault",
+.date = .date("2023-06-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Throwing in the towel on mobile Linux",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/06/16/Mobile-linux-retrospective.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/06/16/Mobile-linux-retrospective.html",
 }],
 ---
 
@@ -201,4 +201,5 @@ anyone can be expected to use this as a daily driver, the community really needs
 to batten down the hatches and focus on one thing and one thing only: always,
 *always* being usable as a phone. I'll be back once more reliability is in
 place.
+
 

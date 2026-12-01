@@ -1,12 +1,12 @@
 ---
-.date = @date("2024-04-09"),
-.author = "Drew DeVault",
+.date = .date("2024-04-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "FDO's conduct enforcement actions regarding Vaxry",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2024/04/09/2024-04-09-FDO-conduct-enforcement.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2024/04/09/2024-04-09-FDO-conduct-enforcement.html",
 }],
 ---
 
@@ -169,4 +169,5 @@ this post, after I called Vaxry out on Mastodon a few hours ago. My
 notifications are not full of reasonable objections to my complaints, but
 instead the response is slurs and death threats. This only serves to prove my
 characterization of the Hyprland community as deeply toxic.*
+
 

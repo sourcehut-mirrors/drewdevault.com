@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-01-23"),
-.author = "Drew DeVault",
+.date = .date("2025-01-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Join us to discuss transparency and governance at FOSDEM '25",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/01/23/2025-01-23-Transparency-and-governance-FOSDEM.md.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/01/23/2025-01-23-Transparency-and-governance-FOSDEM.md.html",
 }],
 ---
 
@@ -126,4 +126,5 @@ to go unseen:
 
 We will be doing a modest print run for posterity --- find one of us at FOSDEM
 if you want one.
+
 

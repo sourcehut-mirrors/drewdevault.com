@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-12-05"),
-.author = "Drew DeVault",
+.date = .date("2021-12-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How new Linux users can increase their odds of success",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/12/05/How-new-Linux-users-succeed.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/12/05/How-new-Linux-users-succeed.html",
 }],
 ---
 
@@ -150,4 +150,5 @@ Good luck, and do not be afraid to ask for help if you get stuck!
 [manage]: https://drewdevault.com/2019/12/30/dotfiles.html
 [dotfiles]: https://git.sr.ht/~sircmpwn/dotfiles/
 [/r/linuxquestions]: https://reddit.com/r/linuxquestions
+
 

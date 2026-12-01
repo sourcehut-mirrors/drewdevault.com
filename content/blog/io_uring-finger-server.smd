@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-05-24"),
-.author = "Drew DeVault",
+.date = .date("2021-05-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Using io_uring to make a high-performance... finger server",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/05/24/io_uring-finger-server.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/05/24/io_uring-finger-server.html",
 }],
 ---
 
@@ -881,4 +881,5 @@ It would also be cool to handle SIGHUP to reload our finger group membership
 list without rebooting the daemon. I would say "patches welcome", but I won't
 share the git repo until the language is ready. And the code is GPL'd, but not
 AGPL'd, so you aren't entitled to it if you finger me!
+
 

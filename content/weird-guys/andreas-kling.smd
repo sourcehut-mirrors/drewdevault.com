@@ -1,11 +1,11 @@
 ---
 .title = "Andreas Kling",
-.date = @date("2026-09-01"),
-.author = "Drew DeVault",
+.date = .date("2026-09-01"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "kling",
-	"profile": "akling.jpg",
+    "id": "kling",
+    "profile": "akling.jpg",
 }
 ---
 
@@ -33,3 +33,4 @@ and others.[[source]][5]
 [3]: $link.url('https://x.com/awesomekling/status/1874518295350837401').attrs('source')
 [4]: $link.url('https://x.com/awesomekling/status/1969350008538370216').attrs('source')
 [5]: $link.url('https://ladybird.org/#sponsors').attrs('source')
+

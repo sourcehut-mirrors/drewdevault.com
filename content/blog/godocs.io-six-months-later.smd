@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-05-07"),
-.author = "Drew DeVault",
+.date = .date("2021-05-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "godocs.io six months later",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/05/07/godocs.io-six-months-later.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/05/07/godocs.io-six-months-later.html",
 }],
 ---
 
@@ -43,4 +43,5 @@ the codebase, making the UI more accessible, and adding a few important
 features; thanks to the efforts of just a small number of volunteers. We're
 happy to be supporting the Go community with this tool, and looking forward to
 making more (conservative!) improvements in the future. Enjoy!
+
 

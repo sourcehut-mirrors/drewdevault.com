@@ -1,12 +1,12 @@
 ---
-.date = @date("2024-09-25"),
-.author = "Drew DeVault",
+.date = .date("2024-09-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Neurodivergence and accountability in free software",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2024/09/25/2024-09-25-Neurodivergence-and-accountability-in-free-software.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2024/09/25/2024-09-25-Neurodivergence-and-accountability-in-free-software.html",
 }],
 ---
 
@@ -250,4 +250,5 @@ These are the lessons I took away from speaking to dozens of neurodivergent
 people in researching this blog post. I encourage you to speak to, and listen
 to, people in your communities as well, particularly when dealing with an issue
 which cites their struggles or impacts them directly.
+
 

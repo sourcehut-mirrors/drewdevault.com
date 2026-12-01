@@ -1,11 +1,11 @@
 ---
 .title = "Laslo Hunhold",
-.date = @date("2026-09-04"),
-.author = "Drew DeVault",
+.date = .date("2026-09-04"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "hunhold",
-	"profile": "laslo.webp",
+    "id": "hunhold",
+    "profile": "laslo.webp",
 }
 ---
 
@@ -29,3 +29,4 @@ apart on closer inspection.
 [1]: $link.url('https://suckless.org/conferences/2017/').attrs('source')
 [2]: $link.url('https://de.wikipedia.org/wiki/Fackelzug').attrs('source')
 [3]: $link.url('https://lobste.rs/s/nf3xgg/i_am_leaving_llvm#c_yoghmo').attrs('source')
+

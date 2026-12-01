@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-11-09"),
-.author = "Drew DeVault",
+.date = .date("2023-11-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Can I be on your podcast?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/11/09/Can-I-be-on-your-podcast.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/11/09/Can-I-be-on-your-podcast.html",
 }],
 ---
 
@@ -83,4 +83,5 @@ If any of these topics are relevant for your podcast and you'd like to talk
 about them, please reach out to me via email: drew@ddevault.org
 
 Thanks!
+
 

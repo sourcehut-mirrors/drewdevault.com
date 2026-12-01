@@ -1,11 +1,11 @@
 ---
 .title = "Tobias Lütke",
-.date = @date("2026-09-04"),
-.author = "Drew DeVault",
+.date = .date("2026-09-04"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "lutke",
-	"profile": "lutke.jpg",
+    "id": "lutke",
+    "profile": "lutke.jpg",
 }
 ---
 
@@ -26,3 +26,4 @@ and make votes proportional to wealth.[[source]][3]
 [1]: $link.url('https://www.yorku.ca/laps/newsroom/2026/07/31/shopify-ceo-tobi-lutke-calls-pensioners-dependents-who-shouldnt-get-to-vote-then-agreed-those-who-pay-500000-in-tax-should-get-5-votes/').attrs('source')
 [2]: $link.url('https://corporateknights.com/issues/2025-04-spring-issue/how-shopify-went-from-canadas-tech-darling-to-anti-dei/').attrs('source')
 [3]: $link.url('https://www.cbc.ca/news/canada/shopify-ceo-endorses-idea-to-give-more-votes-to-wealthy-canadians-9.7286688').attrs('source')
+

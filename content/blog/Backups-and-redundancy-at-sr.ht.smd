@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-01-13"),
-.author = "Drew DeVault",
+.date = .date("2019-01-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Backups & redundancy at sr.ht",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/01/13/Backups-and-redundancy-at-sr.ht.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/01/13/Backups-and-redundancy-at-sr.ht.html",
 }],
 ---
 
@@ -122,4 +122,5 @@ to their data.
 
 The next ops thing on my todo list is high availability, which is still
 in-progress on sr.ht. When it's done, expect another blog post!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2015-11-11"),
-.author = "Drew DeVault",
+.date = .date("2015-11-11"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Bring more Tor into your life",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2015/11/11/Bring-more-tor-into-your-life.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2015/11/11/Bring-more-tor-into-your-life.html",
 }],
 ---
 
@@ -62,4 +62,5 @@ everyone, though, so here are some others.
     can help defend those who do by adding more noise and giving agencies that
     engage in illegal spying a bigger haystack. Bonus: Tor helps make sure that
     even though you're being looked at, you're secure.
+
 

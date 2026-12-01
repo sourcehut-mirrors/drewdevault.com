@@ -1,7 +1,7 @@
 ---
 .title = "Add an LLM policy for rust-lang/rust",
-.date = @date("2026-05-15"),
-.author = "Drew DeVault",
+.date = .date("2026-05-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -15,3 +15,4 @@
 > We have asked the moderation team to help us enforce these rules.
 
 -- [Add an LLM policy for rust-lang/rust, GitHub](https://github.com/rust-lang/rust-forge/pull/1040)
+

@@ -1,7 +1,7 @@
 ---
 .title = "Cryptocurrency sucks",
-.date = @date("2022-04-16"),
-.author = "Drew DeVault",
+.date = .date("2022-04-16"),
+.authors = ["Drew DeVault"],
 .layout = "page.shtml",
 --- 
 
@@ -29,4 +29,5 @@ Louwesweg 1
 Netherlands
 
 Call +31852016320 to get someone to let you in.
+
 

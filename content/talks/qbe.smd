@@ -1,7 +1,7 @@
 ---
 .title = "Introduction to qbe",
-.date = @date("2022-02-05"),
-.author = "Drew DeVault",
+.date = .date("2022-02-05"),
+.authors = ["Drew DeVault"],
 .layout = "page.shtml",
 --- 
 
@@ -29,4 +29,5 @@ FOSDEM 2022 (virtual)
 Recording:
 
 []($video.url('https://video.fosdem.org/2022/L.lightningtalks/lg_qbe.webm').controls(true))
+
 

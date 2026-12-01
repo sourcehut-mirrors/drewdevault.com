@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-10-15"),
-.author = "Drew DeVault",
+.date = .date("2022-10-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, October 2022",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/10/15/Status-update-October-2022.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/10/15/Status-update-October-2022.html",
 }],
 ---
 
@@ -157,4 +157,5 @@ implement a ramfs to host commands for the shell to run, and we'll really be
 cookin' at that point. Disk drivers and filesystem drivers will be next.
 
 That's all for now. Quite a lot of progress! I'll see you next time.
+
 

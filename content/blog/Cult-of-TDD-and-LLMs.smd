@@ -1,12 +1,12 @@
 ---
-.date = @date("2026-01-29"),
-.author = "Drew DeVault",
+.date = .date("2026-01-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The cults of TDD and GenAI",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2026/01/29/2026-01-29-Cult-of-TDD-and-LLMs.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2026/01/29/2026-01-29-Cult-of-TDD-and-LLMs.html",
 }],
 ---
 
@@ -121,4 +121,5 @@ the plain and simple fact that the ultimate purpose of these tools is to put
 their users *out of a job entirely*... well, once you finally get a taste of
 what it feels like to be *great*... I suppose all of those problems seem so far
 away.
+
 

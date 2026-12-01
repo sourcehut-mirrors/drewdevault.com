@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-12-26"),
-.author = "Drew DeVault",
+.date = .date("2023-12-26"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Why Prusa is floundering, and how you can avoid their fate",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/12/26/2023-12-26-Prusa-is-floundering.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/12/26/2023-12-26-Prusa-is-floundering.html",
 }],
 ---
 
@@ -148,4 +148,5 @@ advantage, but skip this step and you will probably fail within a decade.
     developing its slicer software behind closed doors and doing occasional
     source-code dumps, rather than managing a more traditional "bazaar" style
     project.
+
 

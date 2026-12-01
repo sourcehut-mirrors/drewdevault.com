@@ -1,12 +1,12 @@
 ---
 .title = "Alpine Linux does not make the news",
-.date = @date("2023-07-25"),
-.author = "Drew DeVault",
+.date = .date("2023-07-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/07/25/Alpine-does-not-make-news.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/07/25/Alpine-does-not-make-news.html",
 }],
 ---
 
@@ -62,3 +62,4 @@ the fundamental purpose of Alpine and the work of the community is focused on
 maintaining the project such that this purpose is upheld.
 
 This is a good trait for a Linux distribution to have.
+

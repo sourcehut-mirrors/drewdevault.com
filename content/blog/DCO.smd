@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-04-12"),
-.author = "Drew DeVault",
+.date = .date("2021-04-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The Developer Certificate of Origin is a great alternative to a CLA",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/04/12/DCO.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/04/12/DCO.html",
 }],
 ---
 
@@ -96,4 +96,5 @@ benefit of the project's lords. This affects my personal contributions, too
 &mdash; for example, I avoid contributing to Golang as a result of their CLA
 requirement. Your work is important, and the projects you offer it to should
 respect that.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-07-02"),
-.author = "Drew DeVault",
+.date = .date("2018-07-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The advantages of an email-driven git workflow",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/07/02/Email-driven-git.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/07/02/Email-driven-git.html",
 }],
 ---
 
@@ -234,4 +234,5 @@ by Joe Nelson
 
 [You're using git wrong](https://web.archive.org/web/20180522180815/https://dpc.pw/blog/2017/08/youre-using-git-wrong/) by
 Dawid Ciężarkiewicz
+
 

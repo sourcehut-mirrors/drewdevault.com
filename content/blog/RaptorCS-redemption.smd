@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-10-10"),
-.author = "Drew DeVault",
+.date = .date("2019-10-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "RaptorCS's redemption: the POWER9 machine works",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/10/10/RaptorCS-redemption.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/10/10/RaptorCS-redemption.html",
 }],
 ---
 
@@ -112,4 +112,5 @@ Not sure what can cause such an impressive cacophony of failures, but it's so
 catastrophic that I can easily believe that this is far from typical. The
 hardware is back in Raptor's hands now, and I would be interested to hear about
 their insights after further diagnosis.
+
 

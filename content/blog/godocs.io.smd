@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-12-18"),
-.author = "Drew DeVault",
+.date = .date("2020-12-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "godocs.io is now available",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/12/18/godocs.io.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/12/18/godocs.io.html",
 }],
 ---
 
@@ -23,4 +23,5 @@ Notice: this article was rewritten on 2021-01-19. The original article has a lot
 of unnecessary salt. [You can read the original here][original].
 
 [original]: https://git.sr.ht/~sircmpwn/drewdevault.com/tree/fa8799c882f6555606e0a906bd8e0a484bb51398/item/content/blog/godocs.io.md
+
 

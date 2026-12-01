@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-09-16"),
-.author = "Drew DeVault",
+.date = .date("2022-09-16"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The phrase \"open source\" (still) matters",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/09/16/Open-source-matters.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/09/16/Open-source-matters.html",
 }],
 ---
 
@@ -99,4 +99,5 @@ you describe your project appropriately, whatever the license may be, then I
 wish you nothing but success.
 
 [fair]: https://faircode.io/
+
 

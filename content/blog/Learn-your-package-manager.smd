@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-01-10"),
-.author = "Drew DeVault",
+.date = .date("2018-01-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Learn about your package manager",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/01/10/Learn-your-package-manager.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/01/10/Learn-your-package-manager.html",
 }],
 ---
 
@@ -44,4 +44,5 @@ system updates (probably automatically). This is how I manage deployments for
 most of my software. As a bonus, these packages offer a good place to configure
 things that your language's package manager may be ill suited to, such as
 service files or setting up new users/groups on the system. Consider it!
+
 

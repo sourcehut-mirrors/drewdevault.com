@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-12-09"),
-.author = "Drew DeVault",
+.date = .date("2019-12-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Developers shouldn't distribute their own software",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/12/09/Developers-shouldnt-distribute.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/12/09/Developers-shouldnt-distribute.html",
 }],
 ---
 
@@ -77,4 +77,5 @@ requests from maintainers of other distros as necessary. Software distribution
 is a social system and it works.
 
 [pkgs]: https://pkgs.alpinelinux.org/packages?name=&branch=edge&arch=x86_64&maintainer=Drew+DeVault
+
 

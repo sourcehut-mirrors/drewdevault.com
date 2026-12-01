@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-04-06"),
-.author = "Drew DeVault",
+.date = .date("2020-04-06"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "My unorthodox, branchless git workflow",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/04/06/My-weird-branchless-git-workflow.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/04/06/My-weird-branchless-git-workflow.html",
 }],
 ---
 
@@ -74,4 +74,5 @@ small-to-medium patches, acknowledging that the large workstream is going to be
 more prone to conflicts. By addressing these separately, I don't waste my time
 fixing up the error-prone branch all the time while I'm working on my smaller
 workstreams.
+
 

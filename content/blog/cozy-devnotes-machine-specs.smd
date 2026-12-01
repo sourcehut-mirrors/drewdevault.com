@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-02-22"),
-.author = "Drew DeVault",
+.date = .date("2017-02-22"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Compiler devnotes: Machine specs",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/02/22/cozy-devnotes-machine-specs.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/02/22/cozy-devnotes-machine-specs.html",
 }],
 ---
 
@@ -298,4 +298,5 @@ manually for each architecture.
 
 [Here's the entire z80 spec](https://sr.ht/7_Pe.txt) I've been working on, for
 your reading pleasure.
+
 

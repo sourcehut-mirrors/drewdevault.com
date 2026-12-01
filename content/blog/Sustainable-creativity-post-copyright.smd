@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-12-23"),
-.author = "Drew DeVault",
+.date = .date("2021-12-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Sustainable creativity in a world without copyright",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/12/23/Sustainable-creativity-post-copyright.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/12/23/Sustainable-creativity-post-copyright.html",
 }],
 ---
 
@@ -96,4 +96,5 @@ interesting and relevant to this topic. Check them out:
 
 - [Everything is a Remix Part 1 (2021), by Kirby Ferguson](https://redirect.invidious.io/watch?v=MZ2GuvUWaP8)
 - [The Art Market is a Scam (And Rich People Run It)](https://redirect.invidious.io/watch?v=ZZ3F3zWiEmc)
+
 

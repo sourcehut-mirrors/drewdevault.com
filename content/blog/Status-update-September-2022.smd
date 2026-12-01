@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-09-15"),
-.author = "Drew DeVault",
+.date = .date("2022-09-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, September 2022",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/09/15/Status-update-September-2022.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/09/15/Status-update-September-2022.html",
 }],
 ---
 
@@ -38,4 +38,5 @@ in the course of this work is adding address space IDs (PCIDs on x86_64), which
 is going to offer a substantial performance boost down the line.
 
 Alright, time for a nap. Bye!
+
 

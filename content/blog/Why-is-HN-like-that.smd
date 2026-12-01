@@ -1,6 +1,6 @@
 ---
-.date = @date("2026-09-23"),
-.author = "Drew DeVault",
+.date = .date("2026-09-23"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Why is Hacker News like that?",
 ---
@@ -405,3 +405,4 @@ P.S. I've been trying to figure these people out for a long time. A book that
 helped me put a lot of the pieces together was "The Nerd Reich: Silicon Valley
 Fascism and the War on Democracy", by Gil Durán. It's a great read, you should
 check it out too!
+

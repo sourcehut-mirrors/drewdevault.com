@@ -1,11 +1,11 @@
 ---
 .title = "Guillermo Rauch",
-.date = @date("2026-09-02"),
-.author = "Drew DeVault",
+.date = .date("2026-09-02"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "rauch",
-	"profile": "rauch.jpg",
+    "id": "rauch",
+    "profile": "rauch.jpg",
 }
 ---
 
@@ -23,3 +23,4 @@ Twitter,[[source]][2] and often boosts Musk's posts there.[[source]][3]
 [1]: $link.url('https://x.com/rauchg/status/1972669025525158031').attrs('source')
 [2]: $link.url('https://x.com/rauchg/status/2093803989578170404').attrs('source')
 [3]: $link.url('https://x.com/rauchg/status/2094242622642782696').attrs('source')
+

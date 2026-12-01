@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-02-18"),
-.author = "Drew DeVault",
+.date = .date("2019-02-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Generics aren't ready for Go",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/02/18/Generics-arent-ready-for-Go.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/02/18/Generics-arent-ready-for-Go.html",
 }],
 ---
 
@@ -109,4 +109,5 @@ variety of programming languages, and though I love Go dearly, it probably only
 comes in 3rd or 4th place in terms of how frequently it appears in my projects.
 It's *excellent* in its domain and doesn't need to awkwardly stumble into
 others.
+
 

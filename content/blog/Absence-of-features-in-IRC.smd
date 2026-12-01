@@ -1,12 +1,12 @@
 ---
 .title = "Absence of certain features in IRC considered a feature",
-.date = @date("2019-07-01"),
-.author = "Drew DeVault",
+.date = .date("2019-07-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/07/01/Absence-of-features-in-IRC.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/07/01/Absence-of-features-in-IRC.html",
 }],
 ---
 
@@ -129,3 +129,4 @@ P.S. A friend pointed out that the migration of non-hackers away from IRC is
 like a reverse [Eternal September][eternal-september], which sounds *great* 😉
 
 [eternal-september]: https://en.wikipedia.org/wiki/Eternal_September
+

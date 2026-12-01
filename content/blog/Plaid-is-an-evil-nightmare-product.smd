@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-02-19"),
-.author = "Drew DeVault",
+.date = .date("2022-02-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Plaid is an evil nightmare product from Security Hell",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/02/19/Plaid-is-an-evil-nightmare-product.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/02/19/Plaid-is-an-evil-nightmare-product.html",
 }],
 ---
 
@@ -71,4 +71,5 @@ their employer's misbehavior][0]. You have options, please go make the world a
 better place somewhere else.
 
 [0]: https://drewdevault.com/2020/05/05/We-are-complicit-in-our-employers-deeds.html
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2025-02-13"),
-.author = "Drew DeVault",
+.date = .date("2025-02-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A holistic perspective on intellectual property, part 1",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2025/02/13/2025-02-13-On-intellectual-property.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2025/02/13/2025-02-13-On-intellectual-property.html",
 }],
 ---
 
@@ -250,4 +250,5 @@ written down a bunch of interesting ideas.*
 
 [0]: https://plato.stanford.edu/entries/property/
 [1]: https://plato.stanford.edu/entries/redistribution/
+
 

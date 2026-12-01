@@ -1,12 +1,12 @@
 ---
-.date = @date("2015-12-20"),
-.author = "Drew DeVault",
+.date = .date("2015-12-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "State of Sway - December 2015",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2015/12/20/State-of-sway-December-2015.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2015/12/20/State-of-sway-December-2015.html",
 }],
 ---
 
@@ -125,4 +125,5 @@ GitHub issues with your gripes and desires, and [chat
 with us on IRC](http://webchat.freenode.net/?channels=sway&uio=d4).
 
 *This blog post was composed from sway.*
+
 

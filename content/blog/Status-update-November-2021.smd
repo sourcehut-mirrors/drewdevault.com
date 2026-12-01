@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-11-15"),
-.author = "Drew DeVault",
+.date = .date("2021-11-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, November 2021",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/11/15/Status-update-November-2021.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/11/15/Status-update-November-2021.html",
 }],
 ---
 
@@ -44,4 +44,5 @@ Projects which received minor updates this month include scdoc, gmni, kineto,
 and godocs.io. That's it for today! My focus for the next month will be much the
 same as this month: SourceHut GraphQL work and programming language work. See
 you in another month!
+
 

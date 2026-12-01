@@ -1,12 +1,12 @@
 ---
 .title = "AI crap",
-.date = @date("2023-08-29"),
-.author = "Drew DeVault",
+.date = .date("2023-08-29"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/08/29/2023-08-29-AI-crap.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/08/29/2023-08-29-AI-crap.html",
 }],
 ---
 
@@ -119,3 +119,4 @@ feel hard. Talk to your friends and ask them to help you find the right care for
 your needs.
 </details>
 ```
+

@@ -1,7 +1,7 @@
 ---
 .title = "Vim Classic 8.3.0 released",
-.date = @date("2026-06-02"),
-.author = "Drew DeVault",
+.date = .date("2026-06-02"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -14,3 +14,4 @@ I have written a release announcement for vim-classic.org, which you can read
 [here][1]. Happy editing!
 
 [1]: https://vim-classic.org/news/vim-8.3-released.html
+

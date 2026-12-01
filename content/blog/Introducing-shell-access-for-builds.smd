@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-08-19"),
-.author = "Drew DeVault",
+.date = .date("2019-08-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Shell access for builds.sr.ht CI",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/08/19/Introducing-shell-access-for-builds.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/08/19/Introducing-shell-access-for-builds.html",
 }],
 ---
 
@@ -93,4 +93,5 @@ keystrokes away from an ARM or PowerPC shell, too.
 
 I want to expand more on SSH access in the future. Stay tuned and [let me
 know](mailto:drew@ddevault.org) if you have any cool ideas!
+
 

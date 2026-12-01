@@ -1,11 +1,11 @@
 ---
 .title = "Dan Gisselquist",
-.date = @date("2026-09-28"),
-.author = "Drew DeVault",
+.date = .date("2026-09-28"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "zipcpu",
-	"profile": "gisselquist.jpg",
+    "id": "zipcpu",
+    "profile": "gisselquist.jpg",
 }
 ---
 
@@ -25,3 +25,4 @@ his screed.
 
 [0]: $link.url('https://zipcpu.com/about/gisselquist-technology.html').attrs('source')
 [1]: $link.url('https://zipcpu.com/blog/2026/07/18/ieee-ethics.html').attrs('source')
+

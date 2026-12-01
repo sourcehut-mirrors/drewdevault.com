@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-08-01"),
-.author = "Drew DeVault",
+.date = .date("2020-08-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "pkg.go.dev is more concerned with Google's interests than good engineering",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/08/01/pkg-go-dev-sucks.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/08/01/pkg-go-dev-sucks.html",
 }],
 ---
 
@@ -75,4 +75,5 @@ could trivially have been done to godoc.org. The goal is shipping a shiny new
 product&nbsp;&mdash; not engineering a good solution. This is typical of Google's
 engineering ethos in general. pkg.go.dev sucks, and is added the large (and
 growing) body of evidence that Google is bad for Go.
+
 

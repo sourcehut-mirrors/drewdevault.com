@@ -1,11 +1,11 @@
 ---
 .title = "Enrico Weigelt",
-.date = @date("2026-08-31"),
-.author = "Drew DeVault",
+.date = .date("2026-08-31"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "metux",
-	"profile": "metux.jpg",
+    "id": "metux",
+    "profile": "metux.jpg",
 }
 ---
 
@@ -30,3 +30,4 @@ of open Nazis and bigots with no moderation.
 
 [0]: $link.url('https://github.com/X11Libre/xserver/commit/4839966900d948c5793064b5dccbdb3fd35f558b').attrs('source')
 [1]: $link.url('https://web.archive.org/web/20190404153507/https://lists.dyne.org/lurker/message/20181010.191925.ee1331b6.en.html').attrs('source')
+

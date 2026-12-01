@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-11-20"),
-.author = "Drew DeVault",
+.date = .date("2020-11-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A few ways to make money in FOSS",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/11/20/A-few-ways-to-make-money-in-FOSS.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/11/20/A-few-ways-to-make-money-in-FOSS.html",
 }],
 ---
 
@@ -116,4 +116,5 @@ making money that best suit the kind of software you want to work on.
 
 Feel free to [reach out](mailto:drew@ddevault.org) if you have some questions or
 need a sounding board for your ideas. Good luck!
+
 

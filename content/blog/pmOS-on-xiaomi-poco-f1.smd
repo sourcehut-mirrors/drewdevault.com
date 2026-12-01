@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-08-25"),
-.author = "Drew DeVault",
+.date = .date("2022-08-25"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A review of postmarketOS on the Xiaomi Poco F1",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/08/25/pmOS-on-xiaomi-poco-f1.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/08/25/pmOS-on-xiaomi-poco-f1.html",
 }],
 ---
 
@@ -158,4 +158,5 @@ all respects, and I have switched to it as my daily driver. In fact, this phone,
 once the initial bullshit is addressed, is complete enough that it may be the
 first mainline Linux mobile experience that I might recommend to others as a
 daily driver. I'm glad that I made the switch.
+
 

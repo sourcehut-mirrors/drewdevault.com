@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-03-01"),
-.author = "Drew DeVault",
+.date = .date("2022-03-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Open Source is defined by the OSI's Open Source Definition",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/03/01/Open-source-is-defined-by-the-OSD.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/03/01/Open-source-is-defined-by-the-OSD.html",
 }],
 ---
 
@@ -138,4 +138,5 @@ endeavour.
 *A previous version of this blog post announced that I had submitted my
 candidacy for the OSI board. Due to unforseen circumstances, I will be
 postponing my candidacy until the next election. I apologise for the confusion.*
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2026-03-28"),
-.author = "Drew DeVault",
+.date = .date("2026-03-28"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "tar: a slop-free alternative to rsync",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2026/03/28/2026-03-28-rsync-without-rsync.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2026/03/28/2026-03-28-rsync-without-rsync.html",
 }],
 ---
 
@@ -88,4 +88,5 @@ Example:
 ```
 xtar -R /var/www me@example.org public/*
 ```
+
 

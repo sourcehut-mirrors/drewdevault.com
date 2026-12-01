@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-04-11"),
-.author = "Drew DeVault",
+.date = .date("2023-04-11"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The Free Software Foundation is dying",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/04/11/2023-04-11-The-FSF-is-dying.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/04/11/2023-04-11-The-FSF-is-dying.html",
 }],
 ---
 
@@ -117,4 +117,5 @@ The free software movement needs a strong force uniting it: we face challenges
 from many sides, and today's Free Software Foundation is not equal to the task.
 The FOSS ecosystem is flourishing, and it's time for the FSF to step up to the
 wheel and direct its coming successes in the name of software freedom.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-06-01"),
-.author = "Drew DeVault",
+.date = .date("2018-06-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How I maintain FOSS projects",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/06/01/How-I-maintain-FOSS-projects.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/06/01/How-I-maintain-FOSS-projects.html",
 }],
 ---
 
@@ -124,4 +124,5 @@ time and ask for feedback, and I definitely make mistakes. I hope that I'll
 receive more feedback soon after some of them read this blog post, too. My
 approach will continue to grow over time (hopefully for the better) and I hope
 our work will enjoy success as a result.
+
 

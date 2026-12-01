@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-08-18"),
-.author = "Drew DeVault",
+.date = .date("2022-08-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "PINE64 has let its community down",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/08/18/PINE64-let-us-down.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/08/18/PINE64-let-us-down.html",
 }],
 ---
 
@@ -113,4 +113,5 @@ volunteers. They have no obligation to make peace, so it's on you to mend these
 wounds. It will still be difficult to move forward, but doing it with humility,
 hand in hand with the community, will set PINE64 up with the best chance of
 success. We're counting on you to do the right thing.
+
 

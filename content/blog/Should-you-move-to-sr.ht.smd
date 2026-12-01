@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-06-05"),
-.author = "Drew DeVault",
+.date = .date("2018-06-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Should you move from GitHub to sr.ht",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/06/05/Should-you-move-to-sr.ht.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/06/05/Should-you-move-to-sr.ht.html",
 }],
 ---
 
@@ -57,4 +57,5 @@ I intend to open sr.ht to the public soon, once I have a billing system in place
 and break ground on mailing lists (among some smaller improvements). If anyone
 is interested in checking it out prior to the public release, shoot me an email
 at [drew@ddevault.org](mailto:drew@ddevault.org).
+
 

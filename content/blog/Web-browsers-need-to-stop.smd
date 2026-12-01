@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-08-13"),
-.author = "Drew DeVault",
+.date = .date("2020-08-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Web browsers need to stop",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/08/13/Web-browsers-need-to-stop.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/08/13/Web-browsers-need-to-stop.html",
 }],
 ---
 
@@ -47,4 +47,5 @@ and security[^5] at the scope you already have.
 Enough is enough.
 
 [^6]: 2020-08-14: I haven't used Safari in over 10 years, so maybe it's not so bad. However, so long as it's single-platform and closed source, it's still a net negative on the ecosystem.
+
 

@@ -1,7 +1,7 @@
 ---
 .title = "About Drew DeVault",
-.date = @date("2026-05-19"),
-.author = "Drew DeVault",
+.date = .date("2026-05-19"),
+.authors = ["Drew DeVault"],
 .layout = "page.shtml",
 ---
 
@@ -42,3 +42,4 @@ including anything on this website and all of my software projects.
 ---
 
 [A picture of yours truly.]($image.siteAsset('profile.jpg').attrs('profile'))
+

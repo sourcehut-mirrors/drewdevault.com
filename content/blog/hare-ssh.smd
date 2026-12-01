@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-05-09"),
-.author = "Drew DeVault",
+.date = .date("2022-05-09"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Implementing an SSH agent in Hare",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/05/09/hare-ssh.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/05/09/hare-ssh.html",
 }],
 ---
 
@@ -943,4 +943,5 @@ touch][community]! If you're curious about Hare in general, check out the
 
 [intro]: https://harelang.org/tutorials/introduction/
 [community]: https://harelang.org/community/
+
 

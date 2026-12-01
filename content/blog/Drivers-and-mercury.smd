@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-04-08"),
-.author = "Drew DeVault",
+.date = .date("2023-04-08"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Writing Helios drivers in the Mercury driver environment",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/04/08/2023-04-08-Drivers-and-mercury.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/04/08/2023-04-08-Drivers-and-mercury.html",
 }],
 ---
 
@@ -619,4 +619,5 @@ If you're interested in learning more about Helios or Mercury, consult
 [ares-os.org](https://ares-os.org) for documentation -- though beware of the
 many stub pages. If you have any questions or want to get involved in writing
 some drivers yourself, jump into our IRC channel: #helios on Libera Chat.
+
 

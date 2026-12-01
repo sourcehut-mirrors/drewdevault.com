@@ -1,7 +1,7 @@
 ---
 .title = "The circus freaks of open source",
-.date = @date("2026-06-05"),
-.author = "Drew DeVault",
+.date = .date("2026-06-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -169,3 +169,4 @@ mind your own business.
 
 [Living with Schizophrenia UK]: https://livingwithschizophreniauk.org
 [guide for journalists]: https://livingwithschizophreniauk.org/guidance-for-journalists/
+

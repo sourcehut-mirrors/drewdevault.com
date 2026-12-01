@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-07-31"),
-.author = "Drew DeVault",
+.date = .date("2023-07-31"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The rc shell and its excellent handling of whitespace",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/07/31/The-rc-shell-and-whitespace.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/07/31/The-rc-shell-and-whitespace.html",
 }],
 ---
 
@@ -184,4 +184,5 @@ Check it out!
     args of the ~ built-in. However, the quotes are, ironically, required to
     escape the space between the \* characters, so it's one argument rather than
     two.
+
 

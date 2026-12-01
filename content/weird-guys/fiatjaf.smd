@@ -1,11 +1,11 @@
 ---
 .title = "Giovanni Torres Parra",
-.date = @date("2026-09-01"),
-.author = "Drew DeVault",
+.date = .date("2026-09-01"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "fiatjaf",
-	"profile": "fiatjaf.jpg",
+    "id": "fiatjaf",
+    "profile": "fiatjaf.jpg",
 }
 ---
 
@@ -25,3 +25,4 @@ somewhere else, but I think we need these people, too".[[source]][2]
 [0]: $link.url('https://www.forbes.com/sites/digital-assets/2023/05/30/bitcoin-social-network-nostr-creator-fiatjaf-/').attrs('source')
 [1]: $link.url('https://fiatjaf.com/').attrs('source')
 [2]: $link.url('https://www.businessinsider.com/jack-dorsey-fiatjaf-nostr-donation-2024-6').attrs('source')
+

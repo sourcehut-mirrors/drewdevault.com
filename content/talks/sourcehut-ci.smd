@@ -1,7 +1,7 @@
 ---
 .title = "Opening up the SourceHut CI engine",
-.date = @date("2022-05-24"),
-.author = "Drew DeVault",
+.date = .date("2022-05-24"),
+.authors = ["Drew DeVault"],
 .layout = "page.shtml",
 ---
 
@@ -22,4 +22,5 @@ Hendrikx ITC (conference room Spoorzicht013)
 Spoorlaan 21K
 
 5038 CB Tilburg
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-02-21"),
-.author = "Drew DeVault",
+.date = .date("2021-02-21"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A great alternative is rarely fatter than what it aims to replace",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/02/21/On-the-traits-of-good-replacements.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/02/21/On-the-traits-of-good-replacements.html",
 }],
 ---
 
@@ -81,4 +81,5 @@ interrogate the underlying problem it's trying to solve, and apply your
 insights, plus a healthy dose of hindsight, you may isolate what's right from
 what's superfluous, and your simplified solution just might end up replacing the
 cruft of yore.
+
 

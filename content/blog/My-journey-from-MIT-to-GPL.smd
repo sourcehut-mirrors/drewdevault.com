@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-06-13"),
-.author = "Drew DeVault",
+.date = .date("2019-06-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "My personal journey from MIT to GPL",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/06/13/My-journey-from-MIT-to-GPL.md.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/06/13/My-journey-from-MIT-to-GPL.md.html",
 }],
 ---
 
@@ -82,4 +82,5 @@ for their gain - and definitely not yours.
 I don't plan on relicensing my historical projects, but my new projects have
 used the GPL family of licenses for a while now. I think you should seriously
 consider it as well.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-06-21"),
-.author = "Drew DeVault",
+.date = .date("2020-06-21"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Introducing the BARE message encoding",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/06/21/BARE-message-encoding.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/06/21/BARE-message-encoding.html",
 }],
 ---
 
@@ -217,4 +217,5 @@ specification. Here are some questions I'm thinking about:
 
 - This article was originally based on an older version of the draft
   specification, and was updated accordingly.
+
 

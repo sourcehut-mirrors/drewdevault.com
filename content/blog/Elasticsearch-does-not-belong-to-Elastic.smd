@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-01-19"),
-.author = "Drew DeVault",
+.date = .date("2021-01-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Elasticsearch does not belong to Elastic",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/01/19/Elasticsearch-does-not-belong-to-Elastic.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/01/19/Elasticsearch-does-not-belong-to-Elastic.html",
 }],
 ---
 
@@ -68,4 +68,5 @@ If you aren't interested in that, then you're not interested in FOSS. You're
 free to distribute your software any way you like, including under proprietary
 or source-available license terms. But if you choose to make it FOSS, that means
 something, and you have the moral obligation to uphold.
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-05-28"),
-.author = "Drew DeVault",
+.date = .date("2016-05-28"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Understanding pointers",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/05/28/Understanding-pointers.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/05/28/Understanding-pointers.html",
 }],
 ---
 
@@ -289,4 +289,5 @@ I hope you found this article useful! If you'd
 like something fun to read next, read about ["three star
 programmers"](http://c2.com/cgi/wiki?ThreeStarProgrammer), or programmers who
 have variables like `void***`.
+
 

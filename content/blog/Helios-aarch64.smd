@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-02-20"),
-.author = "Drew DeVault",
+.date = .date("2023-02-20"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Porting Helios to aarch64 for my FOSDEM talk, part one",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/02/20/2023-02-20-Helios-aarch64.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/02/20/2023-02-20-Helios-aarch64.html",
 }],
 ---
 
@@ -686,4 +686,5 @@ running on stage at FOSDEM. The next post will cover the kernel port (maybe more
 than one post will be required, we'll see), and the final post will address the
 userspace port and the inner workings of the slidedeck demo that was shown on
 stage. Look forward to it, and thanks for reading!
+
 

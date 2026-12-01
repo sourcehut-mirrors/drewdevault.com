@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-12-15"),
-.author = "Drew DeVault",
+.date = .date("2019-12-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, December 2019",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/12/15/Status-update-December-2019.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/12/15/Status-update-December-2019.html",
 }],
 ---
 
@@ -87,4 +87,5 @@ to the great community which has grown around it!
 That's all the updates I have for you today. I'm still touched by the support
 the community has given me to work on these projects. I could never be this
 productive without your help. Thank you.
+
 

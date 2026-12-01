@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-10-18"),
-.author = "Drew DeVault",
+.date = .date("2022-10-18"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "TOTP for 2FA is incredibly easy to implement. So what's your excuse?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/10/18/TOTP-is-easy.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/10/18/TOTP-is-easy.html",
 }],
 ---
 
@@ -112,4 +112,5 @@ to implement &mdash; so implement it already! Please!
 **Update 2022-10-19 @ 07:45 UTC**: A reader pointed out that it's important to
 have rate limiting on your TOTP attempts, or else a brute force attack can be
 effective. Fair point!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2016-11-05"),
-.author = "Drew DeVault",
+.date = .date("2016-11-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "I'm losing faith in America",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2016/11/05/Losing-faith-in-America.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2016/11/05/Losing-faith-in-America.html",
 }],
 ---
 
@@ -81,4 +81,5 @@ American people. We have an incredibly rich land and great cities full of great
 innovators and interesting people. I hate that it's become what it is today. I
 don't expect anywhere else to be perfect, but we should be ashamed of how we
 look next to some other countries out there.
+
 

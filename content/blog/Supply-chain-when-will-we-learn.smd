@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-05-12"),
-.author = "Drew DeVault",
+.date = .date("2022-05-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "When will we learn?",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/05/12/Supply-chain-when-will-we-learn.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/05/12/Supply-chain-when-will-we-learn.html",
 }],
 ---
 
@@ -109,4 +109,5 @@ overlay package managers could stand to learn from as well, such as:
 
 For my part, I'll stick to the system package manager. But if you think that the
 overlay package manager can do it better: prove it.
+
 

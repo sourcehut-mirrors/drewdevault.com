@@ -1,12 +1,12 @@
 ---
-.date = @date("2013-08-19"),
-.author = "Drew DeVault",
+.date = .date("2013-08-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "You don't need jQuery",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2013/08/19/You-dont-need-jQuery.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2013/08/19/You-dont-need-jQuery.html",
 }],
 ---
 
@@ -152,4 +152,5 @@ isn't really necessary in this day and age. That extra request, 91kb, and load t
 but it's still a little less clean than it could be. There's no need to go back and rid all of your projects of
 jQuery, but I'd suggest that for your next one, you try to do without. Keep MDN open in the next tab over and
 I'm sure you'll get through it fine.
+
 

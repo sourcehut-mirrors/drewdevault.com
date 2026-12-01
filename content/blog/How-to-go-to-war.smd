@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-06-12"),
-.author = "Drew DeVault",
+.date = .date("2023-06-12"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How to go to war with your employer",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/06/12/How-to-go-to-war.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/06/12/How-to-go-to-war.html",
 }],
 ---
 
@@ -165,4 +165,5 @@ the tools at your disposal to bring about the outcomes you desire, and know your
 employer will be doing the same. Good luck out there, and don't forget to
 actually write some code or whatever when you're not busy planning a corporate
 coup.
+
 

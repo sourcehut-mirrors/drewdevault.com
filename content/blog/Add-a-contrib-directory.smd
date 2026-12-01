@@ -1,12 +1,12 @@
 ---
 .title = "Add a \"contrib\" directory to your projects",
-.date = @date("2020-06-06"),
-.author = "Drew DeVault",
+.date = .date("2020-06-06"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/06/06/Add-a-contrib-directory.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/06/06/Add-a-contrib-directory.html",
 }],
 ---
 
@@ -76,3 +76,4 @@ Last, we have `inactive-windows-transparency.py`, which is a script for making
 all windows other than your focused one semi-transparent. Some people may want
 this, but again, it's not really something we'd consider appropriate for the
 OOTB experience. Perfect for contrib!
+

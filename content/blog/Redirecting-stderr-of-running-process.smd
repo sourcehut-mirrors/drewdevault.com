@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-05-04"),
-.author = "Drew DeVault",
+.date = .date("2018-05-04"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Redirecting stderr of a running process",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/05/04/Redirecitng-stderr-of-running-process.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/05/04/Redirecitng-stderr-of-running-process.html",
 }],
 ---
 
@@ -56,4 +56,5 @@ There are lots of other cool (and hacky) things you can do with gdb. I once
 disconnected someone from an internet radio by attaching gdb to nginx and
 closing their file descriptor, for example. Thanks to Roman for giving me the
 chance to write an interesting blog post on the subject!
+
 

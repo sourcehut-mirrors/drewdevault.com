@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-01-27"),
-.author = "Drew DeVault",
+.date = .date("2020-01-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "KnightOS was an interesting operating system",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/01/27/KnightOS-was-interesting.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/01/27/KnightOS-was-interesting.html",
 }],
 ---
 
@@ -78,4 +78,5 @@ lucky. Can the device you're reading this on claim the same?[^2]
 [^2]: The device I'm writing this blog post with is 3500&times; faster than my calculator, has 262,144&times; more RAM, and 2.1×10<sup>6</sup> times more storage space.
 
 <video controls src="https://yukari.sr.ht/knightos.webm"></video>
+
 

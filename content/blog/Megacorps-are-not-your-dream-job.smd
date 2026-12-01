@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-01-01"),
-.author = "Drew DeVault",
+.date = .date("2021-01-01"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "A megacorp is not your dream job",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/01/01/Megacorps-are-not-your-dream-job.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/01/01/Megacorps-are-not-your-dream-job.html",
 }],
 ---
 
@@ -78,4 +78,5 @@ Megacorps are, in fact, in the minority. There are tens of thousands of other
 tech companies that could use your help. Tech workers are in high demand &mdash;
 you have choices! You will probably be much happier at a small to mid-size
 company. The "dream job" megacorps have sold you on is just good marketing.
+
 

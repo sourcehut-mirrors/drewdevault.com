@@ -1,11 +1,11 @@
 ---
 .title = "Rafał Kucharski",
-.date = @date("2026-09-01"),
-.author = "Drew DeVault",
+.date = .date("2026-09-01"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "vaxry",
-	"profile": "vaxry.jpg",
+    "id": "vaxry",
+    "profile": "vaxry.jpg",
 }
 ---
 
@@ -34,3 +34,4 @@ Funded by Framework,[[source]][4] speaker at
 [3]: $link.url('https://blog.vaxry.net/articles/2023-inclusiveActivists').attrs('source')
 [4]: $link.url('https://frame.work/nl/en/blog/framework-sponsorships').attrs('source')
 [5]: $link.url('https://web.archive.org/web/20260810191341/https://www.omacon.org/').attrs('source')
+

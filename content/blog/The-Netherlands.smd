@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-06-07"),
-.author = "Drew DeVault",
+.date = .date("2021-06-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "I will be moving to the Netherlands",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/06/07/The-Netherlands.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/06/07/The-Netherlands.html",
 }],
 ---
 
@@ -87,4 +87,5 @@ regarding these plans will eventually appear on the [ops wiki][ops]. Users can
 expect little to no disruption from the change.
 
 [ops]: https://man.sr.ht/ops
+
 

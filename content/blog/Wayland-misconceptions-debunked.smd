@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-02-10"),
-.author = "Drew DeVault",
+.date = .date("2019-02-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Wayland misconceptions debunked",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/02/10/Wayland-misconceptions-debunked.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/02/10/Wayland-misconceptions-debunked.html",
 }],
 ---
 
@@ -240,4 +240,5 @@ clearly moving our way.
 Another thing I want to note is that Xorg still works. If you find your needs
 aren't met by Wayland, just keep using X! We won't be offended. I'm not trying
 to force you to use it. Why you heff to be mad?
+
 

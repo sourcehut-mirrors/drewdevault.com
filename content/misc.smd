@@ -1,7 +1,7 @@
 ---
 .title = "Miscellaneous links",
-.date = @date("2026-04-02"),
-.author = "Drew DeVault",
+.date = .date("2026-04-02"),
+.authors = ["Drew DeVault"],
 .layout = "misc.shtml",
 --- 
 
@@ -13,3 +13,4 @@
 - [New sysadmin lecture](new-sysadmin-lecture)
 - [Dynamic linking bad](dynlib)
 - [Deep time](time)
+

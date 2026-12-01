@@ -1,13 +1,9 @@
 ---
 .title = "Alex Gleason",
-.date = @date("2026-08-31"),
-.author = "Drew DeVault",
+.date = .date("2026-08-31"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
-.custom = {
-	"id": "gleason",
-	"profile": "gleason.png",
-	"profile-alt": "Alex Gleason performing an interesting gesture"
-}
+.custom = { "id": "gleason", "profile": "gleason.png", "profile-alt": "Alex Gleason performing an interesting gesture" }
 ---
 
 **Known for**: nostr stuff
@@ -27,3 +23,4 @@ website.
 [1]: $link.url('https://web.archive.org/web/20230330163111/https://blog.alexgleason.me/gab-block/').attrs('source')
 [2]: $link.url('https://web.archive.org/web/20230331173749/https://blog.alexgleason.me/trans/').attrs('source')
 [3]: $link.url('https://techcrunch.com/2025/07/16/jack-dorsey-pumps-10m-into-a-nonprofit-focused-on-open-source-social-media/').attrs('source')
+

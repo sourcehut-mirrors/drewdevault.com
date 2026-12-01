@@ -1,12 +1,12 @@
 ---
-.date = @date("2023-06-19"),
-.author = "Drew DeVault",
+.date = .date("2023-06-19"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Reforming the free software message",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2023/06/19/Reforming-the-free-software-message.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2023/06/19/Reforming-the-free-software-message.html",
 }],
 ---
 
@@ -55,4 +55,5 @@ improvements or articles for the mailing list. Get involved! This resource is
 not going to solve all of the FSF's problems, but it is an easy way to start
 putting the effort in to move the free software movement forward. I hope you
 like it!
+
 

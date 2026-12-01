@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-04-15"),
-.author = "Drew DeVault",
+.date = .date("2019-04-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Announcing first-class Mercurial support on Sourcehut",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/04/15/Announcing-first-class-hg-support-on-sourcehut.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/04/15/Announcing-first-class-hg-support-on-sourcehut.html",
 }],
 ---
 
@@ -46,4 +46,5 @@ conference](https://www.mercurial-scm.org/pipermail/mercurial/2019-April/051196.
 Hg support on SourceHut was largely written by members of the Mercurial
 community. If there are other version control communities interested in
 SourceHut support, please [reach out](mailto:~sircmpwn/sr.ht-dev@lists.sr.ht)!
+
 

@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-07-27"),
-.author = "Drew DeVault",
+.date = .date("2020-07-27"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "The falsehoods of anti-AGPL propaganda",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/07/27/Anti-AGPL-propaganda.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/07/27/Anti-AGPL-propaganda.html",
 }],
 ---
 
@@ -95,4 +95,5 @@ Don't be afraid to use the AGPL, and don't be afraid to use software which uses
 the AGPL. The obligations are not especially onerous or difficult, despite what
 Google would have you believe. The license isn't that long &mdash; read it and
 see for yourself.
+
 

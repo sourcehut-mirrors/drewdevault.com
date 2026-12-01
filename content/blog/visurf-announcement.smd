@@ -1,12 +1,12 @@
 ---
-.date = @date("2021-09-11"),
-.author = "Drew DeVault",
+.date = .date("2021-09-11"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "visurf, a web browser based on NetSurf",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/09/11/visurf-announcement.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/09/11/visurf-announcement.html",
 }],
 ---
 
@@ -88,4 +88,5 @@ beautiful and useful on all manner of web browsers.
 
 [3]: https://sourcehut.org
 [^1]: Same interface, better code.
+
 

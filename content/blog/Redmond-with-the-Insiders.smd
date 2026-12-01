@@ -1,7 +1,7 @@
 ---
 .title = "Redmond with the Microsoft Student Insiders",
-.date = @date("2011-03-07"),
-.author = "Drew DeVault",
+.date = .date("2011-03-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -19,3 +19,4 @@ while I was there, and was able to sit down and chat with a developer on
 Windows Phone 7, and testers for Sharepoint and Windows Server.  I was quite
 impressed with some of the latest upcoming technology at Microsoft, and looking
 forward to spending more time with the rest of the Student Insiders. 
+

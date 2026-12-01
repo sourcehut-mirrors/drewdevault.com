@@ -1,7 +1,7 @@
 ---
 .title = "Post-Session: Windows Phone 7 @ RMTT",
-.date = @date("2011-03-05"),
-.author = "Drew DeVault",
+.date = .date("2011-03-05"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 ---
 
@@ -39,3 +39,4 @@ Here's some pretty sweet stuff you can check out:
 Come back in a couple days and I'll have a video of the presentation posted for
 anyone who couldn't make it.  Post any questions you may have below, and please
 rate the session here: http://tinyurl.com/5slnaja 
+

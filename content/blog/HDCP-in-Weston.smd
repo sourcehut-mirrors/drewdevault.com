@@ -1,12 +1,12 @@
 ---
-.date = @date("2019-10-07"),
-.author = "Drew DeVault",
+.date = .date("2019-10-07"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Why Collabora really added Digital Restrictions Management to Weston",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2019/10/07/HDCP-in-Weston.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2019/10/07/HDCP-in-Weston.html",
 }],
 ---
 
@@ -127,4 +127,5 @@ know is right and stand by those principles in the future.
 P.S. To make sure I'm not writing downers all the time, rest assured that the
 next article will bring good news - RaptorCS has been working hard to correct
 the issues I raised in my last article.
+
 

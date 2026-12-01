@@ -1,7 +1,7 @@
 ---
 .title = "AI in Linux",
-.author = "Drew DeVault",
-.date = @date("2026-07-23"),
+.authors = ["Drew DeVault"],
+.date = .date("2026-07-23"),
 .layout = "post.shtml",
 ---
 
@@ -129,3 +129,4 @@ calculus, refusing to allow anyone else to do so, and driving away the talented
 Linux contributors who care about these problems? Linus Torvalds, the Linux
 community, and all of our communities should have the courage and insight to
 address these dimensions of the AI question honestly and in good faith.
+

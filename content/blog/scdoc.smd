@@ -1,12 +1,12 @@
 ---
-.date = @date("2018-05-13"),
-.author = "Drew DeVault",
+.date = .date("2018-05-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Introducing scdoc, a man page generator",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2018/05/13/scdoc.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2018/05/13/scdoc.html",
 }],
 ---
 
@@ -54,4 +54,5 @@ itself and would be a no-brainer for projects to use to make their manual more
 maintainable. Please give it a try!
 
 [^1]: mdocml is small and has minimal dependencies, but it has *runtime* dependencies - you need it installed to read the man pages it generates. This is Bad.
+
 

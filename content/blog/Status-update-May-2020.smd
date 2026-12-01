@@ -1,12 +1,12 @@
 ---
-.date = @date("2020-05-15"),
-.author = "Drew DeVault",
+.date = .date("2020-05-15"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Status update, May 2020",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2020/05/15/Status-update-May-2020.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2020/05/15/Status-update-May-2020.html",
 }],
 ---
 
@@ -78,3 +78,4 @@ Hello world!
 </pre>
 </details>
 ```
+

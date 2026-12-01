@@ -1,12 +1,12 @@
 ---
-.date = @date("2017-09-13"),
-.author = "Drew DeVault",
+.date = .date("2017-09-13"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Analyzing HN moderation & censorship",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2017/09/13/Analyzing-HN.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2017/09/13/Analyzing-HN.html",
 }],
 ---
 
@@ -302,4 +302,5 @@ admirable. I suggest a few changes:
 Hacker News is a great place for just that - hacker news. It has been for a long
 time and I hope it continues to be. Let's work together on running it
 transparently to the benefit of all.
+
 

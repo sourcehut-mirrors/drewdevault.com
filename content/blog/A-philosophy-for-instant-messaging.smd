@@ -1,12 +1,12 @@
 ---
 .title = "My philosophy for productive instant messaging",
-.date = @date("2021-11-24"),
-.author = "Drew DeVault",
+.date = .date("2021-11-24"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2021/11/24/A-philosophy-for-instant-messaging.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2021/11/24/A-philosophy-for-instant-messaging.html",
 }],
 ---
 
@@ -139,3 +139,4 @@ my workflow. I never have to catch up on a bunch of old messages. I can
 communicate efficiently and effectively with my team, increasing our
 productivity considerably, without worrying about an added source of stress. I
 hope that helps!
+

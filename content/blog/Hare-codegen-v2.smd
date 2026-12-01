@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-11-26"),
-.author = "Drew DeVault",
+.date = .date("2022-11-26"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "Codegen in Hare v2",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/11/26/Hare-codegen-v2.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/11/26/Hare-codegen-v2.html",
 }],
 ---
 
@@ -296,4 +296,5 @@ them on my public inbox, or shoot them over to my new [fediverse account][6].
 Until next time!
 
 [6]: https://fosstodon.org/@drewdevault
+
 

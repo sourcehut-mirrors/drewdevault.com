@@ -1,11 +1,11 @@
 ---
 .title = "Michael B. Paulson",
-.date = @date("2026-08-31"),
-.author = "Drew DeVault",
+.date = .date("2026-08-31"),
+.authors = ["Drew DeVault"],
 .layout = "weirdo.shtml",
 .custom = {
-	"id": "primeagen",
-	"profile": "primeagen.webp",
+    "id": "primeagen",
+    "profile": "primeagen.webp",
 }
 ---
 
@@ -28,3 +28,4 @@ Omarchy.[[source]][2]
 [0]: $link.url('https://web.archive.org/web/20260810191341/https://www.omacon.org/').attrs('source')
 [1]: $link.url('https://ladybird.org/#sponsors').attrs('source')
 [2]: $link.url('https://omarchy.org/news/2026/09/theprimeagen-joins-omarchy-core/').attrs('source')
+

@@ -1,12 +1,12 @@
 ---
-.date = @date("2022-08-10"),
-.author = "Drew DeVault",
+.date = .date("2022-08-10"),
+.authors = ["Drew DeVault"],
 .layout = "post.shtml",
 .title = "How I wish I could organize my thoughts",
 .alternatives = [{
-  .name = "autoredirect",
-  .layout = "redirect.shtml",
-  .output = "/2022/08/10/Organizing-my-thoughts.html",
+    "name": "autoredirect",
+    "layout": "redirect.shtml",
+    "output": "/2022/08/10/Organizing-my-thoughts.html",
 }],
 ---
 
@@ -84,4 +84,5 @@ it.
 
 Well, that's enough dreaming for now. I hope this inspired you, and in the
 meantime it's back to pen and paper for me.
+
 
