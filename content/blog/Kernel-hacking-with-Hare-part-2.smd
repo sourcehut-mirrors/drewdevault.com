@@ -64,7 +64,7 @@ fn notification_wait(note: u64) void = {
 So how does it work? Let's split this up into two domains: kernelspace and
 userspace.
 
-### Threads in the kernel
+# Threads in the kernel
 
 The basic primitive for threads and processes in Helios is a "task", which is
 simply an object which receives some CPU time. A task has a capability space (so
@@ -106,14 +106,15 @@ Here's a footnote to explain some off-topic curiosities about this code: [^2]
   object for a task is the taskstate struct, and there can be many task
   capabilities which refer to this. Any task which possesses a task capability in
   its capability space can invoke operations against this task, such as reading
-  or writing its registers.<br /><br />
+  or writing its registers.
+
   The link field is used to create a linked list of capabilities across the
   system. It has a doubly linked list for the next and previous capability, and
   a link to its parent capability, such as the memory capability from which the
   task state was allocated. The list is organized such that copies of the same
   capability are always adjacent to one another, and children always follow
   their parents.
-  <br /><br />
+  
   The answer to the XXX comment in task\_status is yes, by the way. Something to
   fix later.
 
@@ -482,7 +483,7 @@ export fn wait(note: *caps::capability) uint = {
 
 Finally, that's the last piece.
 
-### Threads in userspace
+# Threads in userspace
 
 Phew! That was a lot of kernel pieces to unpack. And now for userspace... in the
 next post! This one is getting pretty long. Here's what you have to look forward

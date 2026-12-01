@@ -8,7 +8,7 @@
 **Note**: this is a work in progress. I last updated this page on 2019-11-12. If
 that was a while ago, feel free to ping me and ask me to write some more.
 
-## Table of Contents
+# Table of Contents
 
 1. [Introduction](#introduction)
 1. [Bootstrapping](#bootstrapping)
@@ -24,7 +24,7 @@ that was a while ago, feel free to ping me and ask me to write some more.
 1. [List of resources](#list-of-resources)
 
 []($section.id("introduction"))
-## Introduction
+# Introduction
 
 I've been studying Japanese for a few years now, and while I still have a lot to
 learn I feel comfortable having conversations in Japanese, without feeling like
@@ -81,7 +81,7 @@ untranslated light novels" - these are much better goals. Adjust your learning
 strategy towards your particular goals.
 
 []($section.id("bootstrapping"))
-## Bootstrapping
+# Bootstrapping
 
 There is a certain level of minimum competence you need to have in order to
 utilize language learning tools effectively. You need to do these things first:
@@ -115,7 +115,7 @@ Memorization is going to take up most of your time spent studying Japanese.
 Thankfully, there's a great tool for helping you do this: Anki!
 
 []($section.id("anki-deck-generators"))
-## Anki deck generators
+# Anki deck generators
 
 [Anki](https://apps.ankiweb.net/) is an open source memorization tool which uses
 spaced repetition to help you review things you aren't comfortable with, and
@@ -140,7 +140,7 @@ here](https://git.sr.ht/~sircmpwn/ddevlang) and use it to generate custom Anki
 decks catered to the specific thing you want to study, or you can download one
 of the ones I've generated for you.
 
-### Pre-fab decks
+## Pre-fab decks
 
 **Note**: these are experimental. YMMV.
 
@@ -193,7 +193,7 @@ to the JLPT categories you asked for. Don't blame me if you fail JLPT because
 you used these. Caveat emptor.
 
 []($section.id("kanji-study"))
-## Kanji study
+# Kanji study
 
 Kanji is a bitch. If it makes you feel better, though, it's difficult for native
 Japanese speakers, too. In short, you have to learn thousands of discrete
@@ -222,7 +222,7 @@ want to learn to write by hand. There are two useful Anki decks for Kanji study:
 - [Writing practice deck](https://ankiweb.net/shared/info/1741808368)
 
 []($section.id("vocabulary-study"))
-## Vocabulary study
+# Vocabulary study
 
 If you can read, write, and pronounce hiragana and katakana, and have learned to
 recognize at least enough kanji to understand the basics of radicals and
@@ -244,7 +244,7 @@ memorization, which is the most difficult kind of study, so it's especially
 important to reinforce it with your other skills.
 
 []($section.id("grammar-study"))
-## Grammar study
+# Grammar study
 
 [Tae Kim's grammar guide](http://www.guidetojapanese.org/learn/) is the single
 best resource for studying Japanese grammar.
@@ -257,32 +257,32 @@ scroll back and forth between them and the cheat sheets in every article.
 TODO: Expand on this section
 
 []($section.id("reading-practice"))
-## Reading practice
+# Reading practice
 
 TODO
 
 []($section.id("writing-practice"))
-## Writing practice
+# Writing practice
 
 TODO
 
 []($section.id("listening-practice"))
-## Listening practice
+# Listening practice
 
 TODO
 
 []($section.id("speaking-practice"))
-## Speaking practice
+# Speaking practice
 
 TODO
 
 []($section.id("conversation-skills"))
-## Conversation skills
+# Conversation skills
 
 TODO
 
 []($section.id("list-of-resources"))
-## List of resources
+# List of resources
 
 - [Jisho.org](https://jisho.org): best Japanese/English dictionary
 - [Anki](https://apps.ankiweb.net/): open source memorization app

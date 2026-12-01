@@ -71,10 +71,10 @@ FDO officer's polite and well-reasoned warning as threats and intimidation. He
 minimizes examples of his own hate speech by shrugging them off as a joke. He
 belittles the FDO officer and builds a straw man wherein her email is an
 official statement on behalf of RedHat, and cites a conspiracy theory about
-<abbr title="diversity, equity, and inclusion">DEI</abbr> programs at RedHat as
-justification for calling the FDO officer a hypocrite. He is insulted on my
-behalf that my name was cited in the FDO officer's email in lowercase, "drew",
-and feels the need to address this.
+[DEI]($text.attr('abbr').title('diversity, equity, and inclusion')) programs at
+RedHat as justification for calling the FDO officer a hypocrite. He is insulted
+on my behalf that my name was cited in the FDO officer's email in lowercase,
+"drew", and feels the need to address this.
 
 The FDO officer responds to Vaxry's unhinged rant with a sarcastic quip
 clarifying that it was indeed within the FDO conduct team's remit to ban Vaxry

@@ -11,9 +11,8 @@
 ---
 
 Today I'm happy to announce that code annotations are now available for
-[SourceHut](https://sourcehut.org)! <img style="display: inline; height: 1.2rem"
-src="/img/party.png" /> These allow you to decorate your code with arbitrary
-links and markdown. The end result looks something like this:
+[SourceHut](https://sourcehut.org)! These allow you to decorate your code with
+arbitrary links and markdown. The end result looks something like this:
 
 **NOTICE**: Annotations were ultimately removed from sourcehut.
 
@@ -68,7 +67,7 @@ available for C and Go, and I intend to write another for Python. For the rest,
 I'll be relying on the community to put together annotators for their favorite
 programming languages, and to help me expand on the ones I've built.
 
-## Design
+# Design
 
 A lot of design thought went into this feature, but I knew one thing from the
 outset: I wanted to make a generic system that users could use to annotate their
@@ -111,7 +110,7 @@ least the languages I use the most:
 
 With these initial languages decided, let's turn to the implementations.
 
-## Annotating C code
+# Annotating C code
 
 I began with the C annotator, because I knew it would be the most difficult.
 There does not exist any widely available standalone C parsing library to
@@ -161,7 +160,7 @@ the Linux man pages for Linux calls. It would also be pretty cool to support
 linking between related projects, so that wlroots calls in sway can be linked to
 their declarations in the wlroots repo.
 
-## Annotating Go code
+# Annotating Go code
 
 The Go annotator was far easier. I started over my morning cup of coffee today
 and I was finished with the basics by lunch. Go has a bunch of support in the
@@ -192,7 +191,7 @@ C, lex, and yacc source code. The Go annotator is more featureful, too, it can:
 I expect a lot more to be possible in the future. It might get noisy if you turn
 everything on, so each annotation type is gated behind a command line flag.
 
-## Displaying annotations
+# Displaying annotations
 
 Displaying these annotations required a bit more effort than I would have liked,
 but the end result is fairly clean and reusable. Since SourceHut uses Pygments
@@ -207,7 +206,7 @@ stowed in Redis.
 
 [git.sr.ht formatter]: https://git.sr.ht/~sircmpwn/git.sr.ht/tree/master/gitsrht/annotations.py
 
-## The future?
+# The future?
 
 I intend to write a Python annotator soon, and I'll be relying on the community
 to build more. If you're looking for a fun weekend hack and a chance to learn

@@ -87,7 +87,7 @@ take this opportunity to forward this information along to the command that gets
 executed, by appending them to the command option or by using the environment
 options.
 
-## How this works on builds.sr.ht
+# How this works on builds.sr.ht
 
 We use a somewhat complex system for incoming SSH connections, which I won't go
 into here - it's only necessary to support multiple SSH applications on the same

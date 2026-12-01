@@ -10,12 +10,11 @@
 }],
 ---
 
-GitHub took a note out of the Microsoft "<abbr title="Embrace, Extend,
-Extinguish">EEE</abbr>" playbook when designing their git services. They
-**embraced** git, and then rather than building an interface on top of email
-&mdash; the collaboration mechanism that git was designed to use, and which is
-still used for Linux kernel development[^1] &mdash; they built their "pull
-requests" mechanism.
+GitHub took a note out of the Microsoft "Embrace, Extend, Extinguish" playbook
+when designing their git services. They **embraced** git, and then rather than
+building an interface on top of email &mdash; the collaboration mechanism that
+git was designed to use, and which is still used for Linux kernel
+development[^1] &mdash; they built their "pull requests" mechanism.
 
 [^1]: And hundreds of other projects, including git itself.
 

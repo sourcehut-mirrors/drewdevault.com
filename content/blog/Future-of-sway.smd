@@ -19,8 +19,8 @@ until we complete the migration to our new plumbing library,
 coming, and I would love to introduce you to wlroots and tell you what to expect
 from sway 1.0.
 
-<small class="text-muted"><a href="https://github.com/swaywm/sway">Sway</a> is
-a tiling Wayland compositor, if you didn't know.</small>
+*[Sway](https://github.com/swaywm/sway) is a tiling Wayland compositor, if you
+didn't know.*
 
 Before you can understand what wlroots is, you have to understand its
 predecessor: [wlc](https://github.com/Cloudef/wlc). The role of wlc is to manage

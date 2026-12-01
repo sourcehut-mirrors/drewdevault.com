@@ -151,10 +151,9 @@ to the caller.
 
 Our specification provides some information to guide the lexer design:
 
-> A token is the smallest unit of meaning in the <span style="background:
-> black">****</span> grammar. The lexical analysis phase processes a UTF-8
-> source file to produce a stream of tokens by matching the terminals with the
-> input text.
+> A token is the smallest unit of meaning in the Hare grammar. The lexical
+> analysis phase processes a UTF-8 source file to produce a stream of tokens by
+> matching the terminals with the input text.
 >
 > Tokens may be separated by *white-space* characters, which are defined as the
 > Unicode code-points `U+0009` (horizontal tabulation), `U+000A` (line feed), and

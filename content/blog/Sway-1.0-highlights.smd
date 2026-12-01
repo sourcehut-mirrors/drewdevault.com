@@ -33,7 +33,7 @@ been asking after for years. The [official release
 notes](https://github.com/swaywm/sway/releases/tag/1.0-beta.1) are a bit thick,
 so let me give you a guided tour.
 
-## New output features
+# New output features
 
 Outputs, or displays, grew a lot of cool features in sway 1.0. As a reminder,
 you can get the names of your outputs for use in your config file by using
@@ -65,7 +65,7 @@ of wlc is behind us: you can now drag windows between outputs with the mouse.
 
 See `man 5 sway-output` for more details on configuring these features.
 
-## New input features
+# New input features
 
 Input devices have also matured a lot. You can get a list of their identifiers
 with `swaymsg -t get_inputs`. One oft requested feature was a better way of
@@ -93,7 +93,7 @@ qwerty keyboard for when your coworker comes over for a pair programming
 session. You can even give your coworker the ability to focus and type into
 *separate* windows from what you're working on.
 
-## Third-party panels, lockscreens, and more
+# Third-party panels, lockscreens, and more
 
 Our new layer-shell protcol is starting to take hold in the community, and
 enables the use of even more third-party software on sway. One of our main
@@ -117,7 +117,7 @@ exists for these, too:
 - [grim](https://github.com/emersion/grim), for taking screenshots
 - [wlstream](https://github.com/atomnuker/wlstream), for recording video
 
-## DPMS, auto-locking, and idle management
+# DPMS, auto-locking, and idle management
 
 Our new `swayidle` tool adds support for all of these features, and even works
 on other Wayland compositors. To configure it, start by running the daemon in
@@ -138,7 +138,7 @@ system goes to sleep. None of this will happen if you're watching a video on a
 supported media player (mpv, for example). For more details check out `man
 swayidle`.
 
-## Miscellaneous bits
+# Miscellaneous bits
 
 There are a few other cool features I think are worth briefly mentioning:
 

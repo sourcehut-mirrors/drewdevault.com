@@ -23,7 +23,7 @@ the technophile in me finds the latest and greatest technology appealing, the
 thought of doing my own repairs and upkeep on a battle-tested phone is equally
 interesting. Here are the four things I've found most important in phone upkeep.
 
-### Install LineageOS or Replicant
+# Install LineageOS or Replicant
 
 Before I installed CyanogenMod when I bought this phone, I did some prying into
 the stock ROM to see just how bad it was. It was even worse than I expected!
@@ -37,14 +37,14 @@ everything I ask it to do. The first thing you should do with every new phone is
 install a third-party ROM - ideally, without Google apps. Stock ROMs suck, get
 rid of it.
 
-### Insist on a user-replacable battery
+# Insist on a user-replacable battery
 
 Non-user-replacable batteries are an obvious form of planned obsolescence.
 Batteries don't last forever and you should *never* buy a phone that you
 cannot replace the battery of. A new battery for my S5 costs 10 bucks. 4 years
 in, I've replaced mine once and I can hold a charge fine for a couple of days.
 
-### Get a case
+# Get a case
 
 This one is pretty obvious, but I didn't follow this advice at first. I've never
 broken a screen, so I didn't bother with a case. When I decided I was going to
@@ -52,7 +52,7 @@ keep this phone for a long time, I went ahead and bought one. It doubles the
 thickness of my phone but at least I can be sure I'm not going to bust it up
 when I drop it. It still fits in my pocket comfortably so it's no big deal.
 
-### Attempt repairs before you buy a new phone
+# Attempt repairs before you buy a new phone
 
 The past couple of months, my phone's micro-USB3 port started to act up a bit. I
 would have to wiggle the cable a bit to get it to take, and it could stop

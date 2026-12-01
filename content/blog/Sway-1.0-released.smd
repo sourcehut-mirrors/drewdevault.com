@@ -18,7 +18,7 @@ had to rewrite the entire Linux desktop nearly from scratch. Nearly 300 people
 worked together, together writing over 9,000 commits and almost 100,000 lines of
 code, to bring you this release.
 
-<small class="text-muted">Sway is an i3-compatible Wayland desktop for Linux and FreeBSD</small>
+*Sway is an i3-compatible Wayland desktop for Linux and FreeBSD*
 
 1.0 is the first stable release of sway and represents a consistent, flexible,
 and powerful desktop environment for Linux and FreeBSD. We hope you'll enjoy it!

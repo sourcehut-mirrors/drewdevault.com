@@ -18,12 +18,11 @@ another approach, and the improvements we've made for this use-case.
 [0]: https://drewdevault.com/2022/05/14/generating-ioctls.html
 
 In this case, I wanted to generate code to implement IPC (inter-process
-communication) interfaces for my operating system. I have designed a <abbr
-title="domain-specific language">DSL</abbr> for describing these interfaces
-&mdash; you can [read the grammar here][1]. This calls for a parser, which is
-another interesting topic for Hare, but I'll set that aside for now and focus on
-the code gen. Assume that, given a file like the following, we can parse it and
-produce an AST:
+communication) interfaces for my operating system. I have designed a DSL for
+describing these interfaces &mdash; you can [read the grammar here][1]. This
+calls for a parser, which is another interesting topic for Hare, but I'll set
+that aside for now and focus on the code gen. Assume that, given a file like the
+following, we can parse it and produce an AST:
 
 [1]: https://git.sr.ht/~sircmpwn/ipcgen/tree/master/item/doc/grammar.txt
 
@@ -218,13 +217,12 @@ being as generally useful as a full-blown templating engine ala jinja2. To work
 around this, we have to write Hare code which does things like slurping up the
 method parameters into a [strio::dynamic] buffer where we might instead reach
 for something like
-<code>{%&nbsp;for&nbsp;param&nbsp;in&nbsp;method.params&nbsp;%}</code> in
+`{% for param in method.params %}` in
 jinja2. Once we have prepared all of our data in a format suitable for a linear
-string substitution, we can pass it to
-<abbr title="This file aliases strings::template as tmpl to simplify things a bit.">tmpl</abbr>::execute.
-The actual template is stored in a global which is compiled during @init, which
-runs at program startup. Anything which requires a loop to compile, such as the
-parameter list, is fetched out of the strio buffer and passed to the template.
+string substitution, we can pass it to tmpl::execute. The actual template is
+stored in a global which is compiled during @init, which runs at program
+startup. Anything which requires a loop to compile, such as the parameter list,
+is fetched out of the strio buffer and passed to the template.
 
 [strio::dynamic]: https://docs.harelang.org/strio#dynamic
 

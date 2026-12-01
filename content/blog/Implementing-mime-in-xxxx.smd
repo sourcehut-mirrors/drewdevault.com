@@ -55,7 +55,7 @@ and vice versa.
 [section 5.1]: https://datatracker.ietf.org/doc/html/rfc2045#section-5.1
 [^1]: Any time we implement a "reasonable subset" of a specification rather than the whole specification, I add the module to the list of modules likely to be moved out of the standard library and into a standalone module at some point prior to release. Another module on this list is our XML parser.
 
-## Parsing Media Types
+# Parsing Media Types
 
 So, here's what we're going to implement today: we want to parse the following
 string:
@@ -257,7 +257,7 @@ if they care. The completed test for this is:
 };
 ```
 
-## The Media Type database
+# The Media Type database
 
 The second part of this module is the Media Type database. This comes in two
 parts:

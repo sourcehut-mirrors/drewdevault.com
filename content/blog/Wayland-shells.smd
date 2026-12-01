@@ -38,7 +38,7 @@ which generally takes a surface resource, assigns it a role (e.g.  application
 window), and returns a handle with shell-specific interfaces for manipulating
 it.
 
-## Shells in wlroots
+# Shells in wlroots
 
 I want to first discuss features common to shells as implemented by wlroots.
 Each shell has a shell-specific interface that sits on top of the surface. Each
@@ -62,7 +62,7 @@ shell-specific wlroots shell surface interface will communicate this to you with
 the surface's `events.map` signal. The reverse is sometimes communicated with
 `events.unmap`, when the shell surface should be hidden.
 
-## xdg-shell
+# xdg-shell
 
 xdg-shell is currently the only shell whose protocol is considered stable, and
 it is the shell which describes application windows. You can read the xdg-shell
@@ -148,7 +148,7 @@ stable version is hit and miss. The last unstable protocol, xdg-shell v6, is
 also supported by wlroots. It mostly behaves in the same way. Eventually it
 will be removed from wlroots.
 
-## layer-shell
+# layer-shell
 
 Under the umbrella of wlroots, 8 Wayland compositors have been collaborating on
 the design of a new shell for desktop shell components. The result is [layer
@@ -204,7 +204,7 @@ to the layer surface (this is explicitly allowed for through the xdg_popup spec,
 and you may see future shells doing something similar). Most of your code for
 xdg_popups can be reused with layer surfaces.
 
-## Xwayland
+# Xwayland
 
 Some Wayland developers turn up their nose when I refer to Xwayland as a shell,
 and perhaps with good reason. However, wlroots treats Xwayland like a shell, so
@@ -229,7 +229,7 @@ This should be enough to get you started, and if you have questions ask on IRC
 for the time being. I could go into more detail, but I think Xwayland deserves
 its own article, and probably not written by me.
 
-## Other shells
+# Other shells
 
 There are three other shells of note. Two are not very interesting:
 

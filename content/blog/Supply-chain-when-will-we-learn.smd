@@ -15,7 +15,7 @@ this week! They join a growing club of broken-by-design package managers which
 publish packages uploaded by vendors directly, with no review step, and ship
 those packages directly to users with no further scrutiny.
 
-## Timeline of major incidents on npm/Crates/PyPI/etc
+# Timeline of major incidents on npm/Crates/PyPI/etc
 
 - 2022-05-10: Cargo: [rustdecimal] ships with malicious code
 - 2022-05-09: npm: [foreach] is taken over via an expired email domain
@@ -67,7 +67,7 @@ There are hundreds of additional examples. I had to leave many of them out.
 [Here's a good source](https://github.com/advisories?query=type%3Areviewed+malicious+package+severity%3Acritical)
 if you want to find more.
 
-## Timeline of similar incidents in official Linux distribution repositories
+# Timeline of similar incidents in official Linux distribution repositories
 
 ```=html
 <div class="text-center" style="color: #777; margin: 3rem 0">
@@ -75,7 +75,7 @@ if you want to find more.
 </div>
 ```
 
-## Why is this happening?
+# Why is this happening?
 
 The correct way to ship packages is with your distribution's package manager.
 These have a separate review step, completely side-stepping typo-squatting,
@@ -89,7 +89,7 @@ CVE notifications for your entire system.
 For more details, see my previous post, [Developers: Let distros do their
 job](Let-distros-do-their-job).
 
-## Can these package managers do it better?
+# Can these package managers do it better?
 
 I generally feel that overlay package managers (a term I just made up for npm et
 al) are redundant. However, you may feel otherwise, and wonder what they could

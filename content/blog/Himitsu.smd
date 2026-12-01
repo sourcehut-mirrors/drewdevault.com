@@ -23,12 +23,14 @@ distributions] hopefully on the way soon.
 So, what is Himitsu and what makes it special? The following video introduces
 the essential concepts and gives you an idea of what's possible:
 
+```=html
 <video src="https://himitsustore.org/intro.mp4" controls></video>
+```
 
 If you prefer reading to watching, this blog post includes everything that's in
 the video.
 
-## What is Himitsu?
+# What is Himitsu?
 
 Himitsu draws inspiration from Plan 9's [factotum], but polished up and
 redesigned for Unix. At its core, Himitsu is a key/value store and a simple
@@ -76,7 +78,7 @@ $ hiq -dFpassword host=example.org
 hunter2
 ```
 
-## A simple, extensible protocol
+# A simple, extensible protocol
 
 The protocol is a simple line-oriented text protocol, which is documented in the
 [himitsu-ipc(5)] manual page. We can also use it via netcat:
@@ -101,7 +103,7 @@ consent.
 
 [himitsu-prompter(5)]: https://himitsustore.org/docs/himitsu-prompter.5.html
 
-## Additional frontends
+# Additional frontends
 
 Based on these protocols, a number of additional integrations are possible.
 Martijn Braam has written a nice GTK+ frontend called [keyring]:
@@ -133,7 +135,7 @@ I hope to see an ecosystem of tools built around Himitsu to grow. New frontends
 like keyring would be great, and new integrations like GPG agents would also be
 nice to see.
 
-## Zero configuration
+# Zero configuration
 
 Himitsu-aware software can discover your credentials and connection details
 without any additional configuration. For example, a mail client might look for
@@ -151,7 +153,7 @@ directly &mdash; a use-case we want to support with improvements to the prompter
 UI (to distinguish between a case where an application will *view* versus *use*
 your credentials).
 
-## The cryptography
+# The cryptography
 
 Your key store is located at $XDG\_DATA\_HOME/himitsu/. The key is derived by
 mixing your password with argon2, and the resulting key is used for AEAD with
@@ -167,7 +169,7 @@ means is convenient to you.
 Himitsu is written in Hare and uses cryptography primitives available from its
 standard library. Note that these have not been audited.
 
-## Future plans
+# Future plans
 
 I'd like to expand on Himitsu in the future. One idea is to store your full disk
 encryption password in Himitsu and stick a subset of your key store into the

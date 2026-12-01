@@ -35,7 +35,7 @@ page](http://git.io/es6features). Crash course for ES7 is omitted here for
 brevity, but [click this](https://gist.github.com/SirCmpwn/2e8e455c91494b7c3713)
 if you're interested.
 
-## Flux overview
+# Flux overview
 
 Flux is based on a unidirectional data flow. The direction is: dispatcher ➜
 stores ➜ views, and the data is actions. At the stores or views level, you can
@@ -45,7 +45,7 @@ Let's explain exactly what piece is, and how it fits in to your application.
 After this I'll tell you some specific details and I have a starter kit prepared
 for you to grab as well.
 
-### Dispatcher
+## Dispatcher
 
 The dispatcher is very simple. Anything can register to receive a callback when
 an "action" happens. There is one dispatcher and one set of callbacks, and
@@ -88,7 +88,7 @@ The Accounts store is listening for actions that start with `ACCOUNTS.` and when
 it sees `CREATE.USER`, it knows a new user needs to be created with these
 details.
 
-### Stores
+## Stores
 
 The stores just have ownership of data and handle any changes that happen to
 that data. When the data changes, they raise events that the views can subscribe
@@ -143,7 +143,7 @@ UserStore.registerChangeEvent(() => {
 Stores end up having a lot of boilerplate. I haven't quite figured out the best
 way to address that yet.
 
-### Views
+## Views
 
 Views are react components. What makes React components interesting is that they
 re-render the whole thing when you call `setState`. If you want to change the
@@ -171,7 +171,7 @@ event and re-renders itself.
 
 ![](https://facebook.github.io/flux/img/flux-simple-f8-diagram-with-client-action-1300w.png)
 
-### Why bother?
+## Why bother?
 
 * Easy to have stores depend on each other
 * All views that depend on the same stores are updated when it changes
@@ -179,11 +179,11 @@ event and re-renders itself.
 * Single source of truth for data
 * Easy as pie to pick up and maintain with little knowledge of the codebase
 
-## Practical problems
+# Practical problems
 
 Here are some problems I ran into, and the fluxy solution to each.
 
-### Need to load data async
+## Need to load data async
 
 You have a list of DNS records to show the user, but they're hanging out on the
 server instead of in JavaScript objects. Here's how you accomodate for this:
@@ -206,7 +206,7 @@ to, for example, fetch data for an arbitrary ID:
 * Store is like "my bad" and fetches it from the server
 * Store raises change event when it arrives and the view re-renders
 
-### Batteries not included
+## Batteries not included
 
 Upstream, in terms of actual usable code, flux just gives you a dispatcher. You
 also need something to handle your events. This is easy to roll yourself, or you
@@ -236,14 +236,14 @@ class UserStore extends Store {
 
 Do what works best for you.
 
-## Starter Kit
+# Starter Kit
 
 If you want something with the batteries in and a base to build from, I've got
 you covered. Head over to
 [SirCmpwn/react-starter-kit](https://github.com/SirCmpwn/react-starter-kit) on
 Github.
 
-## Conclusion
+# Conclusion
 
 React and Flux are going to be big. This feels like the right way to build a
 frontend. Hopefully I saved you from all the headache I went through trying to

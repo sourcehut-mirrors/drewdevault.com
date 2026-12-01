@@ -28,7 +28,7 @@ Management Unit, is responsible for managing the abstraction that enables this
 and other uses of your address space. This abstraction is called virtual memory.
 
 [^1]: Fun fact: most x86_64 implementations actually use 48 bit addresses internally, for a maximum theoretical limit of 256 TiB of RAM.
-[^2]: I had to look that SI prefix up. This number is 2<sup>64</sup>, by the way.
+[^2]: I had to look that SI prefix up. This number is 2⁶⁴ by the way.
 
 The kernel interacts directly with the MMU, and provides syscalls like
 [mmap(2)][mmap] for userspace programs to do the same. Virtual memory is

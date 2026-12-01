@@ -29,7 +29,7 @@ workflow.
 [ch-10]: https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain
 [pro-git]:https://git-scm.com/book/en/v2
 
-### The basics: Writing good commit messages
+# The basics: Writing good commit messages
 
 [![](https://imgs.xkcd.com/comics/git_commit.png)](https://xkcd.com/1296/)
 
@@ -56,7 +56,7 @@ going to cram as much text into one line as your 4K 16:9 display could.
 
 [rfc]: https://tools.ietf.org/html/rfc2822#section-2.1.1
 
-### Each commit should be a self-contained change
+# Each commit should be a self-contained change
 
 Every commit should only contain one change - avoid sneaking in little unrelated
 changes into the same commit[^1]. Additionally, avoid breaking one change into
@@ -85,7 +85,7 @@ prepare release notes with [git-shortlog][shortlog],
 [shortlog]: https://git-scm.com/docs/git-shortlog
 [linux-announcement]: https://lkml.org/lkml/2019/1/6/178
 
-### Get it right on the first try
+# Get it right on the first try
 
 We now come to one of the most important features of git which distinguishes it
 from its predecessors: history editing. All version control systems come with a
@@ -103,7 +103,7 @@ commits. One workflow I find myself commonly using is to make some changes to a
 file, commit a "fixup" commit (`git commit -m fixup`), then use `git rebase -i`
 to squash it into an earlier commit.
 
-### Other miscellaneous tips
+# Other miscellaneous tips
 
 - Read the man pages! Pick a random git man page and read it now. Also, if you
   haven't read the top-level git man page (simply `man git`), do so.

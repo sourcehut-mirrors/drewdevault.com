@@ -26,7 +26,7 @@ outside world on an SSH server somewhere.
 I'll tell you how I got it working, then you can see if it works for you. It might take some effort on your part to tweak
 these instructions to fit your requirements.
 
-## Sanity checks
+# Sanity checks
 
 Get into your phone's shell and make sure you have basic things installed. You'll need to make sure you have:
 
@@ -37,7 +37,7 @@ Get into your phone's shell and make sure you have basic things installed. You'l
 
 If you don't have them, you can probably get them by installing busybox.
 
-## Setting up SSH
+# Setting up SSH
 
 We need to generate a key. I tried using ssh-keygen before, but it had problems with rsync on Android. Instead, we use
 dropbearkey. Generate your key with `dropbearkey -t rsa -f /data/.ssh/id_rsa`. You'll see the public key echoed to stdout.
@@ -48,7 +48,7 @@ At this point, you can probably SSH into the server you want to pull from. Run `
 to double check. Note that this isn't just for fun - you need to do this to get your server into known_hosts, so we can
 non-interactively access it.
 
-## Making Android more sane
+# Making Android more sane
 
 Now that this is working, we need to clean up a little before cron will run right. Android is only a "Linux" system in the
 sense that `uname` outputs "Linux". It grossly ignores the FHS and you need to fix it a little. Figure out how to do a
@@ -66,7 +66,7 @@ ln -s /data/.ssh /.ssh
 crond
 ```
 
-## Update script and initial import
+# Update script and initial import
 
 The following is the script we'll use to update your phone's music library.
 
@@ -97,7 +97,7 @@ update automatically.
 Note: I set up a couple of logs for you. `/var/log/update-music.log` has the timestamp of every time it did an update. Also,
 `/var/log/update-music-rsync-so.log` has the output of rsync from each run.
 
-## Cron
+# Cron
 
 Finally, we need to set up a cronjob. If you followed the instructions so far (and if you're lucky), you should have everything
 ready for cron. The biggest pain in my ass was getting cron to coorperate, but the init script earlier should take care of

@@ -21,7 +21,7 @@ your data, but you're not actively using it or putting wear on the storage
 medium. By contrast, hot storage is storage which is available immediately and
 undergoing frequent reads and writes.
 
-## What storage medium to use?
+# What storage medium to use?
 
 There are some bad ways to do it. The worst way I can think of is to store
 it on a microSD card. These fail *a lot*. I couldn't find any hard data, but
@@ -53,7 +53,7 @@ reliable. For serious long-term storage, if expense isn't a concern, I would
 also recommend hot storage over cold storage because it introduces the
 possibility of active monitoring.
 
-## Redundancy with RAID
+# Redundancy with RAID
 
 One solution to this is redundancy &mdash; storing the same data across multiple
 hard drives. For cold storage, this is often as simple as copying the data onto
@@ -100,7 +100,7 @@ performance, or via S.M.A.R.T reports. Learn the tools for monitoring your
 storage medium, such as smartmontools, and set it up to report failures to you
 (and *test* the mechanisms by which the failures are reported to you).
 
-### Other RAID failure modes
+## Other RAID failure modes
 
 There are other common ways a RAID can fail that result in permanent data loss.
 One example is using hardware RAID &mdash; there was an argument to be made for
@@ -132,7 +132,7 @@ drive is busy to utilize an alternate. Accordingly, any differences in the
 performance characteristics of different kinds of drives will be smoothed out in
 the wash.
 
-## ZFS
+# ZFS
 
 RAID is complicated, and getting it right is difficult. You don't want to wait
 until your drives are failing to learn about a gap in your understanding of
@@ -150,7 +150,7 @@ minutes, perhaps with [zfs-auto-snapshot][zfs-auto].
 
 [zfs-auto]: https://github.com/zfsonlinux/zfs-auto-snapshot
 
-## Human failures and existential threats
+# Human failures and existential threats
 
 Even if you've addressed hardware failure, you're not done yet. There are other
 ways still in which your storage may fail. Maybe your server fans fail and burn
@@ -180,7 +180,7 @@ periodic test alarms, so that the alert manager's own failures are noticed.
 [prom]: https://prometheus.io/
 [pushgateway]: https://github.com/prometheus/pushgateway
 
-## Are you prepared for the failure?
+# Are you prepared for the failure?
 
 When your disks are failing and everything is on fire and the sky is falling,
 this is the worst time to be your first rodeo. You should have *practiced* these
@@ -196,7 +196,7 @@ would need to be restored, and (3) you know how to restore them. Bonus: if
 you're confident in your backups, you should be able to replace the production
 system with the restored one and allow service to continue as normal.
 
-## Actually storing data *forever*
+# Actually storing data *forever*
 
 Let's say you've managed to keep your data around. But will you still know how
 to interpret that data in the future? Is it in a file format which requires

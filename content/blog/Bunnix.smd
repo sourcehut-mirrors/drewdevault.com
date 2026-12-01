@@ -27,6 +27,7 @@ To boot this ISO with qemu:
 qemu-system-x86_64 -cdrom bunnix.iso -display sdl -serial stdio
 ```
 
+```=html
 You can also write the iso to a USB stick and boot it on real hardware. It will
 probably work on most AMD64 machines -- I have tested it on a ThinkPad X220 and
 a Starlabs Starbook Mk IV. Legacy boot and EFI are both supported. There are
@@ -34,12 +35,13 @@ some limitations to keep in mind, in particular that there is no USB support, so
 a PS/2 keyboard (or PS/2 emulation via the BIOS) is required. Most laptops rig
 up the keyboard via PS/2, and <abbr title="your milage may vary">YMMV</abbr>
 with USB keyboards via PS/2 emulation.
+```
 
 *Tip: the DOOM keybindings are weird. WASD to move, right shift to shoot, and
 space to open doors. Exiting the game doesn't work so just reboot when you're
 done playing. I confess I didn't spend much time on that port.*
 
-## What's there?
+# What's there?
 
 The Bunnix kernel is (mostly) written in [Hare](https://harelang.org), plus some
 C components, namely lwext4 for ext4 filesystem support and libvterm for the
@@ -99,7 +101,7 @@ Bunnix's needs. The curses library is based on netbsd-curses.
 The system works but it's pretty buggy and some parts of it are quite slapdash:
 your milage will vary. Be prepared for it to crash!
 
-## How Bunnix came together
+# How Bunnix came together
 
 I started documenting the process on Mastodon on day 3 -- check out [the
 Mastodon thread](https://fosstodon.org/@drewdevault/112319697309218275) for the
@@ -160,7 +162,7 @@ run on Bunnix, which gave me a pretty comprehensive and reliable C library
 pretty fast. With this in place, porting third-party software was a breeze, and
 most of the software that's included was built with minimal patching.
 
-## What I learned
+# What I learned
 
 Bunnix was an interesting project to work on. My other project, Helios, is a
 microkernel design that's Not Unix, while Bunnix is a monolithic kernel that is
@@ -196,7 +198,7 @@ day, monolithic kernels are just much simpler to implement. The advantages of a
 microkernel design are compelling, however -- perhaps a better answer lies in a
 hybrid kernel.
 
-## What's next
+# What's next
 
 Bunnix was (note the past tense) a project that I wrote for the purpose of
 recreational programming, so it's purpose is to be fun to work on. And I've had

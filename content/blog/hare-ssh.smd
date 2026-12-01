@@ -34,7 +34,7 @@ documentation in the Hare standard library:
 
 Do your due diligence before repurposing anything you see here.
 
-## Decoding SSH private keys
+# Decoding SSH private keys
 
 Technically, you do not need to deal with OpenSSH private keys when implementing
 an SSH agent. However, my particular use-case includes dealing with this format,
@@ -463,7 +463,7 @@ Public key:  Tuqr+kyT1WtG6mf2Pj+00dyUmcqAkATWl9R5xE1PV8A=
 Private key: F7+HdAsqdNUp0BQQPwRdiMYy+iGc6ZewWud+XAJyNXJO6qv6TJPVa0bqZ/Y+P7TR3JSZyoCQBNaX1HnETU9XwA==
 ```
 
-## Signing and verification with ed25519
+# Signing and verification with ed25519
 
 Using these private keys, implementing signatures and signature verification are
 pretty straightforward. We can stop reading the OpenSSH code at this point
@@ -520,7 +520,7 @@ generally how they will be most useful in this context. This code will be
 expanded in the future with additional keys, such as RSA, once the necessary
 primitives are implemented for Hare's standard library.
 
-## The SSH agent protocol
+# The SSH agent protocol
 
 The agent protocol is also standardized (albeit in draft form), so we refer to
 [draft-miller-ssh-agent-11] from this point onwards. It's fairly
@@ -628,7 +628,7 @@ We have a [little bit more code](https://git.sr.ht/~sircmpwn/hare-ssh/tree/maste
 in net::ssh::agent, which you can check out if you like, but this covers most of
 it &mdash; time to move onto the daemon implementation.
 
-## Completing our SSH agent
+# Completing our SSH agent
 
 The [ssh-agent] command in the hare-ssh tree is a simple (and non-production)
 implementation of an SSH agent based on this work. Let's go over its code to see
@@ -885,7 +885,7 @@ Hi sircmpwn! You've successfully authenticated, but I do not provide an interact
 Connection to git.sr.ht closed.
 ```
 
-## Incorporating it into Himitsu
+# Incorporating it into Himitsu
 
 [Himitsu] was the motivation for all of this work, and I have yet to properly
 introduce it to the public. I will go into detail later, but in essence, Himitsu
@@ -912,7 +912,9 @@ proto=ssh type=ssh-ed25519 pkey=pF7SljE25sVLdWvInO4gfqpJbbjxI6j+tIUcNWzVTHU= ske
 
 Then, when running the agent:
 
+```=html
 <video src="https://redacted.moe/f/09d422dd.webm" controls muted></video>
+```
 
 (Yes, I know that the GUI has issues. I slapped it together in C in an afternoon
 and it needs a lot of work. [Help wanted!][hiprompt-gtk])
@@ -921,7 +923,7 @@ and it needs a lot of work. [Help wanted!][hiprompt-gtk])
 
 Ta-da!
 
-## What's next?
+# What's next?
 
 I accomplished my main goal, which was getting my SSH setup working with
 Himitsu. The next steps for expanding hare-ssh are:

@@ -62,7 +62,7 @@ codebase and open the door to 3rd-party panels, lockscreens, rofi, etc.
 I spent my time in their care working on actual code to this end. I wrote up a
 C++ library that extends Qt with layer-shell support called
 [qtlayershell](https://github.com/SirCmpwn/qtlayershell), and extended the
-popular [Latte Dock](#) KDE extension to support it. Though this work is not
+popular Latte Dock KDE extension to support it. Though this work is not
 complete, it works - as I write this blog post, Latte is running on my sway
 session! This is good progress, but I must return my focus to wlroots soon. If
 you are interested in this work, please help me complete it!

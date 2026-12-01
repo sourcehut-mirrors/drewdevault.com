@@ -67,7 +67,7 @@ By the way, if you're the guy who's going to leave a comment about how this blog
 post introduced you to a bunch of interesting apps you're going to install now,
 I hate you.
 
-## Electron enables lazy developers to write garbage
+# Electron enables lazy developers to write garbage
 
 Let me be clear about this: JavaScript sucks. It's not the worst, but it's also
 not by any means good. ES6 is a really great step forward and I'm thrilled about
@@ -92,7 +92,7 @@ better, and once you have it in your toolbox you can make more educated
 decisions on the appropriate tool to use when you face your next problem. Hint:
 it's not Electron.
 
-## Some Electron apps don't suck
+# Some Electron apps don't suck
 
 For some use-cases Electron is a reasonable choice.
 

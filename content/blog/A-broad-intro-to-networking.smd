@@ -17,7 +17,7 @@ networking to keep up with a conversation on networking, or know what to search
 for when something breaks, or know what tech to research more in-depth when you
 are putting together something new.
 
-## Layers
+# Layers
 
 The **OSI model** is the standard model we describe networks with. There are 7
 **layers**:
@@ -38,7 +38,7 @@ When you hear some security guy talking about a "layer 7 attack", he's
 talking about a attack that focuses on flaws in the application layer. In
 practice that means i.e. flooding the server with HTTP requests.
 
-## 1: Physical Layer
+# 1: Physical Layer
 
 *Generally implemented by matter*
 
@@ -69,7 +69,7 @@ hardware like **firewalls**, which filter network traffic, and **load
 balancers**, which distribute a load among several nodes. Both firewalls and
 load balancers can be done in software, depending on your needs.
 
-## 2: Data link layer
+# 2: Data link layer
 
 *Generally implemented by network hardware*
 
@@ -84,7 +84,7 @@ you to participate in another network remotely. Tunnels can also be useful for
 getting around firewalls, or for setting up a secure means to access resources
 on another network.
 
-## 3: Network layer
+# 3: Network layer
 
 *Generally implemented by the kernel*
 
@@ -153,7 +153,7 @@ also be **dynamic**, and are allocated by some computer on the network with the
 
 IPsec also lives in layer 3.
 
-## 4: Transport Layer
+# 4: Transport Layer
 
 *Generally implemented by the kernel*
 
@@ -204,13 +204,13 @@ on the network. Such datagrams should be addressed to `255.255.255.255`. There's
 also multicast, which specifies a subset of all nodes to send the datagram to.
 Note that both of these have limited support in real-world networks.
 
-## 5 & 6: Session and presentation
+# 5 & 6: Session and presentation
 
 Think of these as extensions of layer 7, the application layer. Technically
 things like SSL, compression, etc are done here, but in practice it doesn't
 have any important technical implications.
 
-## 7: Application layer
+# 7: Application layer
 
 *Generally implemented by end-user software*
 

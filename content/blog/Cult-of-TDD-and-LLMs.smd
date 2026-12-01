@@ -27,27 +27,7 @@ something similar to provide an efficient rapid feedback loop is a technique
 which I have employed many times. However, I am and have always been skeptical
 of the cult which arises around automated software testing and in particular
 TDD. A lot of people adopt an unquestioning loyalty to TDD, building tools and
-practices and <span class="rainbow">vibes</span> around the idea. It's often too
-much.
-
-```=html
-<style>
-.rainbow {
-  font-weight: bold;
-  background-image: linear-gradient(to left, violet, indigo, blue, green, yellow, orange, red);
-  background-clip: text;
-  background-size: 800% 800%;
-  animation: rainbow 8s ease infinite;
-  -webkit-text-fill-color: transparent;
-}
-
-@keyframes rainbow { 
-    0%{background-position:0% 50%}
-    50%{background-position:100% 25%}
-    100%{background-position:0% 50%}
-}
-</style>
-```
+practices and **vibes** around the idea. It's often too much.
 
 The flaw with TDD is that, while it ensures that you have a test for every
 function you write, it also exerts an influence on the tested codebase, shaping

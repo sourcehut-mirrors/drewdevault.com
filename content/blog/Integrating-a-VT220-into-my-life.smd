@@ -20,7 +20,7 @@ Here's the terminal up close:
 
 ![The terminal itself](/vt220-closeup.jpg)
 
-## Hardware
+# Hardware
 
 First, I have several pieces of hardware involved in this:
 
@@ -33,7 +33,7 @@ It took a while to get all of these things, but I was able to get a nice
 refurbished terminal and a couple of crappy LK201 keyboards. Luckily I was able
 to eventually remove the need for the keyboard.
 
-## Basic Setup
+# Basic Setup
 
 Getting this working on Linux is actually pretty simple thanks to decades of
 backwards compatability. Plug all of the cords together, turn on the machine,
@@ -60,7 +60,7 @@ the same keyboard I used for the rest of my computer experience to interact with
 the VT220, instead of trying to use the LK201 as well. This was a bit annoying,
 so eventually I did some more customization.
 
-## Removing the keyboard
+# Removing the keyboard
 
 I wanted to be able to make everything automatic, so I could just boot my
 computer and log in normally and treat the VT220 almost like a fourth monitor. I
@@ -152,7 +152,7 @@ the old way of attaching to this tmux session with a terminal on my desktop
 session hidden in a corner of the screen. And now I could ditch the clunky old
 LK201 keyboard!
 
-## Treating the terminal as another output
+# Treating the terminal as another output
 
 I said earlier that my goal was to treat the terminal as a fake "output" that I
 could switch to from my desktop session just like I switch between my three

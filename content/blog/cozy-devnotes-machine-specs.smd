@@ -79,7 +79,7 @@ At the top level, it looks like an ini file:
 # ...
 ```
 
-### Metadata
+# Metadata
 
 The **metadata** section contains some high-level information about the
 architecture design, and is the simplest section to understand. It currently
@@ -101,7 +101,7 @@ something like this: `"e-p:16:8:8-i8:8:8-i16:8:8-n8:16"`. This string is passed
 into the `LLVMTargetMachine` base constructor in C++. I think we can do a hell
 of a lot better than that!
 
-### Registers
+# Registers
 
 The **registers** section describes the registers on this architecture.
 
@@ -164,7 +164,7 @@ description of the architecture, so I've opted to include a lot of extra details
 in machine specs that third parties could utilize (though there might be a
 -fno-undocumented compiler flag some day, I guess).
 
-### Macros
+# Macros
 
 The **macros** section is heavily tied to the instructions section. Most instruction
 sets are quite large, and I don't want to burden spec authors with writing out
@@ -190,7 +190,7 @@ We can later refer to this macro with `@reg_BCDEHLSP`. Then, we have each of the
 cases it can match on, and the binary values these correspond to when encoded in
 an instruction.
 
-### Instructions
+# Instructions
 
 The instructions section brings everything together and defines the actual
 instructions available on this architecture. Instructions can be organized into
@@ -221,7 +221,7 @@ our example instruction into this machine code:
 
 Which will load HL with the value 0x1234 when executed.
 
-### Lots more metadata
+# Lots more metadata
 
 Now that we have the basics down, let's dive into some deeper details. Cozy
 specs are designed to provide most of the information the *entire toolchain*
@@ -276,7 +276,7 @@ initializing it because we know it's already going to be zero. Many other
 optimizations are made possible when we are keeping track of the side effects of
 each instruction.
 
-## Next steps
+# Next steps
 
 I've iterated over this spec design for a while now, and I'm pretty happy with
 it. I would love to hear your feedback. Assuming that this looks good, my next

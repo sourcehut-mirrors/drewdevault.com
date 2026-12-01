@@ -39,7 +39,7 @@ bittorrent over Tor, and you should check your other applications. You should
 also be using SSL/TLS/etc on top of Tor, so that exit nodes can't be evil with
 your traffic.
 
-## Orbot
+# Orbot
 
 I also use Tor on my phone. I run all of my phone's traffic through Tor, since I
 don't use the internet on my phone much. I have whitelisted apps that need to
@@ -48,7 +48,7 @@ up a black or whitelist of apps on your phone whose networking will be done
 through Tor. The app for this is
 [here](https://guardianproject.info/apps/orbot/).
 
-## Why bother?
+# Why bother?
 
 The easy answer is "secure everything". If you don't have a good reason to
 remain insecure, you should default to secure. That argument doesn't work on

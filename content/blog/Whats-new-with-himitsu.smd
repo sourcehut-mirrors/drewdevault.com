@@ -44,7 +44,7 @@ cryptography implementation it depends on have been independently audited.*
 So, what new and exciting features does Himitsu 0.9 bring to the table? Let me
 summarize the highlights for you.
 
-## A new prompter
+# A new prompter
 
 The face of Himitsu is the prompter. The core Himitsu daemon has no user
 interface and only communicates with the outside world through its IPC
@@ -63,7 +63,9 @@ changes that, replacing it with a new GTK4 prompter implemented in Hare.
 
 [hiprompt-gtk]: https://git.sr.ht/~sircmpwn/hiprompt-gtk
 
+```=html
 <video src="https://redacted.moe/f/176df4cc.webm" autoplay muted controls loop></video>
+```
 
 I'm excited to share this one with you -- it was personally my main contribution
 to this release. The prompter is based on Alexey Yerin's [hare-gi], which is a
@@ -76,7 +78,7 @@ smoother integration on supported Wayland compositors like Sway.
 [Adwaita]: https://gnome.pages.gitlab.gnome.org/libadwaita/doc/1-latest/
 [GTK layer shell]: https://github.com/wmww/gtk4-layer-shell
 
-## Secret service integration
+# Secret service integration
 
 Armin has been hard at work on a new package, [himitsu-secret-service], which
 provides the long-awaited support for integrating Himitsu with the dbus Secret
@@ -85,7 +87,7 @@ possible for Himitsu to be used as a secure replacement for, say, gnome-keyring.
 
 [himitsu-secret-service]: https://git.sr.ht/~apreiml/himitsu-secret-service
 
-## Editing secret keys
+# Editing secret keys
 
 Prior to this release, the only way to edit a secret key was to remove it and
 re-add it with the desired edits applied manually. This was a tedious and
@@ -106,7 +108,7 @@ of the changes for your approval before the changes are applied.
 You can also do more complex edits with the -e flag -- check out the hiq(1) man
 page for details.
 
-## Secret reuse notifications
+# Secret reuse notifications
 
 Since version 0.8, Himitsu has supported "remembering" your choice, for
 supported clients, to consent to the use of your secrets. This allows you, for
@@ -119,7 +121,7 @@ again, ensuring that any unexpected use of your secrets will get your attention.
 
 [SSH agent]: https://git.sr.ht/~sircmpwn/himitsu-ssh
 
-## himitsu-firefox improvements
+# himitsu-firefox improvements
 
 There are also some minor improvements landed for [himitsu-firefox] that I'd
 like to note. tiosgz sent us a nice patch which makes the identification of
@@ -130,7 +132,7 @@ be useful to you.
 
 [himitsu-firefox]: https://git.sr.ht/~sircmpwn/himitsu-firefox
 
-## And the rest
+# And the rest
 
 Check out the [changelog] for the rest of the improvements. Enjoy!
 

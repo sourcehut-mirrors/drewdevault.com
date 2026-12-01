@@ -25,7 +25,7 @@ The art of hating Wayland has become a cult affair. We don't need to put
 ourselves into camps at war. Please try not to read this article through the
 lens of anger.
 
-### Wayland isn't more secure, look at this keylogger!
+# Wayland isn't more secure, look at this keylogger!
 
 There is an [unfortunate GitHub
 project](https://github.com/Aishou/wayland-keylogger) called "Wayland keylogger"
@@ -44,7 +44,7 @@ files and reading input events. They're right! Try it yourself: `sudo libinput
 debug-events`. The catch should also be immediately obvious: ask
 yourself why this needs to be run with `sudo`.
 
-### Wayland doesn't support screenshots/capture!
+# Wayland doesn't support screenshots/capture!
 
 The [core Wayland protocol][wayland.xml] does not define a mechanism for taking
 screenshots. Here's another thing it doesn't define: how to open application
@@ -73,7 +73,7 @@ which will make just about every client and compositor work together.
 
 [portal]: https://github.com/emersion/xdg-desktop-portal-wlr
 
-### Wayland doesn't have a secondary clipboard!
+# Wayland doesn't have a secondary clipboard!
 
 Secondary clipboard support (aka primary selection) was first implemented as
 [gtk-primary-selection][gtk.xml] and was recently standardized as
@@ -83,11 +83,11 @@ compositors and clients.
 [gtk.xml]: https://github.com/swaywm/wlroots/blob/master/protocol/gtk-primary-selection.xml
 [wp.xml]: https://github.com/wayland-project/wayland-protocols/blob/master/unstable/primary-selection/primary-selection-unstable-v1.xml
 
-### Wayland doesn't support clipboard managers!
+# Wayland doesn't support clipboard managers!
 
 See [wl-clipboard](https://github.com/bugaevc/wl-clipboard)
 
-### Wayland isn't suitable for embedded devices!
+# Wayland isn't suitable for embedded devices!
 
 Some people argue that Wayland isn't supported on embedded devices or require
 proprietary blobs to work. This is *very* untrue. Firstly, Wayland is a
@@ -106,7 +106,7 @@ hardware, writing an fbdev backend is totally possible and I'd merge it in
 wlroots if someone put in the time. Writing a more modern KMS+DRM+GBM
 implementation for that hardware is equally possible.
 
-### Wayland doesn't have network transparency!
+# Wayland doesn't have network transparency!
 
 This is actually true! But it's not as bad as it's made out to be. Here's why:
 X11 forwarding works on Wayland.
@@ -129,7 +129,7 @@ work in. If you want to implement this, though, we're here and ready to support
 you! Drop by the wlroots [IRC channel][#sway-devel] and we're prepared to help
 you implement this.
 
-### Wayland doesn't support remote desktop!
+# Wayland doesn't support remote desktop!
 
 This one is also true, but work is ongoing. Several of the pieces are in place:
 screen capture and keyboard simulation are there. If an interested developer
@@ -139,14 +139,14 @@ help!][#sway-devel]
 
 [#sway-devel]: https://webchat.freenode.net/?channels=sway-devel
 
-### Wayland requires client side decorations!
+# Wayland requires client side decorations!
 
 This was actually true for a long time, but there was deep contention in the
 Wayland ecosystem over this matter. We fought long and hard over this and we now
 have a protocol for negotiating client- vs server-side decorations, which is now
 fairly broadly supported, including among some of its opponents. You're welcome.
 
-### Wayland doesn't support hotkey daemons!
+# Wayland doesn't support hotkey daemons!
 
 This is a feature, not a bug, but you're free to disagree once you hear the
 rationale. There are lots of problems with the idea of hotkey daemons as it
@@ -169,7 +169,7 @@ protocol which addresses everyone's concerns is theoretically possible. *You*
 have to step up, though: no one working on Wayland today seems to care. We are
 mostly volunteers working for free in our spare time.
 
-### Wayland doesn't support Nvidia!
+# Wayland doesn't support Nvidia!
 
 Actually, Nvidia doesn't support us. There are three standard APIs which are
 implemented by all graphics drivers in the Linux kernel: DRM (display resource
@@ -220,7 +220,7 @@ answer is no.
 [nouveau]: https://archive.fosdem.org/2018/schedule/event/nouveau/
 [amdgpu]: https://archive.fosdem.org/2018/schedule/event/amd_graphics/
 
-### Wayland doesn't support gaming!
+# Wayland doesn't support gaming!
 
 First-person shooters, among other kinds of games, require "locking" the pointer
 to their window. This requires [a protocol][pointer-constraints.xml], which was
@@ -229,7 +229,7 @@ months ago and support was added to sway a few weeks ago.
 
 [pointer-constraints.xml]: https://github.com/wayland-project/wayland-protocols/blob/master/unstable/pointer-constraints/pointer-constraints-unstable-v1.xml
 
-### In conclusion
+# In conclusion
 
 At some point, some of these things have been true. Some have never been true.
 It takes time to replace a 30-year incumbent. To be fair, some of these points

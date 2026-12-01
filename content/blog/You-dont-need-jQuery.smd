@@ -21,7 +21,7 @@ example of how all of this can be used in the wild.
 
 Let's walk through some of the things you like jQuery for, and I'll show you how to do it without.
 
-## Document Querying with CSS Selectors
+# Document Querying with CSS Selectors
 
 You like jQuery for selecting content. I don't blame you - it's really cool. Here's some code using jQuery:
 
@@ -43,7 +43,7 @@ This is, of course, a little more verbose. However, it's probably a lot simpler 
 IE 8 and newer - except for classList, which works in IE 10 and newer. You can instead use className, which is
 a little less flexible, but still pretty easy to work with.
 
-## Ajax
+# Ajax
 
 You want to make requests in JavaScript. This is how you POST with jQuery:
 
@@ -76,7 +76,7 @@ Documentation: [XMLHttpRequest](https://developer.mozilla.org/en-US/docs/Web/API
 Also a bit more verbose than jQuery, but much simpler than you might've expected. Now here's the real kicker:
 It works in IE 7, and IE 5 with a little effort. IE actually pioneered XHR.
 
-## Animations
+# Animations
 
 This is where it starts to get more subjective and breaks backwards compatability. Here's my opinion on the
 matter of transitions: dropping legacy browser support for fancy animations is acceptable. I don't think it's
@@ -118,7 +118,7 @@ Documentation: [CSS animations](https://developer.mozilla.org/en-US/docs/Web/Gui
 Much better, eh? Works in IE 10+. You can do much more complicated animations with CSS, but I can't think of
 a good demo, so that's an exercise left to the reader.
 
-## Tree traversal
+# Tree traversal
 
 jQuery lets you navigate a tree pretty easily. Let's say you want to find the container of a button and remove
 all .foobar elements underneath it, upon clicking the button.
@@ -142,7 +142,7 @@ document.getElementById('mybutton').addEventListener('click', function() {
 
 A little wordier, but not so bad. Works in IE 9+ (8+ if you don't use addEventListener).
 
-## In conclusion
+# In conclusion
 
 jQuery is, of course, based on JavaScript, and as a result, anything jQuery can do can be done without jQuery.
 Feel free to [ask me](mailto:drew@ddevault.org) if you're curious about how I'd do something else without jQuery.

@@ -31,7 +31,7 @@ I'm not going to explain the mechanics of a bloom filter or most of the details
 of why the code looks this way, since I think the original post did a fine job
 of that. I'll just present my alternate implementation:
 
-## Header
+# Header
 
 ```c
 #ifndef _BLOOM_H
@@ -60,7 +60,7 @@ bool bloom_test(bloom_t filter, const void *item);
 #endif
 ```
 
-## Implementation
+# Implementation
 
 The implementation of this is pretty straightfoward. First, here's the actual
 structs behind the opaque bloom_t type:

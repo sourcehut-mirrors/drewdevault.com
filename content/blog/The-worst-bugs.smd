@@ -13,7 +13,7 @@
 This is the story of the most difficult bug I ever had to solve. See if you can
 figure it out before the conclusion.
 
-### Background
+# Background
 
 For some years now, I've worked on a kernel for Texas
 Instruments calculators called [KnightOS](https://github.com/KnightOS/kernel).
@@ -32,7 +32,7 @@ process - any program can modify this freely. Of course, we have to rely on the
 userland to play nice, and it usually does. But when there are bugs, they can be a
 real pain in the ass to hunt down.
 
-### The elusive bug
+# The elusive bug
 
 The original bug report: **When running the counting demo and switching between
 applications, the thread list graphics become corrupted.**
@@ -154,7 +154,7 @@ Two more details you might not have picked up on:
 * suspend_thread suspends the current thread immediately, so it doesn't return until the
   thread resumes.
 
-### The bug, uncovered
+# The bug, uncovered
 
 Here's what actually happened. For most threads (the suspendable kind), that
 thread stops processing when `suspend_thread()` is called. The usually

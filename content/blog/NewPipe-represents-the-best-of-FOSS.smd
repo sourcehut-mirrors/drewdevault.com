@@ -47,7 +47,10 @@ and poignant. The NewPipe project was started by [Christian
 Schabesberger][christian], is co-maintained by a [team of 6][maintainers], and
 has been contributed to by over [300 people][contributors]. You can donate
 [here][donate].  NewPipe represents the best of our community. Thanks!
-<img src="/img/heart.png" style="display: inline; width: 1.2rem; top: 0.2rem; position: relative" />
+
+```=html
+<img src="/img/heart.png" style="display: inline; width: 1.2rem; top: 0.2rem; position: relative" alt="heart">
+```
 
 [christian]: https://schabi.org/
 [maintainers]: https://github.com/orgs/TeamNewPipe/people

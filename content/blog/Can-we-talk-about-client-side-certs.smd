@@ -38,10 +38,10 @@ protocol as an alternative to OAuth.  Picture the following...
    part of your registration as a user agent.
 2. When you want a user to authorize you to access their account, you generate a
    certificate for them, and redirect them to the Service Provider's
-   authorization page with a <abbr title="Certificate Signing Request">CSR</abbr>
-   in tow. Your certificate includes, among other things, the list of authorized
-   scopes for which you want to be granted access. It is already signed with
-   your client CA key, or one of its intermediates.
+   authorization page with a CSR in tow. Your certificate includes, among other
+   things, the list of authorized scopes for which you want to be granted
+   access. It is already signed with your client CA key, or one of its
+   intermediates.
 3. The client reviews the desired access, and consents. They are redirected back
    to your API client application, along with the signed certificate.
 4. Use this client-side certificate to authenticate your API requests. Hooray!
@@ -77,12 +77,10 @@ allowed to issue CSRs for the subset of scopes they require. If any service is
 compromised, it can't be used to get more access than it already had, and you
 can revoke just that one intermediate without affecting the rest.
 
-Even some famous downsides, such as <abbr title="Certificate Revocation
-Lists">CRLs</abbr> and <abbr title="Online Certificate Status
-Protocol">OCSP</abbr>, are mitigated here, because the system is much more
-centralized. You control all of the endpoints which will be validating
-certificates, you can just distribute revocations directly to them as soon as
-they come in.
+Even some famous downsides, such as CRLs and OCSP, are mitigated here, because
+the system is much more centralized. You control all of the endpoints which will
+be validating certificates, you can just distribute revocations directly to them
+as soon as they come in.
 
 The advantages are clearly numerous. Let's wrap it up in a cute, Google-able
 name, write some nice tooling and helper libraries for it, and ship it!

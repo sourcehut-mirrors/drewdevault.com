@@ -25,8 +25,7 @@ respects, an evolution of [Gopher][Gopher], but more modernized and streamlined.
 [Gopher]: https://en.wikipedia.org/wiki/Gopher_(protocol)
 
 Gemini is very simple. The protocol uses TLS to establish an encrypted
-connection (using self-signed certificates and
-<abbr title="trust on first use">TOFU</abbr> rather than certificate
+connection (using self-signed certificates and TOFU rather than certificate
 authorities), and performs a very simple exchange: the client sends the URL it
 wants to retrieve, terminated with CRLF.  The server responds with an
 informative line, consisting of a numeric status code and some additional

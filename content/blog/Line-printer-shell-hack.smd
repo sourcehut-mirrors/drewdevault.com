@@ -33,12 +33,7 @@ however. What I really wanted to make was something resembling an old-school
 TTY - teletypewriter. So I wrote some [glue code in
 Golang](https://git.sr.ht/~sircmpwn/lpsh), and soon enough I had a shell:
 
-```=html
-<iframe width="560" height="315" sandbox="allow-same-origin allow-scripts
-allow-popups"
-src="https://spacepub.space/videos/embed/d8943b2d-8280-497b-85ec-bc282ec2afdc"
-frameborder="0" allowfullscreen style="width: 100%"></iframe>
-```
+*The video that used to be here has bit rot.*
 
 The glue code I wrote for this is fairly straightforward. In the simplest form,
 it spins up a pty (pseudo-terminal), runs `/bin/sh` in it, and writes the pty
@@ -183,11 +178,7 @@ pleasant to use! I spent about hour working on improvements to it on a [live
 stream](https://live.drewdevault.com). You can watch the system in action on the
 archive here:
 
-```=html
-<iframe width="560" height="370" sandbox="allow-same-origin allow-scripts"
-src="https://spacepub.space/videos/embed/a8be6c87-9267-452e-8d3e-dd206880fa98"
-frameborder="0" allowfullscreen style="width: 100%"></iframe>
-```
+*The video that used to be here has bit rot.*
 
 If you were a fly on the wall when Unix was written, it would have looked a lot
 like this. And remember: [ed is the standard text

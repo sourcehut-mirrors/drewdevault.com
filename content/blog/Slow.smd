@@ -280,7 +280,7 @@ These numbers are real. This is more complexity that someone has to debug, more
 time your users are sitting there waiting for your program, less disk space
 available for files which actually matter to the user.
 
-### Environment
+# Environment
 
 Tests were conducted on January 3rd, 2020.
 
@@ -312,7 +312,7 @@ This was not an objective test, this is just an approximation that I hope will
 encourage readers to be more aware of the consequences of their abstractions,
 and their exponential growth as more layers are added.
 
-### test.S
+# test.S
 
 ```
 bits 64
@@ -351,7 +351,7 @@ strip test: 8.6 KiB
 
   *Manually minified ELF*: [142 bytes](http://timelessname.com/elfbin/)
 
-### test.zig
+# test.zig
 
 ```
 const std = @import("std");
@@ -373,7 +373,7 @@ zig build-exe test.zig --release-safe --strip
 
 - Written with the assistance of Andrew Kelly (maintainer of Zig)
 
-### test.c
+# test.c
 
 ```
 int puts(const char *s);
@@ -398,7 +398,7 @@ strip test
 
 - glibc programs can never truly be statically linked. The size reflects this.
 
-### test.rs
+# test.rs
 
 ```
 fn main() {
@@ -415,7 +415,7 @@ rustc -C opt-levels=s test.rs
 - The final binary is dynamically linked with glibc, which is included in the
   size.
 
-### test.go
+# test.go
 
 ```
 package main
@@ -442,7 +442,7 @@ Aside: it is getting way too goddamn difficult to build static Go binaries.
 - The statically linked test was run on Alpine Linux with musl libc. It doesn't
   link to libc in theory, but hey.
 
-### Test.java
+# Test.java
 
 ```
 public class Test {
@@ -457,7 +457,7 @@ javac Test.java
 java Test
 ```
 
-### test.cr
+# test.cr
 
 ```
 puts "hello world\n"
@@ -475,7 +475,7 @@ crystal build --static -o test test.cr
 
 - The Crystal tests were run on Alpine Linux with musl libc.
 
-### test.js
+# test.js
 
 ```
 console.log("hello world");
@@ -485,7 +485,7 @@ console.log("hello world");
 node test.js
 ```
 
-### test.jl
+# test.jl
 
 ```
 println("hello world")
@@ -499,7 +499,7 @@ julia test.jl
 
 - Julia numbers were provided by a third party
 
-### test.py
+# test.py
 
 ```
 print("hello world")
@@ -512,7 +512,7 @@ python3 test.py
 pypy3 test.py
 ```
 
-### test.pl
+# test.pl
 
 ```
 print "hello world\n"
@@ -526,7 +526,7 @@ perl test.pl
 
 - Passing /dev/urandom into perl is equally likely to print "hello world"
 
-### test.d
+# test.d
 
 ```
 import std.stdio;
@@ -543,7 +543,7 @@ dmd -O test.d
 ldc -O test.d
 ```
 
-### test.rb
+# test.rb
 
 ```
 puts "hello world\n"

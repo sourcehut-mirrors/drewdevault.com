@@ -27,19 +27,7 @@ perspective is biased.*
 [2]: https://git-send-email.io
 [3]: https://sourcehut.org
 
-```=html
-<iframe title="Code review at the speed of email" src="https://spacepub.space/videos/embed/385c414a-2bdc-4bf3-82a0-76fcb15093e9" allowfullscreen="" sandbox="allow-same-origin allow-scripts allow-popups" width="560" height="315" frameborder="0"></iframe>
-
-<p class="text-center">
-  <em>
-  This blog post provides additional material to supplement this video, and also
-  includes all of the information from the video itself. For those who prefer
-  reading over watching, you can just stick to reading this blog post. Or, you
-  can watch the video and skim the post. Or you can just do something else! When
-  was the last time you called your grandmother?
-  </em>
-</p>
-```
+*Note: the video that used to be here has bitrot*
 
 With hundreds of hours of review experience on GitHub, GitLab, and SourceHut, I
 can say with confidence the email workflow allows me to work much faster than

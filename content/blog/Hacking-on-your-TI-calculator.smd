@@ -16,7 +16,7 @@ Silver Edition. I have published some information on how to build your own opera
 devices, but I've learned a lot since then and I'm writing this blog post to include the lessons I've
 learned from other attempts.
 
-## Prerequisites
+# Prerequisites
 
 Coming into this, you should be comforable with z80 assembly. It's possible to write an OS for these
 devices in C (and perhaps other high-level languages), but proficiency in z80 assembly is still
@@ -56,7 +56,7 @@ Additonally, if you target devices with a newer boot code, you'll have to reflas
 use a tool like [UOSRECV](http://brandonw.net/calcstuff/uosrecv.zip) to send your OS to an actual
 device.
 
-## What you're getting into
+# What you're getting into
 
 You will be replacing everything on the calculator with your own system (though if you want to retain
 compatability with TIOS like [OS2](http://brandonw.net/calculators/OS2/) tried to, feel free). You'll
@@ -82,7 +82,7 @@ use pointers or bit math, or don't fully understand the details of the device, y
 again when you do. That being said, I didn't know a lot when I started KnightOS (as the community was
 happy to point out), and now I feel much more secure in my skills.
 
-## Building the basic OS
+# Building the basic OS
 
 We'll build a simple OS here to get you started, including booting the thing up and showing a
 simple sprite on the screen. First, we'll create a simple Makefile. This OS will run on the
@@ -112,7 +112,7 @@ If you grab this, run `make all` and you'll get a bunch of ROM files in the `bin
 I'll explain a little bit about how it works. The important file here is `boot.asm`, but I
 encourage you to read whatever else you feel like - especially the Makefile.
 
-### Miscellaneous Files
+## Miscellaneous Files
 
 Here is the purpose of each file, save for boot.asm (which gets its own section later):
 
@@ -125,7 +125,7 @@ Here is the purpose of each file, save for boot.asm (which gets its own section 
 * `display.asm` has some useful display code I pulled out of KnightOS
 * `header.asm` contains the OS header and RST list
 
-### boot.asm
+## boot.asm
 
 The real juciy stuff is boot.asm. This file initializes everything and draws a smiley face
 in the middle of the screen. Here's what it does (in order):
@@ -147,7 +147,7 @@ mostly in `display.asm`.
 I encourage you to spend some time playing with this. Bring in more things and try to build
 something simple. Remember, you have no bcalls here. You need to build everything yourself.
 
-## Resources
+# Resources
 
 There are several things you might want to check out. The first and most obvious is
 [WikiTI](http://wikiti.brandonw.net/index.php?title=Calculator_Documentation). I don't use much
@@ -172,7 +172,7 @@ might also consider working out an interrupt-based keyboard driver.
 If you'd like to manipulate Flash, you need to run most of it from RAM. You will probably want
 to reference the [KnightOS Flash driver](https://github.com/KnightOS/kernel/blob/master/src/00/flash.asm).
 
-## Skipping to the good part
+# Skipping to the good part
 
 It's entirely possible to avoid writing an entire system by yourself. If you want to dive right
 in and start immediately making something cool, you might consider grabbing the KnightOS kernel.
@@ -193,7 +193,7 @@ The kernel is standalone and open-source, and it runs great without the KnightOS
 If you're interested in that, you can get started [on GitHub](https://github.com/KnightOS/kernel).
 We'd also love some contributors, if you want to help make the kernel even better.
 
-## Closing thoughts
+# Closing thoughts
 
 I hope to see a few cool OSes come into being in the TI world. It's unfortunately sparse in that
 regard. If you run into any problems, feel free to drop by #knightos on irc.freenode.net, where

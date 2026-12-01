@@ -11,15 +11,13 @@
 ---
 
 Upon hearing the term "accessibility", many developers call to mind the HTML
-<abbr title="Accessible Rich Internet Applications">ARIA</abbr> attributes and
-little else. Those who have done some real accessibility work may think of the
-<abbr title="Web Content Accessibility Guidelines">WCAG</abbr> guidelines. Some
-FOSS developers[^1] may think of <abbr title="Assistive Technology Service
-Provider Interface">AT-SPI</abbr>. The typical user of these accessibility
-features is, in the minds of many naive developers, a blind person. Perhaps for
-those who have worked with WCAG, a slightly more sophisticated understanding of
-the audience for accessibility tools may include users with a greater variety of
-vision-related problems, motor impairments, or similar needs.
+ARIA attributes and little else. Those who have done some real accessibility
+work may think of the WCAG guidelines. Some FOSS developers[^1] may think of
+AT-SPI. The typical user of these accessibility features is, in the minds of
+many naive developers, a blind person. Perhaps for those who have worked with
+WCAG, a slightly more sophisticated understanding of the audience for
+accessibility tools may include users with a greater variety of vision-related
+problems, motor impairments, or similar needs.
 
 [^1]: Vanishingly few.
 
@@ -58,7 +56,7 @@ Importantly, accessibility also means understanding that there are many other
 kinds of users who have accessibility needs.
 
 For instance, consider someone who cannot afford a computer as nice as the one
-your developers are using. When your Electron <s>crapware</s> app eats up 8G of
+your developers are using. When your Electron ~~~crapware~~~ app eats up 8G of
 RAM, it may be fine on your 32G developer workstation, but not so much for
 someone who cannot afford anything other than a used $50 laptop from eBay.
 Waking up the user's phone every 15 minutes to check in with your servers isn't

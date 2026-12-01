@@ -45,7 +45,7 @@ for any post at `https://hn.0x2237.club/post/:id/json`. Feel free to explore the
 site later, or [its shitty code](https://git.sr.ht/~sircmpwn/hnstats). For now,
 let's dive into what I've learned from this data.
 
-### Tools HN mods use
+# Tools HN mods use
 
 The main tools I'm aware of that HN moderators can use to perform their duties
 are:
@@ -54,8 +54,7 @@ are:
 - Influencing story rank via "downweighting" or "burying"
 - Deleting or "killing" posts
 - Detaching off-topic or rulebreaking comment threads from their parents
-- <abbr title="Banning them without making it known to them">Shadowbanning</abbr>
-  misbehaving users
+- Shadowbanning misbehaving users
 - Banning misbehaving users (and telling them)
 
 The moderators emphasize a difference between deleting a post and killing a
@@ -67,13 +66,11 @@ Influencing a post's rank can also be done through several means of varying
 severity. "Burying" a post will leave a post alive, but plunge it in rank.
 "Downweighting" is similar, but does not push its rank as far.
 
-There are also automated tools for detecting spam and <abbr title="Posts
-influenced by a group of early voters hoping to get it on the front page">voting
-rings</abbr>, as well as automated de-emphasizing of posts based on certain
-<abbr title="'Bitcoin' was known to at some point be one of these">secret
-keywords</abbr> and controls to prevent flamewars. Automated tools on Hacker
-News are used to downweight or kill posts, but never to bury or delete them.
-Dan spoke about these tools and their usage for me:
+There are also automated tools for detecting spam and voting rings, as well as
+automated de-emphasizing of posts based on certain secret keywords (e.g.
+"Bitcoin") and controls to prevent flamewars. Automated tools on Hacker News are
+used to downweight or kill posts, but never to bury or delete them. Dan spoke
+about these tools and their usage for me:
 
 >Of these four interventions (deleting, killing, burying, and downweighting),
 >the only one that moderators do frequently is downweighting. We downweight
@@ -129,7 +126,7 @@ banned without explanation, or that use slightly different language:
 
 [sctb's bans](https://hn.algolia.com/?query=by:sctb%20we%20banned&sort=byDate&dateRange=all&type=comment&storyText=false&prefix=false&page=0)
 
-## Data-based insights
+# Data-based insights
 
 Here's an example of a fairly common moderator action:
 
@@ -179,7 +176,7 @@ opting to delete posts themselves. In theory, posts that are deleted *after* the
 author is no longer allowed to could be detected, but this happens rarely and my
 tools don't track posts once they get old enough.
 
-### Flagging
+# Flagging
 
 The users have some moderation tools at their disposal, too - downvotes,
 flagging, and vouching. When a comment is downvoted, it is moved towards the
@@ -196,7 +193,7 @@ exposes a boolean for dead posts, so I have to fall back on scraping to
 distinguish between different kinds of dead-ness. But this is pretty buggy, so I
 encourage you to examine the post yourself when browsing my site if in doubt.
 
-### Are these tools abused for censorship?
+# Are these tools abused for censorship?
 
 Well, with all of this data, was I able to find evidence of censorship? There
 are two answers: yes and maybe. The "yes" is because users are *definitely*
@@ -204,7 +201,7 @@ abusing the flagging feature. The "maybe" is because moderator action leaves
 room for interpretation. I'll get to that later, but let's start with flagging
 abuse.
 
-#### Censorship by users
+## Censorship by users
 
 The threshold for removing a story due to flags is rather low, though I don't
 know the exact number. Here are some posts whose flags I consider questionable:
@@ -231,7 +228,7 @@ HN's (by design) lack of a downvoting feature. HN also gives users no guidelines
 on *why* they should flag posts, which mixes poorly with automated removal of a
 post given enough flags.
 
-#### Censorship by moderators
+## Censorship by moderators
 
 Moderator actions are a bit more difficult to judge. Moderation on HN is a black
 box - most of the time, moderators don't make the reasoning behind their actions
@@ -241,8 +238,7 @@ occurred, but only as often as not.
 
 Anecdotally, I also find that moderators occasionally moderate selectively, and
 keep quiet in the face of users asking them why. Notably this is a problem for
-<abbr title="links for which you have to pay money to read the
-content">paywalled</abbr> articles, which are [against the
+paywalled articles, which are [against the
 rules](https://news.ycombinator.com/newsfaq.html) but are often allowed to
 remain.
 
@@ -282,7 +278,7 @@ moderating posts with that adds a dropdown of common reasons and a textbox for
 further elaboration when appropriate - then makes this information appear on
 /moderation.
 
-### Conclusions
+# Conclusions
 
 I should again emphasize that most moderator actions are benign and agreeable.
 They do a great job on the whole, but striving to do even better would be

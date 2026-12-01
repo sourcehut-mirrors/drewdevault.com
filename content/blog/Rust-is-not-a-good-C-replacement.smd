@@ -68,15 +68,6 @@ feature *or* a bug. There's no way to know until your code breaks. That they
 can't slow down to pin down exactly what defines Rust is also indicative of an
 immature language.
 
-```=html
-<iframe
-  src="https://cmpwn.com/@sir/100437209244243864/embed"
-  class="mastodon-embed"
-  style="max-width: 100%; border: 0; margin: 0 auto; display: block;"
-  width="400"></iframe>
-<script src="https://cmpwn.com/embed.js" async="async"></script>
-```
-
 **C has many implementations**. C has many competing compilers. They all work
 together stressing out the spec, fishing out the loosely defined corners, and
 pinning down exactly what C is. Code that compiles in one and not another is

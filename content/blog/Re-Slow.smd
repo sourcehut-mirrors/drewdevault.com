@@ -16,7 +16,7 @@ negatively received article I've written &mdash; a remarkable feat for someone
 who's written as much flame bait as me. Naturally, the fault lies with the
 readers.
 
-<a href="https://xkcd.com/1984/" rel="noopener"><img src="https://imgs.xkcd.com/comics/misinterpretation_2x.png" width="294" /></a>
+![xkcd 1984](https://imgs.xkcd.com/comics/misinterpretation_2x.png)
 
 All jokes aside, I'll try to state my point better. The "Hello world" article
 was a lot of work to put together &mdash; frustrating work &mdash; by the time
@@ -27,7 +27,7 @@ of those interpretations didn't give the benefit of the doubt.
 First, it's worth clarifying that the assembly program I gave is a
 *hypothetical, idealized* hello world program, and in practice not even the
 assembly program is safe from bloat. After it's wrapped up in an ELF, even after
-stripping, the binary bloats up to <strong>157&times;</strong> the size of the
+stripping, the binary bloats up to **157×** the size of the
 actual machine code. I had hoped this would be more intuitively clear, but the
 take-away is that the ideal program is a pipe dream, not a standard to which the
 others are held. As the infinite frictionless plane in vacuum is to physics,

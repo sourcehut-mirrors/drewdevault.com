@@ -13,7 +13,7 @@
 Today, we're looking at two case studies in how to respond when reactionaries
 appear in your free software community.
 
-## Exhibit A
+# Exhibit A
 
 > It is a technical decision.
 > 
@@ -67,7 +67,7 @@ fuel their attention-driven hate machine.
 
 There's room for improvement here.
 
-## Exhibit B
+# Exhibit B
 
 ![Screenshot of a post by Chimera Linux which reads "any effort to put (redacted) in chimera will be rejected on the technical basis of the maintainers being reactionary dipshits"](https://redacted.moe/f/d9dd3368.png)
 
@@ -110,12 +110,9 @@ in the community by driving a wedge between X11 and Wayland users, pushing a
 conspiracy theory that paints RedHat as the DEI boogeyman of FOSS and assigning
 reactionary values to X11 and woke (pejorative) values to Wayland. Recently,
 reactionary opportunists "forked" Xorg, replaced all of the literature with
-political manifestos and
-<abbr title="Coded language that signals in-group status between reactionaries and hate groups while appearing benign to outsiders who don't recognize their dialect. 'DEI' is an example of a dog-whistle: it appears overtly benign, but reactionaries use it when they want to say the N-word in polite company.">dog-whistles</abbr>,
-then used it as a platform to start shit
-with downstream Linux distros by petitioning for inclusion and sending
-<abbr title="People who argue in bad faith to disrupt discussions by tactically dwelling on tone, rhetoric, philosophy, or procedural issues. Often they have no prior affiliation with the community and show up just to cause trouble, taking advantage of the better nature of hapless moderators and bystanders to further the aim of helping trolls fly under the radar and shifting the Overton window of a community to the right.">concern trolls</abbr>
-to waste everyone's time.*
+political manifestos and dog-whistles, then used it as a platform to start shit
+with downstream Linux distros by petitioning for inclusion and sending concern
+trolls to waste everyone's time.*
 
 *The project itself is of little consequence; they serve our purposes today by
 providing us with case-studies in dealing with reactionary idiots starting shit

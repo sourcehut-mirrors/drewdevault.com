@@ -23,13 +23,12 @@ tracking, discussions, and so on. Many projects will also reach for additional
 platforms to provide other kinds of infrastructure: chat rooms, forums, social
 media, and more.
 
-Many of these needs have <abbr title="Projects which do not use a license compatible with the Free Software guidelines, i.e. non-FOSS.">non-free</abbr>,
-proprietary solutions available. GitHub is a popular proprietary code forge, and
-GitLab, the biggest competitor to GitHub, is partially non-free. Some projects
-use Discord or Slack for chat rooms, Reddit as a forum, or Twitter and Facebook
-for marketing, outreach, and support; all of these are non-free. In my opinion,
-relying on these platforms to provide infrastructure for your FOSS project is a
-mistake.
+Many of these needs have non-free, proprietary solutions available. GitHub is a
+popular proprietary code forge, and GitLab, the biggest competitor to GitHub, is
+partially non-free. Some projects use Discord or Slack for chat rooms, Reddit as
+a forum, or Twitter and Facebook for marketing, outreach, and support; all of
+these are non-free. In my opinion, relying on these platforms to provide
+infrastructure for your FOSS project is a mistake.
 
 When your FOSS project chooses to use a non-free platform, you give it an
 official vote of confidence on behalf of your project. In other words, you lend

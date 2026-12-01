@@ -30,7 +30,7 @@ building a new systems programming language][post]".*
 
 I've just merged support for reflection in Hare. Here's how it works!
 
-## Background
+# Background
 
 "Reflection" refers to the ability for a program to examine the type system of
 its programming language, and to dynamically manipulate types and their values
@@ -38,7 +38,7 @@ at runtime. You can learn more at [Wikipedia][0].
 
 [0]: https://en.wikipedia.org/wiki/Reflective_programming
 
-## Reflection from a user perspective
+# Reflection from a user perspective
 
 Let's start with a small sample program:
 
@@ -169,7 +169,7 @@ type struct_field = struct {
 
 Makes sense? Excellent. So how does it all work?
 
-## Reflection internals
+# Reflection internals
 
 Let me first draw the curtain back from the magic "types::reflect" function:
 
@@ -316,7 +316,7 @@ type alias = struct {
 This explains the differences in the structure of the "type.1491593906" global.
 The `struct { x: int, y: int }` type is the "secondary" field of this type.
 
-## Future improvements
+# Future improvements
 
 This is just the first half of the equation. The next half is to provide useful
 functions to work with this data. One such example is "types::strenum":

@@ -30,7 +30,7 @@ though (not to mention the fact that I read emails [on
 this](https://drewdevault.com/2016/03/22/Integrating-a-VT220-into-my-life.html)
 now).
 
-## What's wrong with HTML email
+# What's wrong with HTML email
 
 **Tracking images** are images that are included in HTML emails with &lt;img
 /&gt; tags. These images have URLs with unique IDs in them that hit remote
@@ -53,7 +53,7 @@ would suggest (and almost always with a tracking code added, ugh). They are also
 **incompatible** with many email-based workflows, such as inline quoting,
 mailing list participation, and sending &amp; working with source code patches.
 
-## Good habits for plaintext emails
+# Good habits for plaintext emails
 
 Some nice things are possible when you choose to use plaintext emails. Remember
 before when I was comparing emails to snail mail letters? Well, let's continue
@@ -123,7 +123,7 @@ open source projects, where you send a patch and reviewers will respond by
 quoting specific parts of your patch and leaving feedback. Just treat emails
 like letters!
 
-## Multipart emails
+# Multipart emails
 
 I think there are nothing but negatives to HTML email. I use
 [mutt](http://www.mutt.org/) to read email, which doesn't even render HTML
@@ -135,7 +135,7 @@ to facilitate this. The idea is that you send an alternative text/plain body for
 your email. Be sure that this body contains all of the information of the HTML
 version. If you do this, I will at least be willing to read your emails.
 
-## How do I use plaintext emails?
+# How do I use plaintext emails?
 
 Your mail client should have an option for composing emails with plaintext. Look
 through your settings for it and it'll change the default. Then you're free!

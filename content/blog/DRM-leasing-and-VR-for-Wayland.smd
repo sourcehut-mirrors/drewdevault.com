@@ -59,7 +59,7 @@ for Wayland were:
 
 Let's break down exactly what was necessary for each of these steps.
 
-## Wayland protocol extension
+# Wayland protocol extension
 
 Writing a protocol extension was the first order of business. There was an
 [earlier attempt][original proposal] which petered off in January. I started
@@ -98,7 +98,7 @@ this was good enough to move on to...
 
 [original proposal]: https://lists.freedesktop.org/archives/wayland-devel/2018-January/036652.html
 
-## wlroots & sway implementation
+# wlroots & sway implementation
 
 After a chat with Scott Anderson (the maintainer of DRM support in wlroots) and
 thanks to his timely refactoring efforts, the stage was well set for introducing
@@ -185,7 +185,7 @@ which exposes whether or not an output is considered "non-desktop" (a property
 which is set for most VR headsets), then sway just rigs up the lease manager and
 offers all non-desktop outputs for lease.
 
-## kmscube
+# kmscube
 
 Testing all of this required the use of a simple test client. During his earlier
 work, Keith wrote some patches on top of
@@ -204,7 +204,7 @@ sway!
 
 [kmscube patch]: https://git.sr.ht/~sircmpwn/kmscube/commit/60d89ef1d9304427a1289174d9a311ab06e39b44
 
-## Vulkan
+# Vulkan
 
 Vulkan has a subsystem called WSI - Window System Integration - which handles
 the linkage between Vulkan's rendering process and the underlying window system,
@@ -246,7 +246,7 @@ sitting down with me (figuratively, on IRC) and going over ideas for how to
 design the Vulkan API. Armed with this specification, I now needed a Vulkan
 driver which supported it.
 
-## Implementing the VK extension in Mesa
+# Implementing the VK extension in Mesa
 
 [Mesa](https://www.mesa3d.org/) is the premier free software graphics suite
 powering graphics on Linux and other operating systems. It includes an
@@ -349,7 +349,7 @@ point. I only did it for radv - AMD's Vulkan driver (cause that's the hardware I
 was using at the time) - but the rest should be trivial to add. Equipped with a
 driver in hand, it's time to make a Real VR Application work on Wayland.
 
-## xrgears
+# xrgears
 
 [xrgears](https://gitlab.com/lubosz/xrgears) is another simple demo application
 like kmscube - but designed to render a VR scene. It leverages Vulkan and
@@ -367,7 +367,7 @@ result:
 </video>
 ```
 
-## Xwayland
+# Xwayland
 
 The final step was to integrate this extension with Xwayland, so that X
 applications which took advantage of Keith's work would work via Xwayland. This

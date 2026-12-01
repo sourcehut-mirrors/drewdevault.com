@@ -86,14 +86,12 @@ In summary:
 
 **For leaders**: Assume good faith until proven otherwise.
 
-Do what you think is right. If someone is being a
-dickhead<small><sup>†</sup></small>,
-tell them to stop.  If they don't stop, kick them out. Work with contributors
-you trust to elevate their role in the project so you can delegate
-responsibilities to them and have them act as good role models for the
-community. If you're not good at moderating discussions or conflict resolution,
-find someone who is among your trusted advisors and ask them to exercise their
-skills.
+Do what you think is right. If someone is being a dickhead[^2], tell them to
+stop.  If they don't stop, kick them out. Work with contributors you trust to
+elevate their role in the project so you can delegate responsibilities to them
+and have them act as good role models for the community. If you're not good at
+moderating discussions or conflict resolution, find someone who is among your
+trusted advisors and ask them to exercise their skills.
 
 If you need to, sketch up informal guidelines to give an approximation of your
 values, so that contributors know how to act and what to expect, but make it
@@ -104,12 +102,9 @@ Don't give power to people who don't have a stake in the project.
 
 **For contributors**: Assume good faith until proven otherwise.
 
-Do what you think is right. If someone is being a
-dickhead<small><sup>†</sup></small>,
-talk to the leadership about it. If you don't trust the project leadership, the
-project isn't for you, and future conflicts aren't going to go your way. Be
-patient with your maintainers &mdash; remember that you have the easier job.
+Do what you think is right. If someone is being a dickhead[^2], talk to the
+leadership about it. If you don't trust the project leadership, the project
+isn't for you, and future conflicts aren't going to go your way. Be patient with
+your maintainers &mdash; remember that you have the easier job.
 
-<small><sup>†</sup> According to your subjective definition of dickhead.</small>
-
-
+[^2]: According to your subjective definition of dickhead.

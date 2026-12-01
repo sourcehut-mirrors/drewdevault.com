@@ -44,7 +44,7 @@ enjoyed once, now forgotten.
 
 With this in mind, how do you go about securing your game's legacy?
 
-## Source available: the bare minimum
+# Source available: the bare minimum
 
 The bare minimum is to make your game "source available". Be aware that this is
 not the same thing as making it open source! Some of your famous peers in this
@@ -63,7 +63,7 @@ share their work, but you're leaving them on tenuous legal grounds. I would
 recommend this if you're very protective of your IP, but know that you're
 limiting the potential second life of your game if you take this approach.
 
-## Copyleft with proprietary assets
+# Copyleft with proprietary assets
 
 The next step up is to make your game open source using a *copyleft* license,
 but refraining from extending the license to the assets &mdash; anyone who wants
@@ -86,7 +86,7 @@ that the proliferation of open source software that's implied in the use of a
 copyleft license is a positive thing &mdash; but you may want to use another
 approach.
 
-## Permissive license, proprietary assets
+# Permissive license, proprietary assets
 
 If you want to allow your source code to find its way into as many future games
 as possible, a permissive open source license like [MIT][0] is the way to go.
@@ -108,7 +108,7 @@ number of future projects to make use of your work, the copyleft approach is
 better for ensuring that the largest possible number of future games are *also*
 open source.
 
-## Open assets
+# Open assets
 
 If you're feeling especially generous, you could release the assets, too. Good
 licenses for this includes the [Creative Commons](https://creativecommons.org/)
@@ -133,7 +133,7 @@ time for new game developers, especially indie devs with a small budget. It's
 also cool for making derivative *games*, similar to modding, where creative
 players can remix your assets to make a new game or expansion pack.
 
-## What if I don't completely own my game?
+# What if I don't completely own my game?
 
 You can't give away the rights to anything you don't own. If you rely on
 proprietary libraries, or a third-party level editor, or you don't own the
@@ -148,7 +148,7 @@ to work around them, or by replacing the proprietary bits with free
 alternatives. This also allows the parts of your game which are open to be
 reused in future games.
 
-## But cheaters could use it!
+# But cheaters could use it!
 
 This is true. And it's worth noting that if your game has a mandatory online
 component based on your own servers, then making it open source doesn't make
@@ -168,7 +168,7 @@ is worth it for your game, but I can tell you that the benefits of making it
 open are vast, and the efficacy of keeping it closed to prevent cheating is
 questionable.
 
-## But my code is embarrassing!
+# But my code is embarrassing!
 
 So is everyone else's. 🙂 We all know that games are running up against tight
 deadlines and clean code is not going to be the #1 priority. I assure you that
@@ -186,7 +186,7 @@ and no one is judging them for that &mdash; we just want to have fun!
 
 [vvvvvv 2.2]: https://github.com/TerryCavanagh/vvvvvv/tree/2.2
 
-## So what do I need to do?
+# So what do I need to do?
 
 Let's lay out the specific steps. You need to answer the following questions
 first:

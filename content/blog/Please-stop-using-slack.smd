@@ -15,7 +15,7 @@ medium for their open source projects. In the past couple of days alone, I've
 been directed to Slack for Babel and Bootstrap. I'd like to try and curb this
 phenomenon before it takes off any more.
 
-## Problems with Slack
+# Problems with Slack
 
 Slack...
 
@@ -34,7 +34,7 @@ people are putting Slack to good use" but unfortunately "these communities are
 not something we have the capacity to support given the growth in our existing
 business." [^1]
 
-## What is IRC?
+# What is IRC?
 
 IRC, or Internet Relay Chat...
 
@@ -44,7 +44,7 @@ IRC, or Internet Relay Chat...
 * allows several projects to co-exist on the same network
 * has no hacks for registration and is designed to be open
 
-### No, IRC is not dead
+## No, IRC is not dead
 
 I often hear that IRC is dead. Even my dad pokes fun at me for using a 30 year
 old protocol, but not after I pointed out that he still uses HTTP. Despite the
@@ -57,7 +57,7 @@ online* (at time of writing) on Freenode. There are 10,293 people on OFTC.
 more faith in something that's been going full speed ahead since the 80s than in
 a Silicon Valley fad startup.
 
-## Problems with IRC that Slack solves
+# Problems with IRC that Slack solves
 
 There are several things Slack tries to solve about IRC. They are:
 
@@ -78,7 +78,7 @@ you can write your own client from scratch in a matter of minutes anyway.
 There's an [IRC](https://github.com/nandub/hubot-irc) backend for Hubot, too.
 GitHub has a built-in hook for announcing repository activity in an IRC channel.
 
-## Other projects are using IRC
+# Other projects are using IRC
 
 Here's a short, incomplete list of important FOSS projects using IRC:
 
@@ -96,7 +96,7 @@ The list goes on for a while. Just fill in another few hundred bullet points
 with your imagination. Seriously, just join `#<project-name>` on Freenode. It
 probably exists.
 
-## IRC is better for your company, too
+# IRC is better for your company, too
 
 We use IRC at [Linode](https://www.linode.com/), even for non-technical people.
 It works great. If you want to reduce the barrier to entry for non-technicals,
@@ -108,7 +108,7 @@ hosting, you can deploy an instance of
 host IRC servers on your own infrastructure, which avoids leaving sensitive
 conversations on someone else's servers.
 
-## Please use IRC
+# Please use IRC
 
 In short, I'd really appreciate it if we all quit using Slack like this. It's
 not appropriate for FOSS projects. I would much rather join your channel with
@@ -122,7 +122,7 @@ real estate.
 
 [Second discussion on Hacker News](https://news.ycombinator.com/item?id=11013136)
 
-## Updates
+# Updates
 
 Addressing feedback on this article.
 

@@ -30,7 +30,7 @@ when the political prisoners who believed you are being tortured and hanged,
 it's on you. The stakes are serious. Let me explain why I don't think Signal
 takes them seriously.
 
-## Google Play
+# Google Play
 
 Why do I make a big deal out of Google Play and Google Play Services? Well, some
 people might trust Google, the company. But up against nation states, it's no
@@ -50,7 +50,7 @@ the Google Play Store. Today, you can [download the APK directly from
 signal.org](https://signal.org/android/apk/), but... well, we'll
 get to that in a minute.
 
-## F-Droid
+# F-Droid
 
 There's an alternative to the Play Store for Android.
 [F-Droid](https://f-droid.org) is an open source app "store" (repository would
@@ -97,7 +97,7 @@ problem to consider. I'll get into more detail shortly. You can read the
 GitHub added the feature to lock threads, if you want to see a more in-depth
 rebuttal.
 
-## The APK direct download
+# The APK direct download
 
 Last year Moxie added an official APK download to signal.org. He said this was
 up for "[harm reduction][harm-reduction]", to avoid people using unofficial
@@ -119,7 +119,7 @@ The app has to update itself, using a similarly insecure mechanism. F-Droid
 handles updates and actually signs their packages. This is a no brainer, Moxie,
 why haven't you put Signal on F-Droid yet?
 
-## Why is Signal like this?
+# Why is Signal like this?
 
 So if you don't like all of this, if you don't like how Moxie approaches these
 issues, if you want to use something else, what do you do?
@@ -154,7 +154,7 @@ granted to you by open source. It has a side effect Moxie doesn't want, however.
 It reduces his power over the project. Moxie has a clever solution to this:
 centralized servers and trademarks.
 
-## Trust, federation, and peer-to-peer chat
+# Trust, federation, and peer-to-peer chat
 
 Truly secure systems do not require you to trust the service provider. This is
 the point of end-to-end encryption. But we have to trust that Moxie is running

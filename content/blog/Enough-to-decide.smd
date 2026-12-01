@@ -20,7 +20,7 @@ useful for a particular problem even if you don't know them yet.
 Only included are languages which I feel knowledgable enough about to comment
 on, there are many that aren't here and which I encourage you to research.
 
-## C
+# C
 
 Pros: good performance, access to low-level tooling, useful in systems
 programming, statically typed, standardized and venerable, the lingua franca,
@@ -44,7 +44,7 @@ the footguns are useful.
 </style>
 ```
 
-## Go
+# Go
 
 Pros: fast, conservative, good package manager and a healthy ecosystem, standard
 library is well designed, best in class for many problems, has a spec and
@@ -53,7 +53,7 @@ multiple useful implementations, easy interop with C.
 Cons: the runtime is too complicated, no distinction between green threads and
 real threads (meaning all programs deal with the problems of the latter).
 
-## Rust
+# Rust
 
 Pros: it's [SAFE]($text.attrs("bullshit")), useful for systems programming,
 better than C++, ecosystem which is diverse but just short of the npm disease,
@@ -61,7 +61,7 @@ easy interop with C.
 
 Cons: far too big, non-standardized, only one meaningful implementation.
 
-## Python
+# Python
 
 Pros: easy and fast to get things done, diverse package ecosystem of reasonably
 well designed packages, deeply extensible, useful for server-side web software.
@@ -69,7 +69,7 @@ well designed packages, deeply extensible, useful for server-side web software.
 Cons: bloated, poor performance, dynamically typed, cpython internals being
 available to programmers has led to an implementation monoculture.
 
-## JavaScript
+# JavaScript
 
 *\* and all of its derivatives, which ultimately inherit its problems.*
 
@@ -80,7 +80,7 @@ Cons: dynamic types, package ecosystem is a flaming pile, many JS programmers
 aren't very good at it and they make ecosystem-defining libraries anyway, born
 in web browsers and inherited their many flaws.
 
-## Java
+# Java
 
 *\* and all of its derivatives, which ultimately inherit its problems.*
 
@@ -91,7 +91,7 @@ Cons: hella boilerplate, missing lots of useful things, package management, XML
 is everywhere, not useful for low-level programming (this applies to all
 Java-family languages).
 
-## C#
+# C#
 
 Pros: less boilerplate than Java, reasonably healthy package ecosystem, good
 access to low level tools for interop with C, async/await started here.
@@ -99,7 +99,7 @@ access to low level tools for interop with C, async/await started here.
 Cons: ecosystem is in turmoil because Microsoft cannot hold a singular vision,
 they became open-source too late and screwed over Mono.
 
-## Haskell
+# Haskell
 
 *\* and every other functional-oriented programming language in its class, such
 as elixir, erlang, most lisps, even if they resent being lumped together*
@@ -115,7 +115,7 @@ as if it could.
 
 [^2]: but not production-grade.
 
-## Perl
+# Perl
 
 Pros: [entertaining][perl-configure], best in class at regexes/string munging,
 useful for making hacky kludges when such solutions are appropriate.
@@ -124,14 +124,14 @@ useful for making hacky kludges when such solutions are appropriate.
 
 Cons: inscrutable, too extensible, too much junk/jank.
 
-## Lua
+# Lua
 
 Pros: embeddable & easily plugged into its host, fairly simple, portable.
 
 Cons: 1-based indexing is objectively bad, the upstream maintainers are kind of
 doing their own thing and no one really likes it.
 
-## POSIX Shell scripts
+# POSIX Shell scripts
 
 Pros: nothing can string together commands better, if you learn 90% of it then
 you can make pretty nice and expressive programs with it for a certain class of
@@ -146,7 +146,7 @@ Disclaimer: I don't like the rest of these programming languages and would not
 use them to solve any problem. If you don't want your sacred cow gored, leave
 here.
 
-## C++
+# C++
 
 Pros: none
 
@@ -154,7 +154,7 @@ Cons: ill-defined, far too big,
 [Object Oriented Programming]($text.attrs("bullshit")), loads of baggage,
 ecosystem that buys into its crap, enjoyed by bad programmers.
 
-## PHP
+# PHP
 
 Pros: none
 
@@ -163,7 +163,7 @@ accommodate them with convenient footguns (or faceguns) at every step, and the
 ecosystem is accordingly bad. No, PHP7 doesn't fix this. Use a real programming
 language, jerk.
 
-## Ruby
+# Ruby
 
 Pros: It's both [ENTERPRISE]($text.attrs("bullshit")) and
 [HIP]($text.attrs("bullshit")) at the same time, and therefore effective at
@@ -173,7 +173,7 @@ namely towards your startup's exit.
 Cons: bloated, awful performance, before Node.js took off this is what all of
 those programmers used.
 
-## Scala
+# Scala
 
 Pros: more expressive than Java, useful for
 [Big Data]($text.attrs("bullshit")) problems.

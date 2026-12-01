@@ -198,28 +198,8 @@ slice {
 
 In plain English, this is a slice whose base address is the address following
 the bootinfo structure and whose capacity is the remainder of the free space on
-its page, with a length of zero. This is something we can use <span
-class="rainbow">static append</span> with\![^3]
-
-[^3]: Thanks to [Rahul of W3Bits](https://w3bits.com/rainbow-text/) for this CSS.
-
-```=html
-<style>
-.rainbow {
-  background-image: linear-gradient(to left, violet, indigo, blue, green, yellow, orange, red);
-  background-clip: text;
-  background-size: 800% 800%;
-  animation: rainbow 8s ease infinite;
-  -webkit-text-fill-color: transparent;
-}
-
-@keyframes rainbow { 
-    0%{background-position:0% 50%}
-    50%{background-position:100% 25%}
-    100%{background-position:0% 50%}
-}
-</style>
-```
+its page, with a length of zero. This is something we can use `static append`
+with!
 
 ```hare
 // Allocates a buffer in the bootinfo vector, returning the kernel vector and a

@@ -74,7 +74,7 @@ would truncate the integer. No, instead, we're casting it to a `uint8_t*`, which
 is the size required to represent a pointer on this system. All pointers are the
 same size.
 
-## Dereferencing pointers
+# Dereferencing pointers
 
 We can refer to the value at the other end of this pointer by *dereferencing* it.
 The pointer is said to contain a *reference* to a value in memory. By
@@ -85,7 +85,7 @@ uint8_t *value = (uint8_t *)0x0004;
 printf("%d\n", *value); // prints 8
 ```
 
-## Working with multi-byte values
+# Working with multi-byte values
 
 Even though memory is basically a big array of `uint8_t`, thankfully we can work
 with other kinds of data structures inside of it. For example, say we wanted to
@@ -124,7 +124,7 @@ size of this pointer is the same size of the `uint8_t*` pointer - 16 bits, or
 two bytes. The value it *references*, though, is a different type than 
 `uint8_t*` references.
 
-## Indirect pointers
+# Indirect pointers
 
 Here comes the crazy part - you can work with pointers to pointers. The address
 of the `uint16_t` pointer we've been talking about is 0x0006, right? Well, we
@@ -159,7 +159,7 @@ uint16_t **pointer_to_a_pointer = (uint16_t**)0x0002;
 printf("0x%X\n", **pointer_to_a_pointer); // Prints 0x1234
 ```
 
-## Void pointers
+# Void pointers
 
 The next question that would come up to your average C programmer would be,
 "well, what is a `void*`?" Well, remember earlier when I said that all pointers,
@@ -184,7 +184,7 @@ the `void*` contains no assumptions about what kind of data is there. The result
 is that we end up treating it like an 8-bit integer, which ends up being the
 least significant byte of 0x1234;
 
-## Dereferencing structures
+# Dereferencing structures
 
 In C, we often work with structs. Let's describe one to play with:
 
@@ -232,7 +232,7 @@ address is 0x0004 and its value is 0x0006 - meaning that there's another `struct
 coordinates` that lives at 0x0006 in memory. If you look there, you can see the
 first part of it. It's X coordinate is 0x1234.
 
-## Pointer arithmetic
+# Pointer arithmetic
 
 In C, we can use math on pointers. For example, we can do this:
 
@@ -265,7 +265,7 @@ uint16_t *addr = (uint16_t*)0x1000;
 printf("%d\n", addr[1]);
 ```
 
-## NULL pointers
+# NULL pointers
 
 Sometimes you need to work with a pointer that points to something that may not
 exist yet, or a resource that has been freed. In this case, we use a NULL

@@ -856,3 +856,9 @@ small {
   padding: 0;
   border: none;
 }
+
+.image-inline {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}

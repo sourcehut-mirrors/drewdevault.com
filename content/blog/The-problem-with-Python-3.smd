@@ -97,7 +97,7 @@ handling is superb. The problem with it has only ever been that you don't
 actually know how strings work. Instead of starting ignorant flamewars about it,
 learn how it works.
 
-## Actual examples people have given me
+# Actual examples people have given me
 
 **"Python 3 can't handle bytes as file names"**
 
@@ -146,7 +146,7 @@ with open('some utf8 file', 'wb') as f:
 
 Python 2's shitty design has broken your mindset. Unlearn it.
 
-## Python 2 is dead, long live Python 3
+# Python 2 is dead, long live Python 3
 
 Listen. It's time you moved to Python 3. You're missing out on a lot of really
 great improvements to the language and are stuck with a lot of problems. Python

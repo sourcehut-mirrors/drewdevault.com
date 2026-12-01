@@ -33,7 +33,7 @@ see how we can use it.  This is intended to give you a quick and dirty overview
 of all the features so you can get a general view of how to use it in
 applications.
 
-## Accelerometer
+# Accelerometer
 
 An accelerometer gives you information about the physical orientation of the
 phone. It could be used for a level application, for example.  In order to use
@@ -44,7 +44,7 @@ any Silverlight project you use it in.
 
 [More Info](https://web.archive.org/web/20120305160351/http://msdn.microsoft.com/en-us/library/ff431809%28VS.92%29.aspx)
 
-## GPS
+# GPS
 
 The phone’s GPS gives you access to the user’s physical location when you poll
 it for data.  There are also several other classes associated with it that give
@@ -56,7 +56,7 @@ coordinates.
 
 [More Info](https://web.archive.org/web/20120305160351/http://msdn.microsoft.com/en-us/library/system.device.location.geocoordinatewatcher.aspx)
 
-## Microphone
+# Microphone
 
 There are a number of interesting applications for the microphone, which can be
 accessed through Microsoft.Xna.Framework.Audio.Microphone.  Use
@@ -66,7 +66,7 @@ Microphone.Start() and Microphone.Stop() to control recording.  The data is
 
 [More Info](https://web.archive.org/web/20120305160351/http://msdn.microsoft.com/en-us/library/microsoft.xna.framework.audio.microphone.aspx)
 
-## Camera/Pictures
+# Camera/Pictures
 
 Accessing the camera is more complicated.  It is impossible for 3rd party
 developers to get a direct feed from the camera, but you can use tasks to get
@@ -80,7 +80,7 @@ the Completed event.
 
 [More Info](https://web.archive.org/web/20120305160351/http://msdn.microsoft.com/en-us/library/microsoft.phone.tasks.cameracapturetask%28VS.92%29.aspx)
 
-## Internet Access
+# Internet Access
 
 The Windows Phone 7 is locked down for quite a bit of internet access, but
 allows you to perform HTTP requests the same way you would on a desktop
@@ -88,7 +88,7 @@ application.
 
 [More Info](https://web.archive.org/web/20120305160351/http://msdn.microsoft.com/en-us/library/system.net.aspx)
 
-## Live Tiles and Toast Notifications
+# Live Tiles and Toast Notifications
 
 Because your application cannot run in the background, you have to use a
 different method for getting notifications to the user while they are not using
@@ -98,7 +98,7 @@ This is a complex procedure, and more info can be found here:
 
 http://msdn.microsoft.com/en-us/library/ff941124(VS.92).aspx
 
-## Multitouch
+# Multitouch
 
 The Windows Phone 7 provides a multitouch screen capable of detecting four
 points on the screen at once.  In Silverlight, multitouch support is built in.
@@ -109,7 +109,7 @@ of the places on-screen that are currently being touched.
 
 [More Info](https://web.archive.org/web/20120305160351/http://msdn.microsoft.com/en-us/library/microsoft.xna.framework.input.touch.aspx)
 
-## Maps (Silverlight Only)
+# Maps (Silverlight Only)
 
 In Silverlight, you can use the Bing Maps control to show the user a map.  You
 can customize this control with pins and more, and feed it GeoCoordinate data
@@ -118,7 +118,7 @@ applications.
 
 [More Info](https://web.archive.org/web/20120305160351/http://msdn.microsoft.com/en-us/library/ee681884.aspx)
 
-## SMS Messaging (Texting)
+# SMS Messaging (Texting)
 
 One of the primary uses for a cell phone is texting, and you can access this
 ability through your application.  Using the SmsComposeTask class in
@@ -126,7 +126,7 @@ Microsoft.Phone.Tasks, you can send text messages to any phone number.
 
 [More Info](https://web.archive.org/web/20120305160351/http://msdn.microsoft.com/en-us/library/microsoft.phone.tasks.smscomposetask%28v=VS.92%29.aspx)
 
-## Email
+# Email
 
 Along a similar idea is the EmailComposeTask, which can be used in a similar
 way to construct emails.  You can set the body of the email, the To, CCs, and
@@ -134,14 +134,14 @@ the Subject, which the user will approve before sending.
 
 [More Info](https://web.archive.org/web/20120305160351/http://msdn.microsoft.com/en-us/library/microsoft.phone.tasks.emailcomposetask%28v=VS.92%29.aspx)
 
-## Tasks
+# Tasks
 
 These tasks are not the only ones.  You can find information about all of the
 tasks here, including getting contact info:
 
 http://msdn.microsoft.com/en-us/library/microsoft.phone.tasks(VS.92).aspx
 
-## Silverlight Styles
+# Silverlight Styles
 
 The Windows Phone 7 has some pretty stylin’ themes, and as a Silverlight
 developer, you can take advantage of that.  App Templates in Visual Studio 2010
@@ -156,7 +156,7 @@ come pre-packaged as one of the following page types:
   * The panorama pages are like the Pictures app that comes with WP7, they have
     a large scrolling picture in the background of a pivot page.
 
-## AppBar
+# AppBar
 
 The last big feature of WP7 is the AppBar, which is a small bar at the bottom
 of the page users can interact with.  It can slide up to a larger menu, or
@@ -174,7 +174,7 @@ provide easy access to more information.  Come back again later, I’ll be going
 over some of these items in more detail so that you can have your application
 on its feet in no time.
 
-## Windows Phone 7 for Students
+# Windows Phone 7 for Students
 
 And finally, students who are interested in developing applications for Windows
 Phone 7 can do so - for free.  The Microsoft DreamSpark Program allows students

@@ -46,17 +46,18 @@ If these are the symptoms, what is the cure? My basic principles are these:
 - Provide interactivity with forms and clever CSS
 - Identify wasted bandwidth and CPU cycles and optimize them
 
-I've been building [sr.ht](https://meta.sr.ht) with these principles in mind,
+```=html
+I've been building <a href="https://meta.sr.ht">sr.ht</a> with these principles in mind,
 and I spent a few hours this optimizing it further. What do the results look
-like? The heaviest page, [the marketing page](https://meta.sr.ht), today weighs
+like? The heaviest page, <a href="https://meta.sr.ht">the marketing page</a>, today weighs
 <strong class="text-info">110 KB</strong> with a cold cache, and <strong
-class="text-danger">4.6 KB</strong> warm. [A similar page](https://github.com/)
-on GitHub.com[^2] weighs <strong class="text-info">2900 KB</strong> cold,
-<strong class="text-danger">19.4 KB</strong> warm. [A more typical
-page][srht-main] on sr.ht weighs <strong class="text-info">56.8 KB</strong>
+class="text-danger">4.6 KB</strong> warm. <a href="https://github.com">A similar page</a>
+on GitHub.com weighs <strong class="text-info">2900 KB</strong> cold,
+<strong class="text-danger">19.4 KB</strong> warm. <a href="https://git.sr.ht/~sircmpwn/linux/tree/master/init/main.c">A more typical
+page</a> on sr.ht weighs <strong class="text-info">56.8 KB</strong>
 cold and <strong class="text-danger">31.9 KB</strong> warm, after <strong
-class="text-warning">2</strong> HTTP requests; on GitHub [the same
-page][github-main] is <strong class="text-info">781 KB</strong> cold and
+class="text-warning">2</strong> HTTP requests; on GitHub <a href="https://github.com/torvalds/linux/blob/master/init/main.c">the same
+page</a> is <strong class="text-info">781 KB</strong> cold and
 <strong class="text-danger">57.4 KB</strong> warm, <strong
 class="text-warning">118</strong> requests. This file is 29.1 KB.  The sr.ht
 overhead is <strong class="text-info">27.6 KB</strong> cold and <strong
@@ -64,11 +65,7 @@ class="text-danger">2.7 KB</strong> warm. The GitHub overhead is respectively
 <strong class="text-info">751.9 KB</strong> and <strong class="text-danger">28.2
 KB</strong>. There's also a 174-pixel-tall ad on GitHub encouraging me to sign
 up for an account, shown before any of the content.
-
-[srht-main]: https://git.sr.ht/~sircmpwn/linux/tree/master/init/main.c
-[github-main]: https://github.com/torvalds/linux/blob/master/init/main.c
-
-[^2]: You may have to log out to see this.
+```
 
 To be fair, the GitHub page has more features. As far as I can tell, most of
 these aren't implemented *in* the page, though, and are rather links to other

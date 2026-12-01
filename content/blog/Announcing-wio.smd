@@ -14,7 +14,9 @@ For a few hours here and there over the past few months, I've been working on a
 side project: [Wio](https://wio-project.org). I'll just let the (3 minute)
 screencast do the talking first:
 
+```=html
 <video src="https://yukari.sr.ht/wio.webm" controls></video>
+```
 
 **Note**: this video begins with several seconds of grey video. This is normal.
 
