@@ -18,4 +18,8 @@ The party supports the ethnic cleansing of non-white people from Sweden, and
 Daniel's donation represented, at the time, 72% of the party's revenue. Daniel
 cited immigration as a motivating factor for his donation.
 
+Mozilla partners with Mullvad to provide its white-labelled Mozilla VPN
+service.[[source]][1]
+
 [0]: $link.url('https://www.flamman.se/techprofil-ger-miljoner-till-orebropartiet/').attrs('source')
+[1]: $link.url('https://mullvad.net/en/help/partnerships-and-resellers').attrs('source')
