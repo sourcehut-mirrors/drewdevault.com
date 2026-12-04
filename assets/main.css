@@ -862,3 +862,14 @@ small {
   margin: 0;
   padding: 0;
 }
+
+figure img {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  max-width: 80%;
+  margin: 1rem auto;
+}

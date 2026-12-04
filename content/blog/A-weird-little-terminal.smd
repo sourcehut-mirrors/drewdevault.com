@@ -1,0 +1,89 @@
+---
+.title = "A weird little terminal emulator",
+.authors = ["Drew DeVault"],
+.date = .date("2026-12-04"),
+.layout = "post.shtml",
+---
+
+Rex is a new (non-free) terminal emulator from Superlogical, the brainchild of
+Mitchell Hashimoto, author of Ghostty. Rex is designed mainly for users who are
+all in on vibe coding. [The all-star team behind the project][team] is a tightly
+woven web of weirdos with lots of money and shitty politics in and around FOSS.
+
+[team]: https://www.superlogical.com/vision
+
+Hashimoto dipped into his well of peers, colleagues, and collaborators to fill
+out the staff and investors of Superlogical, and he keeps weird friends. The
+team of four is composed of veterans of Hashicorp (Hashimoto) and Vercel
+(Guillermo Rauch). Two of the team also work at Poolside AI, a startup which
+courts the [Israeli Defense Forces][IDF] as customers, who are infamously
+conducting a genocide in Palestine.
+
+[IDF]: https://en.globes.co.il/en/article-poolside-ai-targets-israels-defense-sector-1001529271
+
+Guillermo Rauch, CEO of Vercel, is listed as one of Superlogical's investors.
+Mitchell Hashimoto also serves on Rauch's board of directors at Vercel.
+Rauch posted this picture on X in 2025, [wishing "greatness for Israel"](https://x.com/rauchg/status/1972669025525158031):
+
+![Guillermo Rauch pictured in 2025 with Benjamin Netanyahu, who is wanted by the
+International Criminal Court for suspected war crimes in Gaza.](/rauch.jpg)
+
+The staff and investors of Superlogical also have close ties to David Heinemeier
+Hansson, the fascist behind the Omarchy Linux distribution. If you need a
+reminder of David's politics, he [provided us with one][dhh-wolves] as recently
+as July:
+
+> When wolves get out of control, you shoot them. When gypsies take over public
+> spaces, you deport them. This isn't hard, it isn't cruel. It's the basic logic
+> of self-preservation.
+
+[dhh-wolves]: https://world.hey.com/dhh/wolves-sheep-and-gypsies-ba44af6a
+
+David, among the other hats he wears, is a board member at Shopify and a race
+car driver, two roles he shares with Shopify CEO and Superlogical investor
+Tobias Lütke. Lütke is a "Founding Patron" of Omarchy, having committed $1M to
+David's project. He made [headlines in Canadian news][lutke-votes] in July when
+he replied "Good system" to the following post on X:
+
+> Interesting... what about weighted voting proportional to the level of income
+> tax you pay?  (no income tax paid - 0 vote, $1-100k - 1 vote, $100-200k 2
+> votes and so on... cap it at 5 votes for $500k+. For those that constantly
+> complain about the wealthy not paying tax/fair share they'd have nothing to
+> worry about right?  Why not reward representation of taxation and build a
+> democracy around those that foot the bill?
+
+[lutke-votes]: https://www.cbc.ca/news/canada/shopify-ceo-endorses-idea-to-give-more-votes-to-wealthy-canadians-9.7286688
+
+Under his leadership, Shopify also platforms far-right tabloid Breitbart, citing
+freedom of speech and a refusal to implement any kind of "moral code" for who he
+does business with, and following Trump's re-election Lütke oversaw the
+shuttering of Shopify's support program for Indigenous entrepreneurs and their
+One Million Black Businesses, then dismantled Shopify's equitable commerce
+team.[^1]
+
+[^1]: Rick Spence: "[How Shopify went from Canada’s tech darling to anti-DEI](https://corporateknights.com/issues/2025-04-spring-issue/how-shopify-went-from-canadas-tech-darling-to-anti-dei/)"
+
+Rounding out the dream team of Superlogical investors is Patrick Collison, CEO
+of Stripe, and Paul Coppelstone, CEO of Supabase. Like Tobias Lütke, Patrick
+Collison also became a "Founding Patron" of Omarchy following a $1M donation to
+the project. Paul Coppelstone joins Mitchell Hashimoto as a "silver" sponsor of
+[Ladybird](https://ladybird.org/#sponsors), having each donated $10K to Andreas
+Kling's project -- who [is another fellow traveller](https://drewdevault.com/weird-guys/#kling).
+
+One more thing about Hashimoto -- he [daily drives Omarchy][hashimoto-omarchy]
+and is [personal friends with David Hansson][hashimoto-hansson].
+
+[hashimoto-omarchy]: https://x.com/mitchellh/status/1943737627087450141?lang=en
+[hashimoto-hansson]: https://x.com/mitchellh/status/1940075937397412107
+
+Rex: a new agentic terminal emulator brought to you by fascists and their
+friends and fellow travellers.
+
+I know this is all a bit to follow, so I made this hastily assembled graphviz
+chart to help you out:
+
+```=html
+<a href="/superlogical.svg" style="display: block; margin-top: 1rem">
+  <img src="/superlogical.svg" alt="Flowchart documenting the relationships between all of these people">
+</a>
+```
