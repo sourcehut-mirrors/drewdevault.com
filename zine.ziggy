@@ -1,4 +1,4 @@
-.zine_version = "0.14.1-dev",
+.zine_version = "0.14.1",
 .site = .simple(.{
     .title = "Drew DeVault's blog",
     .host_url = "https://drewdevault.com",
