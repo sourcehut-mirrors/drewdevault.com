@@ -873,3 +873,9 @@ figcaption {
   max-width: 80%;
   margin: 1rem auto;
 }
+
+footer {
+  font-size: 0.75rem;
+  max-width: 90%;
+  margin: 0 auto;
+}
