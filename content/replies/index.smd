@@ -1,0 +1,14 @@
+---
+.title = "Replies",
+.date = .date("2026-12-11"),
+.authors = ["Drew DeVault"],
+.layout = "blog.shtml",
+.alternatives = [{
+    "name": "rss",
+    "layout": "blog.xml",
+    "output": "index.xml",
+}],
+--- 
+
+Replies to blog posts I'm reading around the web. Has a
+[separate RSS feed]($link.page('replies').alternative('rss')).

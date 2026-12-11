@@ -5,19 +5,37 @@
     <description :text="$site.title.suffix(' - Blog')"></description>
     <language>en-US</language>
     <lastBuildDate :text="$build.generated.formatHTTP()"></lastBuildDate>
-    <ctx :loop="$page.subpages().slice(0, 32)">
-      <item>
-        <title :text="$loop.it.title"></title>
-        <ctx :loop="$loop.it.tags">
-          <category :text="$loop.it"></category>
-        </ctx>
-        <description>
-          <ctx :text="$loop.it.content()"></ctx>
-        </description>
-        <link :text="$site.host_url.addPath($loop.it.link())"></link>
-        <pubDate :text="$loop.it.date.formatHTTP()"></pubDate>
-        <guid :text="$site.host_url.addPath($loop.it.link())"></guid>
-      </item>
+    <ctx :if="$page.subpages().len.gt(32)">
+      <ctx :loop="$page.subpages().slice(0, 32)">
+        <item>
+          <title :text="$loop.it.title"></title>
+          <ctx :loop="$loop.it.tags">
+            <category :text="$loop.it"></category>
+          </ctx>
+          <description>
+            <ctx :text="$loop.it.content()"></ctx>
+          </description>
+          <link :text="$site.host_url.addPath($loop.it.link())"></link>
+          <pubDate :text="$loop.it.date.formatHTTP()"></pubDate>
+          <guid :text="$site.host_url.addPath($loop.it.link())"></guid>
+        </item>
+      </ctx>
+    </ctx>
+    <ctx :if="$page.subpages().len.gt(32).not()">
+      <ctx :loop="$page.subpages()">
+        <item>
+          <title :text="$loop.it.title"></title>
+          <ctx :loop="$loop.it.tags">
+            <category :text="$loop.it"></category>
+          </ctx>
+          <description>
+            <ctx :text="$loop.it.content()"></ctx>
+          </description>
+          <link :text="$site.host_url.addPath($loop.it.link())"></link>
+          <pubDate :text="$loop.it.date.formatHTTP()"></pubDate>
+          <guid :text="$site.host_url.addPath($loop.it.link())"></guid>
+        </item>
+      </ctx>
     </ctx>
   </channel>
 </rss>
